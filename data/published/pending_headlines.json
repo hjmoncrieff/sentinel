@@ -1,61 +1,775 @@
 {
- "generated_at": "2026-11-28T16:06:04.197245+00:00",
- "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChVcU1qc7zYxXEGqpQrRB'}",
+ "generated_at": "2026-11-29T16:09:26.212794+00:00",
+ "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011ChXWXpryQT7fMfeupp3fG'}",
  "note": "Collected and keyword-filtered, but not yet coded or checked. Countries are guessed from the headline.",
  "headlines": [
   {
    "title": "Can Syria and Israel Reach a Deal?",
    "url": "https://www.crisisgroup.org/pod/middle-east-north-africa/syria/can-syria-and-israel-reach-deal",
    "source": "Crisis Group",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "country": null
   },
   {
    "title": "Handling JNIM’s Threat to the Sahel’s Urban Heartlands",
    "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
    "source": "Crisis Group",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "country": null
   },
   {
    "title": "On Our Radar",
    "url": "https://www.crisisgroup.org/sco/global/our-radar",
    "source": "Crisis Group",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "country": null
   },
   {
    "title": "Avoiding Colombia’s Escalation Trap",
    "url": "https://www.crisisgroup.org/opd/latin-america-caribbean/colombia/avoiding-colombias-escalation-trap",
    "source": "Crisis Group",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "country": "Colombia"
   },
   {
-   "title": "Artificial intelligence - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5",
-   "source": "AP LatAm",
+   "title": "Una España dividida acude a las urnas este domingo en unas elecciones en las que Pedro Sánchez busca una vez más ser el gran sobreviviente",
+   "url": "https://www.bbc.com/mundo/articles/cmq8lzgqjyv5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "\"Espero que otras mujeres se sientan más empoderadas para defenderse\": las complicaciones del parto que nunca desaparecen",
+   "url": "https://www.bbc.com/mundo/articles/cq78219yxeryo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Muere Mike Love, cofundador y cantante de The Beach Boys, a los 85 años",
+   "url": "https://www.bbc.com/mundo/articles/c68j4m2w8e7xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "El experimento con el que se intentó crear un superperro (y por qué fracasó)",
+   "url": "https://www.bbc.com/mundo/articles/ckq6n2yrvvd0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Elecciones generales 29N, en directo | La participación a las 14.00 marca un récord histórico: se sitúa en el 45,7%, cinco puntos más que en 2023",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Las largas colas en los colegios electorales desde primera hora marcan la jornada de este 29-N",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-jornada-electoral-arranca-con-colas-desde-primera-hora-de-la-manana.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "España dirime las elecciones más trascendentales en décadas",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/espana-dirime-las-elecciones-mas-trascendentales-en-decadas.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Lo que está en juego",
+   "url": "https://elpais.com/opinion/2026-11-29/un-voto-etico.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Cómo fue el escrutinio de 2023: el PSOE empezó ganando y luego creció el PP",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/como-fue-el-escrutinio-de-2023-el-psoe-empezo-ganando-y-luego-crecio-el-pp.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Bromas con “Anotop At” a Feijóo y olvidos de DNI: las anécdotas de la mañana electoral",
+   "url": "https://elpais.com/videos/2026-11-29/bromas-con-anotop-at-a-feijoo-y-olvidos-de-dni-las-anecdotas-de-la-manana-electoral.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La visión exterior: cuatro corresponsales de medios internacionales analizan el clima electoral del 29-N",
+   "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/la-vision-exterior-cuatro-corresponsales-de-medios-internacionales-analizan-el-clima-electoral-del-29-n.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La tormenta que viene",
+   "url": "https://elpais.com/ideas/2026-11-29/la-tormenta-que-viene.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La prioridad nacional se impone en el relato",
+   "url": "https://elpais.com/ideas/2026-11-29/la-prioridad-nacional-se-impone-en-el-relato.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Tres mujeres que no se hablan tienen en sus manos el futuro de Venezuela",
+   "url": "https://elpais.com/america/2026-11-29/tres-mujeres-que-no-se-hablan-tienen-en-sus-manos-el-futuro-de-venezuela.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "México hace equilibrios para luchar con EE UU contra el narco y alejar a la vez el fantasma del intervencionismo",
+   "url": "https://elpais.com/mexico/2026-11-29/mexico-hace-equilibrios-para-luchar-con-ee-uu-contra-el-narco-y-alejar-a-la-vez-el-fantasma-del-intervencionismo.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": "Mexico"
+  },
+  {
+   "title": "La escalada de violencia en Colombia refuerza las críticas a la estrategia militar de De la Espriella: “Las guerras no se ganan en los micrófonos”",
+   "url": "https://elpais.com/america-colombia/2026-11-29/la-escalada-de-violencia-en-colombia-refuerza-las-criticas-a-la-estrategia-militar-de-de-la-espriella-las-guerras-no-se-ganan-en-los-microfonos.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": "Colombia"
+  },
+  {
+   "title": "Santiago Roncagliolo: “Ser ateo es un privilegio burgués”",
+   "url": "https://elpais.com/mexico/2026-11-29/santiago-roncagliolo-ser-ateo-es-un-privilegio-burgues.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Alma Guillermoprieto: “¿Qué es lo que amenaza mi mundo hoy?’ Eso es lo que los lectores quieren saber\"",
+   "url": "https://elpais.com/mexico/2026-11-29/alma-guillermoprieto-que-es-lo-que-amenaza-mi-mundo-hoy-eso-es-lo-que-los-lectores-quieren-saber.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "América Latina: sus voces, sus realidades, sus historias",
+   "url": "https://elpais.com/mexico/2026-11-29/en-vivo-america-latina-sus-voces-sus-realidades-sus-historias.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La caída de la matrícula y la crisis económica disparan el cierre de colegios en Argentina",
+   "url": "https://elpais.com/argentina/2026-11-29/la-caida-de-la-matricula-y-la-crisis-economica-disparan-el-cierre-de-colegios-en-argentina.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": "Argentina"
+  },
+  {
+   "title": "Último viaje a bordo del autobús que unía a Rusia con Europa",
+   "url": "https://elpais.com/internacional/2026-11-29/ultimo-viaje-a-bordo-del-autobus-que-unia-a-rusia-con-europa.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Ni coca ni petróleo: hacer economía en el amazónico Putumayo con turismo y cacao",
+   "url": "https://elpais.com/america-futura/2026-11-29/ni-coca-ni-petroleo-hacer-economia-en-el-amazonico-putumayo-con-turismo-y-cacao.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Sí, debemos sentir pánico por la IA",
+   "url": "https://elpais.com/ideas/2026-11-29/si-debemos-sentir-panico-por-la-ia.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Comunicadoras del territorio: el costo de informar desde los márgenes en Guatemala",
+   "url": "https://elpais.com/america/2026-11-29/comunicadoras-del-territorio-el-costo-de-informar-desde-los-margenes-en-guatemala.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": "Guatemala"
+  },
+  {
+   "title": "Lourdes Prieto, experta en ADN de la policía: “Con una servilleta, podemos estimar la edad, el color de piel y el origen de la persona que la usó”",
+   "url": "https://elpais.com/ciencia/2026-11-29/lourdes-prieto-experta-en-adn-de-la-policia-con-una-servilleta-podemos-estimar-la-edad-el-color-de-piel-y-el-origen-de-la-persona-que-la-uso.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "El centroderecha francés se asoma a una lucha fratricida para buscar un candidato unitario",
+   "url": "https://elpais.com/internacional/2026-11-29/el-centroderecha-frances-se-asoma-a-una-lucha-fratricida-para-buscar-un-candidato-unitario.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Los bonos de los gigantes tecnológicos, más rentabilidad y un riesgo que cala en todo el mercado",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-11-29/los-bonos-de-los-gigantes-tecnologicos-mas-rentabilidad-y-un-riesgo-que-cala-en-todo-el-mercado.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La palabra votar",
+   "url": "https://elpais.com/eps/2026-11-29/la-palabra-votar.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Nuestra Josefina, hoy censurada",
+   "url": "https://elpais.com/opinion/2026-11-29/nuestra-josefina-hoy-censurada.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Lo que Europa se prometió",
+   "url": "https://elpais.com/opinion/2026-11-29/lo-que-europa-se-prometio.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "El Roto: luz que guía",
+   "url": "https://elpais.com/opinion/2026-11-29/el-roto-luz-que-guia.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Una lectora: “¿Tenemos que esperar a que nuestras ciudades y pueblos se conviertan en mares y desiertos?”",
+   "url": "https://elpais.com/opinion/2026-11-29/una-lectora-tenemos-que-esperar-a-que-nuestras-ciudades-y-pueblos-se-conviertan-en-mares-y-desiertos.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Los museos-marca tocan techo tras décadas de expansión internacional",
+   "url": "https://elpais.com/cultura/2026-11-29/los-museos-marca-tocan-techo-tras-decadas-de-expansion-internacional.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Un ballet olvidado, un jardín frente a una central nuclear o 555 sonatas: las obras que legó, a contrarreloj, la generación de artistas diezmada por el sida",
+   "url": "https://elpais.com/icon/2026-11-29/un-ballet-olvidado-un-jardin-frente-a-una-central-nuclear-o-555-sonatas-las-obras-que-lego-a-contrarreloj-la-generacion-de-artistas-diezmada-por-el-sida.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Jerónimo Elespe o el pintor que trabaja a contracorriente de la urgencia contemporánea",
+   "url": "https://elpais.com/eps/2026-11-29/jeronimo-elespe-o-el-pintor-que-trabaja-a-contracorriente-de-la-urgencia-contemporanea.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Los peligros que se esconden en casa para los niños pequeños",
+   "url": "https://elpais.com/mamas-papas/familia/2026-11-29/los-peligros-que-se-esconden-en-casa-para-los-ninos-pequenos.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Dani y la orquídea: una historia de amor inesperada",
+   "url": "https://elpais.com/estilo-de-vida/2026-11-29/dani-y-la-orquidea-una-historia-de-amor-inesperada.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Los locales favoritos de la cocinera Janaína Torres",
+   "url": "https://elpais.com/gastronomia/2026-11-29/los-locales-favoritos-de-la-cocinera-janaina-torres.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "“La huella de Marc Márquez es imborrable”",
+   "url": "https://elpais.com/deportes/motociclismo/2026-11-29/la-huella-de-marc-marquez-es-imborrable.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Cesc, el hijo pródigo y la Oreja de Van Gogh",
+   "url": "https://elpais.com/deportes/futbol/2026-11-29/cesc-el-hijo-prodigo-y-la-oreja-de-van-gogh.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Spain kicks off an electoral supercycle in Europe",
+   "url": "https://english.elpais.com/spain/2026-11-29/spain-kicks-off-an-electoral-supercycle-in-europe.html",
+   "source": "El País América",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La Armada de Chile destaca su rol en la seguridad del Pacífico en foro naval internacional - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSk9zSXRxZXgwdEMwYThKb051cTNJbmxkcUNzMG1VTDJWcTFsUEEzYnlCOG53RGVraFBrLVFKcURQTEdZak1mU2w3dnF3YUJfWXRURDlvWlE0X09JVnVrQTlSME04TGwyeHJ6SHFuSzRNdDM2S0hEbmxUR0FPN012bHRia2ViSWRTd2lOcS1jZVhhSkFHSmthajhGNDNGcEFfNnJKcGNYMXRHV3Y5U1RQM0N2dFhTNFFvNGtIV3JqZ00tX3c?oc=5",
+   "source": "Infodefensa",
+   "date": "2026-11-29",
+   "country": "Chile"
+  },
+  {
+   "title": "Rusia intensifica sus sabotajes en Europa y amplía su guerra híbrida con ataques a ferrocarriles, energía e industria militar - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOZmRmWnZFSk40R1VvMTE2dmJWNTczWDUzV3ZqN1lHck1iSFNJXzYwTVMya2s5N2JvN1dQY3c1dWhnXzlWRHc3aE9fMkpzZGtOYVVkelRGNnJ4aHFpTS1jZVZiU0ZWVkVJc3hFYUx6VnVvbW4tSjcxUDluTk1mcnhJbXJqb1dpNGVDN1NwalA0ZmVLd0NJeUZzcVZYa0drQ2d4LVU1OGhKT3VFNnlYMExHd2V5ODVqaUNHM000STk4MFE5dEM3WER2ZFFSalJCejlLOU5HbzB3RzJHYWFDbDU2SXV0cFNMWFRRejZmSzhxTGhudm1ocGc?oc=5",
+   "source": "Infodefensa",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Reino Unido destina 9.100 millones de euros a acelerar el mantenimiento y la preparación para el combate de sus submarinos nucleares - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPMzhfajZ6emkxSWtnUGYtVVVUeUp1ZVNsVUlBaS02elRlX1hkVGRpVnFKSy1WcmVuUmIwSXB4RUxrbjdGTndrdGc5V3JWZVN4V2xZXzVrbjF2MDZSdG1pSGxxSGJrbGg1bXUtX2IwcjNFRklQQndyWVVvcVpKWmMtbDJPX0dHWU5TM2tva2VIX1IxazlsVmpSMzFManBfN1J1SlJNOFNSdXlTVlR0R0ZLVVZCaUlLT3h1UjVXNG45bEhLZGtER0pGTk9YQ3VZakl3TUlYQ05ITk02cm12ODRITlhub0t6UkRhYmxDalVieEd1QQ?oc=5",
+   "source": "Infodefensa",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Petrismo, contra las cuerdas por casos de presuntos títulos falsos: el rastro de las trampas en las hojas de vida que investiga la justicia",
+   "url": "https://www.eltiempo.com/politica/partidos-politicos/petrismo-contra-las-cuerdas-por-casos-de-presuntos-titulos-falsos-el-rastro-de-las-trampas-en-las-hojas-de-vida-que-investiga-la-justicia-3605214",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Presidencia afirmó que el esquema de protección del expresidente Gustavo Petro se mantiene, según lo que dicta la ley",
+   "url": "https://www.eltiempo.com/politica/gobierno/presidencia-afirmo-que-el-esquema-de-proteccion-del-expresidente-gustavo-petro-se-mantiene-segun-lo-que-dicta-la-ley-3605280",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La puja en Creemos por el candidato a suceder a Federico Gutiérrez en la Alcaldía de Medellín / En Secreto",
+   "url": "https://www.eltiempo.com/politica/partidos-politicos/la-puja-en-creemos-por-el-candidato-a-suceder-a-federico-gutierrez-en-la-alcaldia-de-medellin-en-secreto-3605209",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "‘El Pacto Histórico no puede lavarse las manos en el caso de Luz Verónica Estrada’: Jennifer Pedraza",
+   "url": "https://www.eltiempo.com/politica/congreso/el-pacto-historico-no-puede-lavarse-las-manos-en-el-caso-de-luz-veronica-estrada-jennifer-pedraza-3605223",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "‘Es esencial una relación sólida tanto con el Partido Demócrata como con el Partido Republicano’: canciller Omar Bula",
+   "url": "https://www.eltiempo.com/politica/gobierno/es-esencial-una-relacion-solida-tanto-con-el-partido-democrata-como-con-el-partido-republicano-canciller-omar-bula-3605201",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Presidente Abelardo De la Espriella explica más detalles de su propuesta de Salario Solidario: invita a empresarios y cajas de compensación",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-explica-mas-detalles-de-su-propuesta-de-salario-solidario-invita-a-empresarios-y-cajas-de-compensacion-3605273",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Presidente Abelardo De La Espriella anunció que presentará al Congreso la ‘Ley Arias Cabrales’ para militares y policías procesados o condenados",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncio-que-presentara-al-congreso-la-ley-arias-cabrales-para-militares-y-policias-procesados-o-condenados-3605244",
+   "source": "El Tiempo Colombia",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Más allá de la entrega: cómo evaluar y enseñar en la era de la IA",
+   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-educacion/mas-alla-de-la-entrega-como-evaluar-y-ensenar-en-la-era-de-la-ia/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Comience el domingo 29 de noviembre de 2026 con estas columnas de opinión",
+   "url": "https://www.lasillavacia.com/en-vivo/comience-el-domingo-29-de-noviembre-de-2026-con-estas-columnas-de-opinion/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Diez años después: perdimos, ganamos y aún podemos construir",
+   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/diez-anos-despues-perdimos-ganamos-y-aun-podemos-construir/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "La política de alimentación y nutrición de De la Espriella es para el país de hace 20 años",
+   "url": "https://www.lasillavacia.com/red-de-expertos/red-social/la-politica-de-alimentacion-y-nutricion-de-de-la-espriella-es-para-el-pais-de-hace-20-anos/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "San Andrés y Providencia: piratas y puritanos.",
+   "url": "https://www.lasillavacia.com/podcasts/san-andres-y-providencia-piratas-y-puritanos/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "El costo de ser un medio incómodo",
+   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-derecho-constitucional/el-costo-de-ser-un-medio-incomodo/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "En ByViral24 todos los caminos conducen a Helvin Cano, el líder de abelardistas.com",
+   "url": "https://www.lasillavacia.com/silla-nacional/en-byviral24-todos-los-caminos-conducen-a-helvin-cano-el-lider-de-abelardistas-com/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Lo que cambió y lo que no en 10 años del Acuerdo de Paz",
+   "url": "https://www.lasillavacia.com/silla-academica/lo-que-cambio-y-lo-que-no-en-10-anos-del-acuerdo-de-paz/",
+   "source": "La Silla Vacía",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Objetos prohibidos en la FIL",
+   "url": "https://zetatijuana.com/2026/11/objetos-prohibidos-en-la-fil/?utm_source=rss&utm_medium=rss&utm_campaign=objetos-prohibidos-en-la-fil",
+   "source": "Zeta Tijuana",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "En Tijuana: Investiga FGE incendios de negocios por amenazas y cobro de piso",
+   "url": "https://zetatijuana.com/2026/11/en-tijuana-investiga-fge-incendios-de-negocios-por-amenazas-y-cobro-de-piso/?utm_source=rss&utm_medium=rss&utm_campaign=en-tijuana-investiga-fge-incendios-de-negocios-por-amenazas-y-cobro-de-piso",
+   "source": "Zeta Tijuana",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "FBI reconoce a fuerzas mexicanas por captura de “El Chapo Isidro”, a quien FGR busca vincular a proceso",
+   "url": "https://zetatijuana.com/2026/11/fbi-reconoce-a-fuerzas-mexicanas-por-captura-de-el-chapo-isidro-a-quien-fgr-busca-vincular-a-proceso/?utm_source=rss&utm_medium=rss&utm_campaign=fbi-reconoce-a-fuerzas-mexicanas-por-captura-de-el-chapo-isidro-a-quien-fgr-busca-vincular-a-proceso",
+   "source": "Zeta Tijuana",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "El abrazo negado: padre del preso político César Omaña murió sin poder despedirse",
+   "url": "https://runrun.es/noticias/626633/el-abrazo-negado-padre-del-preso-politico-cesar-omana-murio-sin-poder-despedirse/",
+   "source": "Runrun.es",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Ecuador elige autoridades locales en comicios marcados por suspensión de partido opositor",
+   "url": "https://www.elnacional.com/2026/11/ecuador-elige-autoridades-locales-en-comicios-marcados-por-suspension-de-partido-opositor/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Raúl Fernández venció en la despedida de Marc Márquez, que acabó segundo",
+   "url": "https://www.elnacional.com/2026/11/raul-fernandez-vencio-en-la-despedida-de-marc-marquez-que-acabo-segundo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Detuvieron a una mujer que intentó vender a un perro que estaba reportado como extraviado en Anzoátegui",
+   "url": "https://www.elnacional.com/2026/11/detuvieron-a-una-mujer-que-intento-vender-a-un-perro-que-estaba-reportado-como-extraviado-en-anzoategui/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Elecciones en España: la participación roza el 46% y supera en cinco puntos la de 2023",
+   "url": "https://www.elnacional.com/2026/11/elecciones-en-espana-la-participacion-roza-el-46-y-supera-en-cinco-puntos-la-de-2023/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Consejo Superior de la Democracia Cristiana pide elecciones presidenciales y cuestiona avances de la cuarta ronda de diálogo",
+   "url": "https://www.elnacional.com/2026/11/consejo-superior-de-la-democracia-cristiana-pide-elecciones-presidenciales-y-cuestiona-avances-de-la-cuarta-ronda-de-dialogo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Espacio Público contabiliza 13 sitios web bloqueados y 21 con anomalías moderadas en Venezuela",
+   "url": "https://www.elnacional.com/2026/11/espacio-publico-contabiliza-13-sitios-web-bloqueados-y-21-con-anomalias-moderadas-en-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Víctimas drogadas y violadas por sus maridos y por desconocidos reclaman reformas en Reino Unido",
+   "url": "https://www.elnacional.com/2026/11/victimas-drogadas-y-violadas-por-sus-maridos-y-por-desconocidos-reclaman-reformas-en-reino-unido/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Copiloto que murió en accidente de helicóptero en Perú había trasladado al papa León XIV",
+   "url": "https://www.elnacional.com/2026/11/copiloto-que-murio-en-accidente-de-helicoptero-en-peru-habia-trasladado-al-papa-leon-xiv/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Peru"
+  },
+  {
+   "title": "Asesinaron a una abuela y a su nieta dentro de su casa en Barinas presuntamente por celos",
+   "url": "https://www.elnacional.com/2026/11/asesinaron-a-una-abuela-y-a-su-nieta-dentro-de-su-residencia-en-barinas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Abascal anima a votar el 29N sin miedo y sin pesimismo y pide una participación masiva",
+   "url": "https://www.elnacional.com/2026/11/abascal-anima-a-votar-el-29n-sin-miedo-y-sin-pesimismo-y-pide-una-participacion-masiva/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "OMS insta a EE UU que levante las sanciones sobre Cuba por su impacto sobre la salud",
+   "url": "https://www.elnacional.com/2026/11/oms-insta-a-ee-uu-que-levante-las-sanciones-sobre-cuba-por-su-impacto-sobre-la-salud/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Cuba"
+  },
+  {
+   "title": "Irak condena a cadena perpetua a siete franceses por pertenecer al grupo EI",
+   "url": "https://www.elnacional.com/2026/11/irak-condena-a-cadena-perpetua-a-siete-franceses-por-pertenecer-al-grupo-ei/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Premio Mujer Analítica 2026 distinguió a 11 referentes del liderazgo femenino en Venezuela",
+   "url": "https://www.elnacional.com/2026/11/premio-mujer-analitica-2026-distinguio-a-11-referentes-del-liderazgo-femenino-en-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Análisis de entorno: “Venezuela Renace”, una transición sin dueño",
+   "url": "https://www.elnacional.com/2026/11/analisis-de-entorno-venezuela-renace-una-transicion-sin-dueno/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Mike Love, cofundador de los Beach Boys, murió a los 85 años de edad",
+   "url": "https://www.elnacional.com/2026/11/mike-love-cofundador-de-los-beach-boys-murio-a-los-85-anos-de-edad/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Sánchez llama a votar en masa para frenar a la derecha en España",
+   "url": "https://www.elnacional.com/2026/11/sanchez-llama-a-votar-en-masa-para-frenar-a-la-derecha-en-espana/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Alberto Núñez Feijóo llama a votar \"con memoria, convicción y sin miedo” tras sufragar en Madrid",
+   "url": "https://www.elnacional.com/2026/11/alberto-nunez-feijoo-llama-a-votar-con-memoria-conviccion-y-sin-miedo-tras-sufragar-en-madrid/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Abrieron los colegios electorales en España para las elecciones generales anticipadas",
+   "url": "https://www.elnacional.com/2026/11/abrieron-los-colegios-electorales-en-espana-para-las-elecciones-generales-anticipadas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Bravos fabricó 12 carreras en un inning con Amarista como líder ofensivo y arrolló a Magallanes en Porlamar",
+   "url": "https://www.elnacional.com/2026/11/bravos-fabrico-12-carreras-en-un-inning-con-amarista-como-lider-ofensivo-y-arrollo-a-magallanes-en-porlamar/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Venezuela aplastó a Cuba con 17 triples en la jornada final de los Preclasificatorios al FIBA AmeriCup 2029",
+   "url": "https://www.elnacional.com/2026/11/venezuela-aplasto-a-cuba-con-17-triples-en-la-jornada-final-de-los-preclasificatorios-al-fiba-americup-2029/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Robert Pérez Jr. volteó el juego con un jonrón y Caribes superó a Águilas en Puerto La Cruz",
+   "url": "https://www.elnacional.com/2026/11/robert-perez-jr-volteo-el-juego-con-un-jonron-y-caribes-supero-a-aguilas-en-puerto-la-cruz/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Luisangel Acuña y Danry Vásquez castigaron al pitcheo de Leones en triunfo de Cardenales en el Monumental",
+   "url": "https://www.elnacional.com/2026/11/luisangel-acuna-y-danry-vasquez-castigaron-al-pitcheo-de-leones-en-triunfo-de-cardenales-en-la-rinconada/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Gorkys Hernández despachó un jonrón de tres carreras y Tigres cortó racha de Tiburones en Maracay",
+   "url": "https://www.elnacional.com/2026/11/gorkys-hernandez-despacho-un-jonron-de-tres-carreras-y-tigres-freno-a-tiburones-en-maracay/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Al menos 30 familias resultaron afectadas por la crecida de la quebrada La Ratona en Táchira",
+   "url": "https://www.elnacional.com/2026/11/crecida-de-la-quebrada-la-ratona-dejo-30-familias-afectadas-y-25-viviendas-anegadas-en-santa-ana-de-tachira/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "SELA y CAF convocan I Conferencia Regional sobre Terremotos y Comunidades Resilientes en Caracas",
+   "url": "https://www.elnacional.com/2026/11/sela-y-caf-convocan-i-conferencia-regional-sobre-terremotos-y-comunidades-resilientes-en-caracas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Señal del canal RCN regresó a Venezuela tras más de nueve años fuera de las cableoperadoras",
+   "url": "https://www.elnacional.com/2026/11/senal-del-canal-rcn-regreso-a-venezuela-tras-mas-de-nueve-anos-fuera-del-aire/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Miyamoto aseguró que el 90% de las estructuras afectadas por los terremotos en Venezuela ya fueron intervenidas",
+   "url": "https://www.elnacional.com/2026/11/el-90-de-las-estructuras-afectadas-por-los-sismos-fueron-intervenidas-segun-miyamoto/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Foro Penal postuló a dos abogados con 16 y 21 años de experiencia como magistrados del TSJ",
+   "url": "https://www.elnacional.com/2026/11/foro-penal-postulo-a-dos-abogados-con-16-y-21-anos-de-experiencia-como-magistrados-del-tsj/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Detuvieron a hombre por asesinar a su hermana y obligar a un taxista a ayudarlo a deshacerse del cuerpo",
+   "url": "https://www.elnacional.com/2026/11/detuvieron-a-un-hombre-por-asesinar-a-su-hermana-y-obligar-a-un-taxista-a-ayudarlo-a-deshacerse-del-cuerpo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "- La Nación",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcy1WeTNxX0gzV2hVcVJfUXJRM3dMOVhWYzdDVjhBanRPazN6VDF2YmEtMGc2ODhSRWhrSU9PRmo1VUY2RnQ5SlYyb3BaTVBrTWxtRFlucnZmQ1JLQTZJZDlXRWc0TUd5U1NOV2ItNmFOUnkzeFlfcGhXblpjV0lGRWxpVTNxVWE4VGk3NjNHYWlyN2E3RzFmdzRDa3EwdG5MV3ZDSHQyengxem8tMVgxS3VXRFpNQktyVk4yUkt1ZUV4OC1uSklWS2FzcVI4M0k?oc=5",
+   "source": "La Nación Argentina",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Las visiones políticas contrapuestas que reflejan la España dividida que acude a las urnas - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM2lVRVJwUzJvMDkwNllzRlBOU2V5SFVVRWU3MUY0TDlxV284QzNaaGgtWWYyYWNjWEhheWk3NWVRbGwzZElDQ016UmpNVzRWZjVvX0tFLTZ5aWlSR2tSakJfdHRWa1V2Zm9tUzdHSjllMTAyQkVhYjM4Z001MFU0SzUyYUNOQ3dZVXFxNGh6U19Vb0gzQnJVM0k5eThLTEh1WG1rZzlGemNsX0wwQmFOTHpzTmFwaUYwMG14UDRWSDRVanZKdlV4WXYwcmZ4MG9DU25rbTBWVQ?oc=5",
+   "source": "La Nación Argentina",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Não aceitamos anistia a quem planejou golpe, diz presidente do PT antes de reunião de Lula com PL",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/nao-aceitamos-anistia-a-quem-planejou-golpe-diz-presidente-do-pt-antes-de-reuniao-de-lula-com-pl.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Fachin diz que não cabe a ele indicar nome para o STF e que Senado deve analisar escolha de Lula",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-nao-cabe-a-ele-indicar-nome-para-o-stf-e-que-senado-deve-analisar-escolha-de-lula.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Lula participa de corrida do MEC ao lado de Janja, ministros e Janones",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "MST volta a subir o tom contra Desenvolvimento Agrário em meio a definição de novo governo",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mst-volta-a-subir-o-tom-contra-desenvolvimento-agrario-em-meio-a-definicao-de-novo-governo.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "PSDB, sem novos líderes, perde espaço e não se recupera da aposta no antipetismo",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/psdb-sem-novos-lideres-perde-espaco-e-nao-se-recupera-da-aposta-no-antipetismo.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Brasil não mudou de lado entre os dois turnos da eleição; mudou de eleitorado",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/brasil-nao-mudou-de-lado-entre-os-dois-turnos-da-eleicao-mudou-de-eleitorado.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": "Brazil"
+  },
+  {
+   "title": "Há algum parafuso solto na comemoração de Alckmin no Ministério da Segurança Pública",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/ha-algum-parafuso-solto-na-comemoracao-de-alckmin-no-ministerio-da-seguranca-publica.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Governo quer idade mínima e freio a conflito de interesse em reforma do Judiciário, e STF mira lentidão",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Diferente de Levy, Trabuco é uma pessoa jeitosa, mas tem muito a aprender com antecessor",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/diferente-de-levy-trabuco-e-uma-pessoa-jeitosa-mas-tem-muito-a-aprender-com-antecessor.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-29",
+   "country": null
+  },
+  {
+   "title": "Hungarian riot police detain migrants, including 'terrorist' - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSnhENDQzTDdkd0E4X0libzBiRzRMZWlCWEFLZzFfWjMzeXd3MzhRMm5YVS1FdHBua25QOWRLbTRnMUF3aEE3d2ZkSDNseXFGdWdXaGZlanU3bGp5bl91Q3JmUWdnaFMxV0hic3dxY2RxY0JJQ2tCWlJuX0RoeGx2cV9iQXNiV0h2NnlBN1ZlaWkyYmJoTHlGUG1DQTc5a0U0XzhuN1FlWFRVLXVyMUprcmlDNA?oc=5",
+   "source": "Reuters LatAm",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "At least 9 reported killed across Ukraine, while Russia downs near-record number of drones - AP News",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbEN2eWpEYnUtZ2NrX1RpUU8xRGc1ckpRQzBhdElncEpiLTNZeGFLeVlwUS10Y2p4eEdKYW5IWXFsQ0c4cHlkckxVM09qVW1tcURfRW9xYmg5b3U4dkpkRmEzZU5KMDVld29ycjM3Rms2aTFqcnVFUDJXM3JsZ0ZxNW5VcXJfQUhPT05mQm13SDNFcWFsdjZZLXFlUkFudEJxN0NScjdmbWxHUFE1bGpOcA?oc=5",
+   "title": "Voters delivered a rebuke. But Trump is sticking to his agenda - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSTFwWFpWV1dIMVdveDdWZWMxQnZLWHpVNHM2bDZlLUFTSHJoYXhWRV9wV0F5VzJjUXNFcG82Zm9jdkh2NFBwYkN5NmV2YnNlZUxwQlFKLU9CTDhZRnRRdHZacEMtNE1ydTZDbWl0SVJBdUNFZ0NwWGVFUlNwajZhN3plSG9JdFJiX1FUSUZsWWdiQ29wTUhmLUhNYnFZUklMaXNKbkk0YTJ3X3BlSXJZSVEzbW9vbXNEeFE?oc=5",
    "source": "AP LatAm — Emergencies & Elections",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWjRuNThwR0c4LU54RVBVM3kzcFFCOGFmR0szVnA2SUI1aW55bTMtWWlvZ1FYLUVLZmNEYk1HM2ZGZmotc09Wck9ySldYcW9zTWZaeUw5eFVoNUxrcFo0aDNmejFnbzkwTmNhRDUyamhlWHpWNTFwb1BiRUlqV0ZMUllxV3lnU2NzYnlfSUhNWUVyV09WcE9wN0pmeGp5d011djRj?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Doctors Without Borders condemns Israeli strike that killed 2 Gaza staff, and other Mideast news - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd19UM1d3dHFXQ1ZyOGUzMFV1UlNHNDlRQTE2cWppTmFfd19UOTlFbWtxZkp6bXpTYTRDdXRXM1dEREhxZXhScER4bUh3MVF2a0xnY0J6QnM5WkpUSm5JaFl0b0s5QkE5OVBTV2dMMFdXU2U2cU1HSU5PeVhaM0QzMm1UZlV4NnpOa3k1RlFRckdmek02R0NDNTRBS0thY3hGUXZackthM2FKZTN4dDlWTjBhLWNaSHk2clkta253MWlUWjQ?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
+   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
    "date": "2026-11-28",
    "country": null
   },
@@ -67,25 +781,32 @@
    "country": null
   },
   {
+   "title": "Las elecciones locales en Ecuador enfrentan a Daniel Noboa con el correísmo bajo inhabilitación - EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVHI0RUdRaGZ2aUdCUmxQWjk1VDRRWThWVE9HaXd5dWtOSkliQm5GRVhzYmZab3lva0Z2dGU0WGs3ZXJDanN6WW95RF8weW1sUC1zSllaNG1IUXpUM09wT1BWU0JrV1NyN0dxZjc2TW5sLWk3OVdSNklwVXdYRm9GZTMyRld4OS1rVnRMSmIwTm5Faktya2FsN2VHVzJUUGRONDFPZHVKTE1vUQ?oc=5",
+   "source": "EFE",
+   "date": "2026-11-28",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Ecuador cierra sus fronteras terrestres para impedir el ingreso de extranjeros durante las elecciones - EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUlKdnpTWTNxNWlxbkE5RlhCRXFfQnM1cGwtcHBwN1I1UXVTd2o2V1lOdER0UU5TUVZQUlV6UndmaUdNZGE4VHhHQkhUNmZCX0NuNnBMbm1Jc0F5SFVIX2o3U21ESzc3ejNpTC15WjN1M3hRY2p1SW1Oa1dxY3BwTlJCWFZLbENteXJmdVJDeXl2Zw?oc=5",
+   "source": "EFE",
+   "date": "2026-11-28",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Costa Rica bars UN Special Rapporteur from entering country for award",
+   "url": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Americas",
+   "date": "2026-11-28",
+   "country": "Costa Rica"
+  },
+  {
    "title": "Eight killed in Peruvian military helicopter crash",
    "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Americas",
    "date": "2026-11-28",
    "country": null
-  },
-  {
-   "title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
-   "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
-   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-28",
-   "country": "Argentina"
   },
   {
    "title": "De España a Uruguay, la herramienta interactiva que permite ver la crisis global de vivienda país por país (y las posibles soluciones)",
@@ -102,6 +823,13 @@
    "country": null
   },
   {
+   "title": "El país cuya revolución solar ha sido tan exitosa que su red eléctrica se está desmoronando",
+   "url": "https://www.bbc.com/mundo/articles/c9y7rgpe5dp8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
    "title": "¿Por qué la temperatura corporal de los humanos se ha reducido en los últimos 150 años?",
    "url": "https://www.bbc.com/mundo/articles/c62kek7gyy3qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -109,9 +837,37 @@
    "country": null
   },
   {
-   "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU sobre los territorios palestinos",
+   "title": "El Tribunal del Mar rechaza el reclamo de Argentina para frenar Sea Lion, el proyecto petrolero británico en las islas Malvinas/Falklands",
+   "url": "https://www.bbc.com/mundo/articles/ck7v21npjpz5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "\"Estoy aquí para hablar de Palestina, si la noticia soy yo no habré tenido éxito\": Francesca Albanese llega a México tras serle negado el ingreso a Costa Rica",
+   "url": "https://www.bbc.com/mundo/articles/cqwy4wwde8l4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "\"Ni EE.UU. llegó tan lejos\": por qué Costa Rica le impidió la entrada al país a Francesca Albanese, relatora especial de la ONU para los territorios palestinos",
    "url": "https://www.bbc.com/mundo/articles/cmpqrv8e8n32o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
+   "date": "2026-11-28",
+   "country": "Costa Rica"
+  },
+  {
+   "title": "Rivers overflow in Peru and Ecuador as powerful El Niño drenches region",
+   "url": "https://www.theguardian.com/world/2026/nov/28/rivers-overflow-peru-ecuador-powerful-el-nino-drenches-region",
+   "source": "The Guardian LatAm",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Costa Rica bars UN rapporteur on Palestinian territories from entering the country",
+   "url": "https://www.theguardian.com/world/2026/nov/28/costa-rica-bars-un-rapporteur-francesca-albanese-palestinian-territories",
+   "source": "The Guardian LatAm",
    "date": "2026-11-28",
    "country": "Costa Rica"
   },
@@ -130,106 +886,15 @@
    "country": "Argentina"
   },
   {
-   "title": "La victoria del PSOE y otras sorpresas posibles, según las encuestas",
-   "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-11-28/la-victoria-del-psoe-y-otras-sorpresas-posibles-segun-las-encuestas.html",
+   "title": "Italia sigue buscando la agenda roja de Borsellino: guía del laberinto de los misterios de la Mafia",
+   "url": "https://elpais.com/internacional/2026-11-28/italia-sigue-buscando-la-agenda-roja-de-borsellino-guia-del-laberinto-de-los-misterios-de-la-mafia.html",
    "source": "El País América",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "De la Espriella apoya a Vox y dice sobre Abascal: “España se merece un presidente como tú”",
-   "url": "https://elpais.com/america-colombia/2026-11-28/de-la-espriella-apoya-a-vox-y-dice-sobre-abascal-espana-se-merece-un-presidente-como-tu.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Blindaje frente a la desestabilización rusa y el riesgo de ciberataques ante el 29-N",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-28/blindaje-frente-a-la-desestabilizacion-rusa-y-el-riesgo-de-ciberataques-ante-el-29-n.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Las cosas por su nombre",
-   "url": "https://elpais.com/opinion/2026-11-28/las-cosas-por-su-nombre.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El último domingo, el próximo lunes",
-   "url": "https://elpais.com/ideas/2026-11-28/el-ultimo-domingo-el-proximo-lunes.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Capitalismo de Estado a la estadounidense: cómo Trump normaliza la injerencia en las grandes empresas",
-   "url": "https://elpais.com/us/2026-11-28/capitalismo-de-estado-a-la-estadounidense-como-trump-normaliza-la-injerencia-en-las-grandes-empresas.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Cuando blindar el sistema lo hace caer: cómo la inteligencia artificial está acelerando los fallos tecnológicos en EE UU",
-   "url": "https://elpais.com/us/2026-11-28/cuando-blindar-el-sistema-lo-hace-caer-como-la-inteligencia-artificial-esta-acelerando-los-fallos-tecnologicos-en-ee-uu.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Los soldados amputados en la guerra de Ucrania que anhelan regresar a Colombia: “El dolor mental es casi tan duro como el físico”",
-   "url": "https://elpais.com/america-colombia/2026-11-28/los-soldados-amputados-en-la-guerra-de-ucrania-que-anhelan-regresar-a-colombia-el-dolor-mental-es-casi-tan-duro-como-el-fisico.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": "Colombia"
-  },
-  {
-   "title": "Los hombres de Alberto Fujimori regresan al corazón del poder en Perú",
-   "url": "https://elpais.com/america/2026-11-28/los-hombres-de-alberto-fujimori-regresan-al-corazon-del-poder-en-peru.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": "Peru"
-  },
-  {
-   "title": "Costa Rica desata una tormenta diplomática tras denegar la entrada de la relatora de la ONU Francesca Albanese",
-   "url": "https://elpais.com/america/2026-11-28/costa-rica-desata-una-tormenta-diplomatica-tras-denegar-la-entrada-de-la-relatora-de-la-onu-francesca-albanese.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": "Costa Rica"
-  },
-  {
-   "title": "Germán González, el trailero que sobrevivió a los narcobloqueos tras la captura del Chapo Isidro: “Me vi muy en la orilla. Fue aterrador”",
-   "url": "https://elpais.com/mexico/2026-11-28/german-gonzalez-el-trailero-que-sobrevivio-a-los-narcobloqueos-tras-la-captura-del-chapo-isidro-me-vi-muy-en-la-orilla-fue-aterrador.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Los municipios de Ecuador votan bajo el asedio del crimen organizado",
-   "url": "https://elpais.com/america/2026-11-28/los-municipios-de-ecuador-votan-bajo-el-asedio-del-crimen-organizado.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": "Ecuador"
-  },
-  {
-   "title": "De la Espriella multiplica los frentes de su cruzada contra los gremios",
-   "url": "https://elpais.com/america-colombia/2026-11-28/de-la-espriella-multiplica-los-frentes-de-su-cruzada-contra-los-gremios.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Trump se irá, pero EE UU ya no volverá: Europa necesita salvarse por sí sola",
-   "url": "https://elpais.com/ideas/2026-11-28/trump-se-ira-pero-ee-uu-ya-no-volvera-europa-necesita-salvarse-por-si-sola.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Videoanálisis | La historia de Ximena Santaolalla rompe décadas de silencio",
-   "url": "https://elpais.com/mexico/2026-11-28/videoanalisis-la-historia-de-ximena-santaolalla-rompe-decadas-de-silencio.html",
+   "title": "Francesca Albanese, relatora de la ONU: “Acusarme de terrorista es una declaración de guerra a mi mandato y a mi reputación”",
+   "url": "https://elpais.com/america/2026-11-28/francesca-albanese-relatora-de-la-onu-acusarme-de-terrorista-es-una-declaracion-de-guerra-a-mi-mandato-y-a-mi-reputacion.html",
    "source": "El País América",
    "date": "2026-11-28",
    "country": null
@@ -242,172 +907,11 @@
    "country": null
   },
   {
-   "title": "La controvertida apuesta de la India y China por incorporar su medicina tradicional en la OMS: “La economía es lo que rige todo esto”",
-   "url": "https://elpais.com/sociedad/2026-11-28/la-controvertida-apuesta-de-la-india-y-china-por-incorporar-su-medicina-tradicional-en-la-oms-la-economia-es-lo-que-rige-todo-esto.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Los 60 años del emblemático disco con el que Violeta Parra tocó lo más alto de la creación latinoamericana",
-   "url": "https://elpais.com/chile/2026-11-28/los-60-anos-del-emblematico-disco-con-el-que-violeta-parra-toco-lo-mas-alto-de-la-creacion-latinoamericana.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Nacer o descubrirse negro en Brasil",
-   "url": "https://elpais.com/internacional/historias-de-corresponsal/2026-11-28/nacer-o-descubrirse-negro-en-brasil.html",
+   "title": "André Janones, the strategist who leads Lula’s digital army in Brazil: ‘I want to help put an end to the global far right’",
+   "url": "https://english.elpais.com/international/2026-11-28/andre-janones-the-strategist-who-leads-lulas-digital-army-in-brazil-i-want-to-help-put-an-end-to-the-global-far-right.html",
    "source": "El País América",
    "date": "2026-11-28",
    "country": "Brazil"
-  },
-  {
-   "title": "Una avalancha de robots humanoides chinos en busca de empleo para hacer la colada, planchar o cocinar un filete",
-   "url": "https://elpais.com/tecnologia/2026-11-28/una-avalancha-de-robots-humanoides-chinos-en-busca-de-empleo-para-hacer-la-colada-planchar-o-cocinar-un-filete.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El director de la agencia nuclear de la ONU designa a un alto cargo de Putin para dirigir un departamento clave de la organización",
-   "url": "https://elpais.com/internacional/2026-11-28/el-director-de-la-agencia-nuclear-de-la-onu-designa-a-un-alto-cargo-de-putin-para-dirigir-un-departamento-clave-de-la-organizacion.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El ejército israelí mata a dos guardas de seguridad en un ataque a una clínica de Médicos sin Fronteras en Gaza",
-   "url": "https://elpais.com/internacional/2026-11-28/el-ejercito-israeli-mata-a-dos-guardas-de-seguridad-en-un-ataque-a-una-clinica-de-medicos-sin-fronteras-en-gaza.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Los rohinyás esperan que el Tribunal Penal Internacional haga justicia",
-   "url": "https://elpais.com/internacional/2026-11-28/los-rohinyas-esperan-que-el-tribunal-penal-internacional-haga-justicia.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El Gobierno iraquí intenta recuperar el control de su petróleo frente a los kurdos y las milicias",
-   "url": "https://elpais.com/internacional/2026-11-28/el-gobierno-iraqui-intenta-recuperar-el-control-de-su-petroleo-frente-a-los-kurdos-y-las-milicias.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Plus Ultra busca un comprador entre pequeñas aerolíneas para evitar un largo proceso ante Competencia",
-   "url": "https://cincodias.elpais.com/companias/2026-11-28/plus-ultra-busca-un-comprador-entre-pequenas-aerolineas-para-evitar-un-largo-proceso-ante-competencia.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Rodrigo Valdés, director de Asuntos Fiscales del FMI: “La situación fiscal en España requiere atención a las pensiones”",
-   "url": "https://elpais.com/economia/2026-11-28/rodrigo-valdes-director-de-asuntos-fiscales-del-fmi-la-situacion-fiscal-en-espana-requiere-atencion-a-las-pensiones.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El negocio de los gimnasios sigue al alza, y seis de cada diez cadenas prevé elevar sus precios",
-   "url": "https://cincodias.elpais.com/companias/2026-11-28/el-negocio-de-los-gimnasios-sigue-al-alza-y-seis-de-cada-diez-cadenas-preve-elevar-sus-precios.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "De Belém a Antalya, ¿qué pueden enseñar las diferencias entre los pueblos a la cooperación climática?",
-   "url": "https://elpais.com/america-futura/2026-11-28/de-belem-a-antalya-que-pueden-ensenar-las-diferencias-entre-los-pueblos-a-la-cooperacion-climatica.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Mal hecho",
-   "url": "https://elpais.com/opinion/2026-11-28/mal-hecho.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "El Roto: el voto obrero",
-   "url": "https://elpais.com/opinion/2026-11-28/el-roto-el-voto-obrero.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "David le hace un rasguño a Goliat",
-   "url": "https://elpais.com/opinion/2026-11-28/david-le-hace-un-rasguno-a-goliat.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Miles de lagos y charcas emergen en el mapa de los Pirineos: “Siempre nos habíamos preguntado cuántos habría en total”",
-   "url": "https://elpais.com/clima-y-medio-ambiente/2026-11-28/miles-de-lagos-y-charcas-emergen-en-el-mapa-de-los-pirineos-siempre-nos-habiamos-preguntado-cuantos-habria-en-total.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "José Ortega, el pintor exiliado del franquismo que triunfó en Italia y es un gran desconocido en España",
-   "url": "https://elpais.com/eps/2026-11-28/jose-ortega-el-pintor-exiliado-del-franquismo-que-triunfo-en-italia-y-es-un-gran-desconocido-en-espana.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Hallados en Maastricht los posibles restos mortales de soldados de los Tercios",
-   "url": "https://elpais.com/cultura/2026-11-28/hallados-en-maastricht-los-posibles-restos-mortales-de-soldados-de-los-tercios.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Remi Wolf se sube a la noria",
-   "url": "https://elpais.com/babelia/2026-11-28/remi-wolf-se-sube-a-la-noria.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Baobabs africanos de contrabando, el último capricho de los superricos de Europa del Este",
-   "url": "https://elpais.com/planeta-futuro/2026-11-28/baobabs-africanos-de-contrabando-el-ultimo-capricho-de-los-superricos-de-europa-del-este.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Ser la pareja invisible: cuando la relación se vive en privado pero se niega en público",
-   "url": "https://elpais.com/estilo-de-vida/2026-11-28/ser-la-pareja-invisible-cuando-la-relacion-se-vive-en-privado-pero-se-niega-en-publico.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "“El TikTok del porno”: la aplicación con la que las creadoras de contenido sexual quieren recuperar el control",
-   "url": "https://elpais.com/icon/2026-11-28/el-tiktok-del-porno-la-aplicacion-con-la-que-las-creadoras-de-contenido-sexual-quieren-recuperar-el-control.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "¿Caduca el aceite de oliva?",
-   "url": "https://elpais.com/gastronomia/2026-11-28/caduca-el-aceite-de-oliva.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "La Fábrica vuelve al Bernabéu vestida de albiazul",
-   "url": "https://elpais.com/deportes/futbol/2026-11-28/la-fabrica-vuelve-al-bernabeu-vestida-de-albiazul.html",
-   "source": "El País América",
-   "date": "2026-11-28",
-   "country": null
   },
   {
    "title": "Estados Unidos refuerza la cooperación militar con Belice y Guatemala contra el narcotráfico - Infodefensa",
@@ -417,149 +921,128 @@
    "country": null
   },
   {
-   "title": "Presidente Abelardo de la Espriella anuncia la expulsión de 14 extranjeros de Santander: estas son las conductas que motivaron la medida",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-la-expulsion-de-14-extranjeros-de-santander-estas-son-las-conductas-que-motivaron-la-medida-3605162",
+   "title": "Países Bajos será el séptimo miembro de la Organización Conjunta de Cooperación en Materia de Armamento (Occar) tras formalizar su adhesión - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLXByMVgwMUV5cmlGTnBDaHVxN0gxOHRWcGo0LWVMT05jeDUzdGw1R2Rwc3paZTRsR2lnaVllaW44cXhDbl9vdzk4UjN5bDlIajZfRlI0UzZ5cjNGZHhYbVRDRU05ZWhCVGp3OUNtR05DVVZZdXZaQXR2dFRoTUYzVjJyYWJlR2RZelJwUGpDaVlDRnhnclRJZmFtZnhFTmdoYlZYeUpnRFkwTDJVdlNGZkNxN3ZlVFhfY3ZkejQxRUNNM01EXzRMVFZFal9hSXdWNUdKREpLb2ZyOE9iMnB6Uml4MFd6RTJ6M1QzUFZmekwzQWdNMnZ2VDhtN0I?oc=5",
+   "source": "Infodefensa",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Presidente Abelardo De La Espriella denunció irregularidades en la entrega de ayudas a víctimas del conflicto con recursos incautados en la Dian",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-denuncio-irregularidades-en-la-entrega-de-ayudas-a-victimas-del-conflicto-con-recursos-incautados-en-la-dian-3605220",
    "source": "El Tiempo Colombia",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Fedegán se pronunció sobre polémica entre José Félix Lafaurie y presidente Abelardo De La Espriella por presencia de Iván Cepeda en Congreso Ganadero",
-   "url": "https://www.eltiempo.com/politica/gobierno/fedegan-se-pronuncio-sobre-polemica-entre-jose-felix-lafaurie-y-presidente-abelardo-de-la-espriella-por-presencia-de-ivan-cepeda-en-congreso-ganadero-3605046",
+   "title": "Presidente Abelardo De La Espriella vuelve a tomar partido en elecciones internacionales: ahora respalda a Santiago Abascal, líder de Vox, en España",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-vuelve-a-tomar-partido-en-elecciones-internacionales-ahora-respalda-a-santiago-abascal-lider-de-vox-en-espana-3605177",
    "source": "El Tiempo Colombia",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "MinCiencias apuesta por reconectar el ecosistema científico",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-ciencia-e-innovacion/minciencias-apuesta-por-reconectar-el-ecosistema-cientifico/",
+   "title": "MinMinas reconoce riesgo de racionamiento y anuncia marcador diario",
+   "url": "https://www.lasillavacia.com/en-vivo/minminas-reconoce-riesgo-de-racionamiento-y-anuncia-marcador-diario/",
    "source": "La Silla Vacía",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Colombia no puede salir de la crisis fiscal solo recortando",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-social/colombia-no-puede-salir-de-la-crisis-fiscal-solo-recortando/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": "Colombia"
-  },
-  {
-   "title": "Pedraza denuncia que el Dapre contrató a cofundadora de la fundación de la primera dama",
-   "url": "https://www.lasillavacia.com/en-vivo/pedraza-denuncia-que-el-dapre-contrato-a-cofundadora-de-la-fundacion-de-la-primera-dama/",
+   "title": "Universidad Sergio Arboleda entrega doctorado honoris causa a Abelardo",
+   "url": "https://www.lasillavacia.com/en-vivo/universidad-sergio-arboleda-otorga-doctorado-honoris-causa-a-abelardo/",
    "source": "La Silla Vacía",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Espejo para un Narciso",
-   "url": "https://www.lasillavacia.com/opinion/espejo-para-un-narciso/",
-   "source": "La Silla Vacía",
+   "title": "¿Cómo busca Cali recuperar la seguridad? Operativos, tecnología y oportunidades para los jóvenes - Revista Semana",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQclFwdVoxMHA5bUNyNFRwZnhSdjZYMTZtNC1QNTIyYzh4alhEMUd6cWIzLWU3aFN4TF8yemcyZjZwQnhwVUVRMzhXVzFQNmwwSkdYY3duNFhLaFJsQWE2VllSYmllR183R2Z5N3o3cWU1LWxuX2wwMkdTcms5bFJWOF9LM19YNHBXUlFWb0ROT1p1REZ3ZHVqc092T1Q1TkFodW81clprbk9VUVRSdjFfemo2ckNxVW12aDI4WmpHVkdfNXlaUTJSVHhsSGw4NktLRV9YNVZUMzRqc016Y0RGX3J30gHnAUFVX3lxTFA5anZ3TmpxTk9yV3dNUTZfYmpvTFhLME5kMWd2dy01aTdkUFViZV9jR09ja3pTdGFJRnNHUUJDZ1NLZ1JxQjgyQnFwOTh5bUx3QkhHSWxoNFpieHR6OEF0ZzRDNmQyeXBEeFBsaXJXT1IwZVFXSHVtSWVDNHhJNzhfWkYwakZ4MlY1a001WHdBel85eWNtbW1nT05MWUM3QkdKSlY1OGxXdXlVdWtsbEJ3ZXUtY2xETlJJOTByVFMtRGpGMW9KTG9RWXByUlZweEhDaHY4VHNjTVItcXB3ajJ3U09GbFFicw?oc=5",
+   "source": "Semana Colombia",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Salario mínimo 2027",
-   "url": "https://www.lasillavacia.com/red-de-expertos/salario-minimo-2027/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Colombia: ni negacionista ni protagonista en una COP31 poco célebre y otras noticias",
-   "url": "https://www.lasillavacia.com/en-vivo/colombia-ni-negacionista-ni-protagonista-en-una-cop31-poco-celebre-y-otras-noticias/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": "Colombia"
-  },
-  {
-   "title": "Puja de populismos",
-   "url": "https://www.lasillavacia.com/opinion/puja-de-populismos/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Los atentados no demuestran que los grupos estén derrotados",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/los-atentados-no-demuestran-que-los-grupos-esten-derrotados/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "“Independientemente de qué gobierno venga o pase, no volvemos al conflicto”",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-la-paz/independientemente-de-que-gobierno-venga-o-pase-no-volvemos-al-conflicto/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Duerma informado con las claves de este 27 de noviembre de 2026",
-   "url": "https://www.lasillavacia.com/en-vivo/duerma-informado-con-las-claves-de-este-27-de-noviembre-de-2026/",
-   "source": "La Silla Vacía",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "FGR catea cuatro domicilios en CDMX, por presunta corrupción en el INE",
-   "url": "https://zetatijuana.com/2026/11/fgr-catea-cuatro-domicilios-en-cdmx-por-presunta-corrupcion-en-el-ine/?utm_source=rss&utm_medium=rss&utm_campaign=fgr-catea-cuatro-domicilios-en-cdmx-por-presunta-corrupcion-en-el-ine",
+   "title": "Señalan a nuera de provocar incendio en salón de belleza “By Queen”",
+   "url": "https://zetatijuana.com/2026/11/senalan-a-nuera-de-provocar-incendio-en-salon-de-belleza-by-queen/?utm_source=rss&utm_medium=rss&utm_campaign=senalan-a-nuera-de-provocar-incendio-en-salon-de-belleza-by-queen",
    "source": "Zeta Tijuana",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "En Tijuana y Rosarito oleaje de 3.5 m; en Ensenada, supera pronóstico",
-   "url": "https://zetatijuana.com/2026/11/en-tijuana-y-rosarito-oleaje-de-3-5-m-en-ensenada-supera-pronostico/?utm_source=rss&utm_medium=rss&utm_campaign=en-tijuana-y-rosarito-oleaje-de-3-5-m-en-ensenada-supera-pronostico",
+   "title": "Playas de Tijuana continúan rebasando límites sanitarios",
+   "url": "https://zetatijuana.com/2026/11/playas-de-tijuana-continuan-rebasando-limites-sanitarios/?utm_source=rss&utm_medium=rss&utm_campaign=playas-de-tijuana-continuan-rebasando-limites-sanitarios",
    "source": "Zeta Tijuana",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Hombres armados matan a Julio César Osuna, regidor del PVEM, en el sector Isla Musala de Culiacán",
-   "url": "https://zetatijuana.com/2026/11/hombres-armados-matan-a-julio-cesar-osuna-regidor-del-pvem-en-el-sector-isla-musala-de-culiacan/?utm_source=rss&utm_medium=rss&utm_campaign=hombres-armados-matan-a-julio-cesar-osuna-regidor-del-pvem-en-el-sector-isla-musala-de-culiacan",
+   "title": "“La FIL debe seguir siendo un lugar en el que ninguna mayoría crea poseer toda la verdad”: Trinidad Padilla",
+   "url": "https://zetatijuana.com/2026/11/la-fil-debe-seguir-siendo-un-lugar-en-el-que-ninguna-mayoria-crea-poseer-toda-la-verdad-trinidad-padilla/?utm_source=rss&utm_medium=rss&utm_campaign=la-fil-debe-seguir-siendo-un-lugar-en-el-que-ninguna-mayoria-crea-poseer-toda-la-verdad-trinidad-padilla",
+   "source": "Zeta Tijuana",
+   "date": "2026-11-28",
+   "country": "Trinidad and Tobago"
+  },
+  {
+   "title": "“Necesitamos recuperar la civilidad”: Gioconda Belli",
+   "url": "https://zetatijuana.com/2026/11/necesitamos-recuperar-la-civilidad-gioconda-belli/?utm_source=rss&utm_medium=rss&utm_campaign=necesitamos-recuperar-la-civilidad-gioconda-belli",
    "source": "Zeta Tijuana",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "IMCO: Tijuana es décima en competitividad y enfrenta rezagos en seguridad, movilidad y servicios",
-   "url": "https://zetatijuana.com/2026/11/imco-tijuana-es-decima-en-competitividad-y-enfrenta-rezagos-en-seguridad-movilidad-y-servicios/?utm_source=rss&utm_medium=rss&utm_campaign=imco-tijuana-es-decima-en-competitividad-y-enfrenta-rezagos-en-seguridad-movilidad-y-servicios",
+   "title": "El Niño elevará el nivel del mar y traerá más lluvias a Ensenada",
+   "url": "https://zetatijuana.com/2026/11/el-nino-elevara-el-nivel-del-mar-y-traera-mas-lluvias-a-ensenada/?utm_source=rss&utm_medium=rss&utm_campaign=el-nino-elevara-el-nivel-del-mar-y-traera-mas-lluvias-a-ensenada",
    "source": "Zeta Tijuana",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Servicios de defensoría pública han incrementado 30% durante 2026 en BC",
-   "url": "https://zetatijuana.com/2026/11/servicios-de-defensoria-publica-han-incrementado-30-durante-2026-en-bc/?utm_source=rss&utm_medium=rss&utm_campaign=servicios-de-defensoria-publica-han-incrementado-30-durante-2026-en-bc",
+   "title": "Cobro electrónico en gasolineras y casetas, difícil de aplicar en zonas rurales",
+   "url": "https://zetatijuana.com/2026/11/cobro-electronico-en-gasolineras-y-casetas-dificil-de-aplicar-en-zonas-rurales/?utm_source=rss&utm_medium=rss&utm_campaign=cobro-electronico-en-gasolineras-y-casetas-dificil-de-aplicar-en-zonas-rurales",
    "source": "Zeta Tijuana",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Últimos detalles para la inauguración de la FIL 40",
-   "url": "https://zetatijuana.com/2026/11/ultimos-detalles-para-la-inauguracion-de-la-fil-40/?utm_source=rss&utm_medium=rss&utm_campaign=ultimos-detalles-para-la-inauguracion-de-la-fil-40",
+   "title": "Detienen a cuatro en Querétaro y Tijuana por presuntamente traficar personas de Brasil hacia EE.UU.",
+   "url": "https://zetatijuana.com/2026/11/detienen-a-cuatro-en-queretaro-y-tijuana-por-presuntamente-traficar-personas-de-brasil-hacia-ee-uu/?utm_source=rss&utm_medium=rss&utm_campaign=detienen-a-cuatro-en-queretaro-y-tijuana-por-presuntamente-traficar-personas-de-brasil-hacia-ee-uu",
    "source": "Zeta Tijuana",
+   "date": "2026-11-28",
+   "country": "Brazil"
+  },
+  {
+   "title": "Frente Antiimperialista rechaza visita de Pete Hegseth y denuncia acuerdos bajo coacción",
+   "url": "https://runrun.es/noticias/626624/frente-antiimperialista-rechaza-visita-de-pete-hegseth-y-denuncia-acuerdos-bajo-coaccion/",
+   "source": "Runrun.es",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Hotel Rosarito demolerá 75% de su muelle por daños del oleaje",
-   "url": "https://zetatijuana.com/2026/11/hotel-rosarito-demolera-75-de-su-muelle-por-danos-del-oleaje/?utm_source=rss&utm_medium=rss&utm_campaign=hotel-rosarito-demolera-75-de-su-muelle-por-danos-del-oleaje",
-   "source": "Zeta Tijuana",
+   "title": "Shenzhen: la paz de las potencias, la incertidumbre de las naciones",
+   "url": "https://runrun.es/opinion/626617/trilateral-de-shenzhen/",
+   "source": "Runrun.es",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Piden investigar a propietarios de EcoWaste por hallazgos de restos humanos",
-   "url": "https://zetatijuana.com/2026/11/piden-investigar-a-propietarios-de-ecowaste-por-hallazgos-de-restos-humanos/?utm_source=rss&utm_medium=rss&utm_campaign=piden-investigar-a-propietarios-de-ecowaste-por-hallazgos-de-restos-humanos",
-   "source": "Zeta Tijuana",
+   "title": "Machado promete libre mercado y respeto a la propiedad ante productores de Portuguesa",
+   "url": "https://runrun.es/noticias/626615/machado-promete-libre-mercado-y-respeto-a-la-propiedad-ante-productores-de-portuguesa/",
+   "source": "Runrun.es",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Con la FIL 40 inicia “una aventura quijotesca”: Marisol Schulz",
-   "url": "https://zetatijuana.com/2026/11/con-la-fil-40-inicia-una-aventura-quijotesca-marisol-schulz/?utm_source=rss&utm_medium=rss&utm_campaign=con-la-fil-40-inicia-una-aventura-quijotesca-marisol-schulz",
-   "source": "Zeta Tijuana",
+   "title": "La paciencia y el proceso",
+   "url": "https://runrun.es/opinion/626612/transicion-venezolana-5/",
+   "source": "Runrun.es",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Dinorah Figuera celebra derogar la Ley Simón Bolívar y exige reparar a las víctimas",
+   "url": "https://runrun.es/noticias/626599/dinorah-figuera-celebra-derogar-la-ley-simon-bolivar-y-exige-reparar-a-las-victimas/",
+   "source": "Runrun.es",
    "date": "2026-11-28",
    "country": null
   },
@@ -578,11 +1061,186 @@
    "country": null
   },
   {
-   "title": "«Si no atajas la corrupción, el dinero no va a alcanzar»: trabajadores critican la estrategia de aumento salarial del Rodrigato",
-   "url": "https://runrun.es/noticias/626582/si-no-atajas-la-corrupcion-el-dinero-no-va-a-alcanzar-trabajadores-critican-la-estrategia-de-aumento-salarial-del-rodrigato/",
-   "source": "Runrun.es",
+   "title": "McDonald’s anunció reapertura en Catia La Mar y guaireños recordaron su ayuda a los afectados por los terremotos",
+   "url": "https://www.elnacional.com/2026/11/mcdonalds-reabrio-sucursal-en-catia-la-mar-tras-los-terremotos-y-reciben-mensajes-de-agradecimiento-de-los-guairenos/",
+   "source": "El Nacional Venezuela",
    "date": "2026-11-28",
    "country": null
+  },
+  {
+   "title": "Descubrieron un laboratorio subterráneo de marihuana oculto bajo un parque infantil en España",
+   "url": "https://www.elnacional.com/2026/11/descubren-un-laboratorio-donde-fabricaban-sustancias-prohibidas-bajo-un-parque-infantil-en-espana/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Formación en derechos humanos busca dotar a ciudadanos en las regiones ante la crisis de servicios y el Estado de Derecho",
+   "url": "https://www.elnacional.com/2026/11/formacion-en-derechos-humanos-busca-dotar-a-ciudadanos-en-las-regiones-ante-la-crisis-de-servicios-y-el-estado-de-derecho/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Baruta se prepara para la carrera 21K con cierres en importantes arterias viales y tres desvíos habilitados",
+   "url": "https://www.elnacional.com/2026/11/baruta-se-prepara-para-la-carrera-21k-con-cierres-en-importantes-arterias-viales-y-tres-desvios-habilitados/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Economista Asdrúbal Oliveros señaló que consumo en Caracas sigue limitado pese a ofertas del Black Friday",
+   "url": "https://www.elnacional.com/2026/11/el-consumo-en-caracas-crecio-levemente-durante-el-black-friday-segun-asdrubal-oliveros/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Sismo de magnitud 5 sacudió California y obligó a un avión a abortar su aterrizaje",
+   "url": "https://www.elnacional.com/2026/11/sismo-de-magnitud-5-sacudio-en-california-y-obligo-a-un-avion-a-abortar-su-aterrizaje/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Venezolanos con solicitudes de asilo pendientes son detenidos por ICE durante una cita migratoria en Florida",
+   "url": "https://www.elnacional.com/2026/11/padre-e-hijo-venezolanos-enfrentan-riesgo-de-deportacion-tras-acudir-a-una-cita-migratoria-con-ice/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Director de la OMS alertó que terremotos agravó crisis hospitalaria tras evaluaciones de 26 centros de salud",
+   "url": "https://www.elnacional.com/2026/11/terremotos-en-venezuela-dejaron-operativas-solo-6-de-cada-10-camas-hospitalarias-en-caracas-alerto-director-de-la-oms/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Localizaron a empresario de 63 años tras tres días desaparecido en Yaracuy",
+   "url": "https://www.elnacional.com/2026/11/localizaron-a-empresario-de-63-anos-tras-tres-dias-desaparecido-en-yaracuy/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Educadores jubilados protestaron en Aragua por suspensión de atención médica y bajos salarios",
+   "url": "https://www.elnacional.com/2026/11/educadores-jubilados-en-aragua-reclaman-la-restitucion-de-los-beneficios-de-salud/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Protestaron frente a la Gobernación de Guárico por constantes apagones en San Juan de los Morros",
+   "url": "https://www.elnacional.com/2026/11/habitantes-de-san-juan-de-los-morros-protestaron-frente-a-la-gobernacion-de-guarico-por-apagones-de-hasta-siete-horas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "María Corina Machado se reunió en Araure con productores, reconoció su esfuerzo y el trabajo de los periodistas",
+   "url": "https://www.elnacional.com/2026/11/maria-corina-machado-se-reunio-en-araure-con-productores-agricolas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Al menos cuatro muertos al caer un autobús a un abismo tras un choque en Honduras",
+   "url": "https://www.elnacional.com/2026/11/al-menos-cuatro-muertos-al-caer-un-autobus-a-un-abismo-tras-un-choque-en-honduras/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": "Honduras"
+  },
+  {
+   "title": "OpenAI contrademanda a Apple por robo de secretos industriales",
+   "url": "https://www.elnacional.com/2026/11/openai-contrademanda-a-apple-por-robo-de-secretos-industriales/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Pidieron libertad inmediata para Leidy Méndez, la colombiana de 20 años que lleva dos años presa en Venezuela",
+   "url": "https://www.elnacional.com/2026/11/pidieron-libertad-inmediata-para-leidy-mendez-la-colombiana-de-20-anos-que-lleva-dos-anos-presa-en-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Rocío San Miguel señaló que comienza alineación con EE UU tras creación del Comando de Sistemas No Tripulados de la FANB",
+   "url": "https://www.elnacional.com/2026/11/rocio-san-miguel-senalo-que-comienza-clara-alineacion-con-ee-uu-con-creacion-del-comando-de-sistemas-no-tripulados-de-la-fanb/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Colombia expulsa a 14 venezolanos por reiterados problemas de convivencia",
+   "url": "https://www.elnacional.com/2026/11/colombia-expulsa-a-14-venezolanos-por-reiterados-problemas-de-convivencia/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": "Colombia"
+  },
+  {
+   "title": "Explosión junto a una escuela deja 10 estudiantes muertos en Afganistán",
+   "url": "https://www.elnacional.com/2026/11/explosion-junto-a-una-escuela-deja-10-estudiantes-muertos-en-afganistan/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Reabre el Museo Lalique en Francia, a 5 meses del robo de joyas de 4,5 millones de euros",
+   "url": "https://www.elnacional.com/2026/11/reabre-el-museo-lalique-en-francia-a-5-meses-del-robo-de-joyas-de-45-millones-de-euros/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Familiares denuncian irregularidades y presunta extorsión tras condena de 14 años contra un joven en Bolívar",
+   "url": "https://www.elnacional.com/2026/11/familiares-denuncian-irregularidades-y-presunta-extorsion-tras-condena-de-14-anos-contra-un-joven-en-bolivar/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Simpatizantes del oficialismo impidieron jornada de ayuda humanitaria de la ONG en Los Teques",
+   "url": "https://www.elnacional.com/2026/11/simpatizantes-del-oficialismo-impidieron-jornada-de-ayuda-humanitaria-de-la-ong-en-los-teques/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "María Corina Machado pidió fijar fecha para elecciones en vez de cambiar leyes: \"El país tiene una urgencia\"",
+   "url": "https://www.elnacional.com/2026/11/maria-corina-machado-pidio-fijar-fecha-para-elecciones-en-vez-de-cambiar-leyes-el-pais-tiene-una-urgencia/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Funvisis registró tres temblores en menos de cinco horas cerca de la Isla La Tortuga este sábado",
+   "url": "https://www.elnacional.com/2026/11/funvisis-registro-tres-temblores-en-menos-de-cinco-horas-cerca-de-la-isla-la-tortuga-este-sabado/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Tribunal del Mar rechaza las medidas cautelares pedidas por Argentina en disputa sobre las Malvinas",
+   "url": "https://www.elnacional.com/2026/11/tribunal-del-mar-rechaza-las-medidas-cautelares-pedidas-por-argentina-en-disputa-sobre-las-malvinas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Denuncian que sobres del PP contienen papeletas del Senado marcadas para el PSOE",
+   "url": "https://www.elnacional.com/2026/11/denuncian-que-sobres-del-pp-contienen-papeletas-del-senado-marcadas-para-el-psoe/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Alto funcionario del Pentágono afirmó que EE UU trabajará con Venezuela para \"cazar y matar narcoterroristas\"",
+   "url": "https://www.elnacional.com/2026/11/alto-funcionario-del-pentagono-afirmo-que-ee-uu-trabajara-con-venezuela-para-cazar-y-matar-narcoterroristas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-11-28",
+   "country": "Venezuela"
   },
   {
    "title": "Advierten que nuevas normas europeas condicionarán las exportaciones del campo venezolano",
@@ -634,132 +1292,6 @@
    "country": null
   },
   {
-   "title": "Bezzecchi logra la pole del GP de Valencia de MotoGP por delante de Márquez",
-   "url": "https://www.elnacional.com/2026/11/bezzecchi-logra-la-pole-del-gp-de-valencia-de-motogp-por-delante-de-marquez/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Centrados en la Gente advierte que la deuda venezolana supera los 237.500 millones de dólares y exige frenar acuerdos sin legitimidad ni análisis técnico",
-   "url": "https://www.elnacional.com/2026/11/centrados-en-la-gente-advierte-que-la-deuda-venezolana-supera-los-237-500-millones-de-dolares-y-exige-frenar-acuerdos-sin-legitimidad-ni-analisis-tecnico/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "María Sol Pérez Schael: \"El individualismo cimarrón es la piedra que cargamos los venezolanos\"",
-   "url": "https://www.elnacional.com/2026/11/maria-sol-perez-schael-el-individualismo-cimarron-es-la-piedra-que-cargamos-los-venezolanos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Delcy Rodríguez ordena la creación del comando de sistema no tripulado en la Fuerza Armada",
-   "url": "https://www.elnacional.com/2026/11/delcy-rodriguez-ordena-la-creacion-del-comando-de-sistema-no-tripulado-en-la-fuerza-armada/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Más de 38,6 millones de electores están llamados a las urnas este domingo en España",
-   "url": "https://www.elnacional.com/2026/11/mas-de-386-millones-de-electores-estan-llamados-a-las-urnas-este-domingo-en-espana/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Galería Avanti celebra el Día del Músico con un encuentro dedicado a la industria musical",
-   "url": "https://www.elnacional.com/2026/11/galeria-avanti-celebra-el-dia-del-musico-con-un-encuentro-dedicado-a-la-industria-musical/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Exmilitar de inteligencia del Ejército español asegura que España reclama un presidente que no improvise",
-   "url": "https://www.elnacional.com/2026/11/exmilitar-de-inteligencia-del-ejercito-espanol-asegura-que-espana-reclama-un-presidente-que-no-improvise/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Jean-Marc Laforêt: \"Hacer desaparecer la Casa de América Latina en París sería una señal incomprensible\"",
-   "url": "https://www.elnacional.com/2026/11/jean-marc-laforet-hacer-desaparecer-la-casa-de-america-latina-en-paris-seria-una-senal-incomprensible/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Un coctel de magistrados bajo sospecha: sancionados, señalados y cuestionados",
-   "url": "https://www.elnacional.com/2026/11/un-coctel-de-magistrados-bajo-sospecha-sancionados-senalados-y-cuestionados/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Caribes cortó su mala racha y se desquitó de Magallanes con un sexto inning de cinco carreras",
-   "url": "https://www.elnacional.com/2026/11/caribes-corto-su-mala-racha-y-se-desquito-de-magallanes-con-un-sexto-inning-de-cinco-carreras/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Tiburones sumó cuatro triunfos al hilo con paliza a Águilas en el Universitario",
-   "url": "https://www.elnacional.com/2026/11/borrador-automatico-3tiburones-sumo-cuatro-triunfos-al-hilo-con-paliza-a-aguilas-en-el-universitario/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Carlos Pérez disparó dos jonrones y Bravos vapuleó a Cardenales en Porlamar",
-   "url": "https://www.elnacional.com/2026/11/carlos-perez-disparo-dos-jonrones-y-bravos-vapuleo-a-cardenales-en-porlamar/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Leones remontó en el octavo y venció por segunda vez consecutiva a Tigres en el Monumental",
-   "url": "https://www.elnacional.com/2026/11/leones-remonto-en-el-octavo-y-vencio-por-segunda-vez-consecutiva-a-tigres-en-la-rinconada/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Venezuela aplastó a Barbados y selló su pase a los Clasificatorios al FIBA AmeriCup 2029",
-   "url": "https://www.elnacional.com/2026/11/venezuela-aplasto-a-barbados-y-sello-su-pase-a-los-clasificatorios-al-fiba-americup-2029/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Sindicatos, estudiantes y ONG convocan jornada de impugnaciones contra postulados al máximo tribunal el 2 de diciembre",
-   "url": "https://www.elnacional.com/2026/11/sindicatos-estudiantes-y-ong-convocan-jornada-de-impugnaciones-contra-postulados-al-maximo-tribunal-el-2-de-diciembre/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Una intoxicación masiva afecta a más de 100 personas en dos liceos del estado Táchira",
-   "url": "https://www.elnacional.com/2026/11/una-intoxicacion-masiva-afecta-a-mas-de-100-personas-en-dos-liceos-del-estado-tachira/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "Director de la OMS recorrió zonas de La Guaira afectadas por los terremotos de junio",
-   "url": "https://www.elnacional.com/2026/11/director-de-la-oms-recorrio-zonas-de-la-guaira-afectadas-por-los-terremotos-de-junio/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": null
-  },
-  {
-   "title": "\"Ni lo intentes\": La nueva campaña de Estados Unidos para advertir a las caravanas migrantes que la frontera con México sigue cerrada",
-   "url": "https://www.elnacional.com/2026/11/ni-lo-intentes-la-nueva-campana-de-estados-unidos-para-advertir-a-las-caravanas-migrantes-que-la-frontera-con-mexico-sigue-cerrada/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-28",
-   "country": "Mexico"
-  },
-  {
    "title": "Presidenta Keiko Fujimori y su homólogo de Bolivia, Rodrigo Paz lideran Encuentro Presidencial y VII Gabinete Binacional - tvperu.gob.pe",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT0JQbUFYaW44SXU4aHprYkZGMldxRjIxZlViM1pmbkFfZ2p3enZpOTY1UWR4T2ttQjhWdS1RUjA4bVE2VWtrSkhUZklBek5mQkpqMGZ3NUtndk9xX1BrRHFRVFcwRDFVV21pZ0hPSEgyWUZwOHJJMGR5T1ltMXlCU0ZVY1loRFhZY1h3REhrVFoxSXJaTE1vZExrMG1WWHB0alZXZ1FQU0ZSdEpSOVp3U3BXT2wybVNYV0JjbTM5N3hiQQ?oc=5",
    "source": "Peru MINDEF",
@@ -767,16 +1299,86 @@
    "country": "Bolivia"
   },
   {
-   "title": "Néstor García Canclini: \" “Hay una desposesión que nos reduce de ciudadanos a usuarios” - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTFpkclVWVDU3Q3NEMTVKaDBuYXQ4dWIyWUQtdlI3c0Vmbnd1LXpJc3FmZkZoYmZUMVBqbU5CTW9HRS1lb3VLNU1aazgwRm9sMWR0VUhJcEFMTjJNWEFqeGdxYzY0bVZwX3RfcVRxQnF0T0M1TTZweElqZXJBSEpfV1ZKZFlLd2VhZmxCaFVNRWd2MUFTVS1tb1J1b0tvdW9yUENqQ0IzcmV6OE9iTVYwaWg5MTc0M1JzS2U0ZU44VlVUZENYYTU2aw?oc=5",
+   "title": "Entrevista a María Corina Machado: “Estamos listos para asumir el poder” - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkxTdzBVcjAyang0aXFjMVY3Y0NuQm1uWUNQQjdsVkdVTmd6endDMzZqczhMbVJaeDFBcWl0cHU1MzVLRFBoS3JEemFLcm1ubldNVG1GcHA1MF9uVmxBdjlkV25vS2ZYdGNsaVBwakU3SWJUMTl3d3JDaFFzWXFtaHpjUWswUG1WX0lOLTgxdGhGTkJTb0lYVXFTaTNQYUExOGtxTHl4amhMOUo1ZHdLWGpxekMtT1pLeDhj?oc=5",
    "source": "La Nación Argentina",
    "date": "2026-11-28",
    "country": null
   },
   {
-   "title": "Entrevista a María Corina Machado: “Estamos listos para asumir el poder” - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRkxTdzBVcjAyang0aXFjMVY3Y0NuQm1uWUNQQjdsVkdVTmd6endDMzZqczhMbVJaeDFBcWl0cHU1MzVLRFBoS3JEemFLcm1ubldNVG1GcHA1MF9uVmxBdjlkV25vS2ZYdGNsaVBwakU3SWJUMTl3d3JDaFFzWXFtaHpjUWswUG1WX0lOLTgxdGhGTkJTb0lYVXFTaTNQYUExOGtxTHl4amhMOUo1ZHdLWGpxekMtT1pLeDhj?oc=5",
+   "title": "Un día entre tanques, helicópteros y bombas: cómo es por dentro un ejercicio militar de las FFAA en una playa bonaerense - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPRE5XaF9WS1ZTT29tRWxDU3pUX2QzdWd3empVWTZsMGhrQlUxaUYwQTRBMVhYNGhjbGhfaXk4d2ZnejBiTVR0cUNVR0xLdW1GNkcxRFNqd29Sbl81cmlzVFZGZGpiNVpNVG5qRHAzNTlXSzM0QVBRQlNqaTZ0bW00R2VKazFMY0Z0WGhPaHNkRzZOdWRLRGlfak4wU25GU0JqYWNaTkFzQ2EzdHpTeGFpN0xLY09oV3VmTXBDRWU3ZWozU0liUHVmSDl1WVdzWC1GYlB0bFcwM1hIRFJWa0xr?oc=5",
    "source": "La Nación Argentina",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Emiliano Pinsón anunció que el tratamiento contra el Parkinson \"no va bien\" y volverá a la Argentina - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVlhpYUZvdHJzOG5rbElTamdydzhZUUJySkplNHVEc2RfWHZYSTZTS1puSGJSRHlYUGYyVUlvcEZaTnk0YmplbWt0bVhqWmFVbmlJbi1kVzFVQ00tbmNyblNkZ1dSemFTQ3hBRGJTbjFsbHZLUEhydmRWaUs5THBkVlRUNFB4QlZVRGxEOUYtMGdVNlFpTjZpZGx3MUhOSm11Y2haeVAtMHg4OF9UZVJxXzdubEJZOXMydzhROE9YNTR1THJPZTA0VHdvZVRfYS1XTDYzX1QtQjZ1ODdRM24zb193?oc=5",
+   "source": "La Nación Argentina",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Vecinos alertaron por disparos y fueron encontrados dentro de un automóvil los cuerpos baleados de dos jóvenes - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEpRVVRZZVVCQWhUYnhFSUduM21jR3BaN2tQb3NGaUJJanA3TEU2bW5SZHc3SV93TXdqVjdNTUhNQlpUMmc3My1NUklRbld1em9vSTRVOHcyYTlscWkyb2ZncWRYYkVxOTF4cWJwQmx3UXRERmRiTzNHR2xKZGU5dnY0NDVMajJSZFUzMUdxRzZFZnFtR1VIelN1UW1tdUljNExtSVd2TEdFXzQwbmpiLWI2UERJZENtcEZ5YXM3djlvMTlwaWFRZVhncDZlc1JuWWhMOWFvYldFUU9GT2JnM1Bfdw?oc=5",
+   "source": "La Nación Argentina",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Valdemar terá reunião com Lula e diz que PL não fará oposição radical se houver indulto por 8/1",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/valdemar-tera-reuniao-com-lula-e-diz-que-pl-nao-fara-oposicao-radical-se-houver-indulto-por-81.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Milei diz não ter interesse em ser convidado para a posse de Lula",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/11/milei-diz-nao-ter-interesse-em-ser-convidado-para-a-posse-de-lula.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Podemos conversa com emissários de Lula e quer indicar deputado para o governo",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Kim apresenta projeto que condiciona aumento de salário de parlamentares a plebiscito",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/kim-apresenta-projeto-que-condiciona-aumento-de-salario-de-parlamentares-a-plebiscito.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Estradas sem controle turbinam devastação e crime organizado na Amazônia, diz filha de Chico Mendes",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/estradas-sem-controle-turbinam-devastacao-e-crime-organizado-na-amazonia-diz-filha-de-chico-mendes.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Ex-ouvidor da polícia em gestões tucanas de SP apoia Alckmin para Segurança",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/ex-ouvidor-da-policia-em-gestoes-tucanas-de-sp-apoia-alckmin-para-seguranca.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Ministro da Educação diz estudar ampliação do Pé-de-Meia para alunos de até 29 anos da EJA",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/ministro-da-educacao-diz-estudar-ampliacao-do-pe-de-meia-para-alunos-de-ate-29-anos-da-eja.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Por que Lula escolheu Trabuco?",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/11/por-que-lula-escolheu-trabuco.shtml",
+   "source": "Folha de S.Paulo",
    "date": "2026-11-28",
    "country": null
   },
@@ -879,6 +1481,104 @@
    "country": null
   },
   {
+   "title": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
+   "url": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict",
+   "source": "Al Jazeera English",
+   "date": "2026-11-28",
+   "country": "Costa Rica"
+  },
+  {
+   "title": "Why Mexico’s drug kingpins are suddenly falling one by one",
+   "url": "https://nypost.com/2026/11/28/opinion/why-mexicos-drug-kingpins-are-suddenly-falling-one-by-one/",
+   "source": "New York Post",
+   "date": "2026-11-28",
+   "country": "Mexico"
+  },
+  {
+   "title": "Pregnant US inmate escapes from custody after taking control of prison vehicle during fast-food stop",
+   "url": "https://timesofindia.indiatimes.com/world/us/pregnant-us-inmate-escapes-from-custody-after-taking-control-of-prison-vehicle-during-fast-food-stop/articleshow/136246572.cms",
+   "source": "The Times of India",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Watch: Indian man carrying gold jewellery in car shot at 30 times on Peru highway",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/watch-indian-man-carrying-gold-jewellery-in-car-shot-at-30-times-on-peru-highway/articleshow/136238886.cms",
+   "source": "The Times of India",
+   "date": "2026-11-28",
+   "country": "Peru"
+  },
+  {
+   "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
+   "url": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo",
+   "source": "BBC News",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Zapatistas begin a 'Tour for Life' from Chiapas to Mexico City to meet with families of disappeared",
+   "url": "https://abcnews.com/International/wireStory/zapatistas-begin-tour-life-chiapas-mexico-city-meet-138493688",
+   "source": "Abcnews.com",
+   "date": "2026-11-28",
+   "country": "Mexico"
+  },
+  {
+   "title": "El Nino-linked deluges flood cities in Peru, Ecuador",
+   "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-linked-deluges-flood-cities-in-peru-ecuador",
+   "source": "Al Jazeera English",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+   "url": "https://abcnews.com/International/wireStory/argentina-loses-bid-halt-oil-drilling-off-nearby-138495184",
+   "source": "Abcnews.com",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Court rejects Argentina’s request to stop UK oil activity near Falklands",
+   "url": "https://www.aljazeera.com/news/2026/11/28/court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands",
+   "source": "Al Jazeera English",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Argentina's bid to halt oil drilling off Falkland Islands rejected",
+   "url": "https://www.cbsnews.com/news/argentina-united-kingdom-falkland-islands-oil-drilling-international-court/",
+   "source": "CBS News",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Argentina loses bid to block oil drilling near British-controlled Falkland Islands",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/argentina-loses-bid-to-block-oil-drilling-near-british-controlled-falkland-islands/articleshow/136246846.cms",
+   "source": "The Times of India",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+   "source": "BBC News",
+   "date": "2026-11-28",
+   "country": "Argentina"
+  },
+  {
+   "title": "UN chief frontrunner urged to speak out over Albanese detention",
+   "url": "https://www.aljazeera.com/news/2026/11/28/un-chief-frontrunner-urged-to-speak-out-over-albanese-detention-2",
+   "source": "Al Jazeera English",
+   "date": "2026-11-28",
+   "country": null
+  },
+  {
+   "title": "Costa Rica draws UN backlash for denying entry to its Palestinian rights expert",
+   "url": "https://timesofindia.indiatimes.com/world/rest-of-world/costa-rica-draws-un-backlash-for-denying-entry-to-its-palestinian-rights-expert/articleshow/136237802.cms",
+   "source": "The Times of India",
+   "date": "2026-11-28",
+   "country": "Costa Rica"
+  },
+  {
    "title": "Sinaloa Cartel",
    "url": "https://insightcrime.org/mexico-organized-crime-news/sinaloa-cartel-profile/",
    "source": "InSight Crime",
@@ -886,127 +1586,8 @@
    "country": null
   },
   {
-   "title": "Zelenskyy urges US to pressure Putin and questions Trump’s reference to Putin as a ‘friend’ - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHZncjd6TjJOQy1tZVlWUVowZ0hBY2NWMjN2d1k3WXdzUlB4VUdlbl9kMDdLTnZ2bzY5eGlZUGFNSEQxYVNCaVNRYWlBTkZneUxoZm5ub1Q2MVd3QjFza1BJWWhiWEQ2Tk1aUE1jVlByV0h6NldmUC1NOUQ5WW5ka3pqdUFwaXI1SEd4VzNzUGNoZ2c5WG5Yd3dFeWpyY0taN3c?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Heavy rain, wind and flooding hit much of the US on Thanksgiving - AP News",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNkxMTUs5ZzFmZFBCR2pBVGg1TEYwSGlKdVI2LWhaYk4zSno0MTJud0xrNHpralVPQWFmdXhaM3dmUmJNNGRFQk9XSGdRSUpCdmx6ZXUtY2V0SWFxdHplbmh2NHlHVUpsUVlnXzRISDhVd203ZmpLb2F6bzdkQU11bm5jQklqb3FZRi1KeDZGWmxDWDhkYXI5VG9WMjFpWkxULUQ3S0dR?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Mexico files complaint with US over DEA tip line on alleged traffickers, official corruption - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2lSdWtGZDVPZzFmZWxiRm9aZ2ZkcDhYV2lDUHRfRjhpcVpyNk80a2JRSUdhUXBMT0MyUUFZUDFpUi1LRzVDLTBrTTZaYjhyeDh6OVNmSUhKWlZNdUhQZmZ1U2NBcWhoSE1VSFNRMTRlR2VHa1Zwbm9jcDJPdzRMMEJSSFdsaXVfOGZwRjkxOFp6d1YxdXlJZUdza3oyM21fMnQtTE1SZ01xS094NS1TY1pRRXFmMFE1b1VoN2c5cWI4dw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": "Mexico"
-  },
-  {
-   "title": "Erdogan completes Turkey's ratification of Mecca defence pact - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVmJEdmR5Wl9uZTZKS1R2ckJXekhkX1AwSVZpSHhkODcweDNmTVRva2JDdjRWcjNvYk4yeXNkQWw3ZTVnMUpWUTBjYXNWOTVCY2Y1emVTdGFjazhoR1ltaXF6WTNvMEVqSUdaNTI3VzU4U3dMNkROYVlDMTR5NHhpdGhuZjl4VnZGTzFTNHRXMDdnSXVmdXhpODl6YjVabXVoa0NlMVFsOW94OUw1clJ2UUpR?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Costa Rica bars UN rapporteur on Palestinian territories, drawing concern from rights chief - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVTFhaERnNklOT0hXZlRoWndkWUtRRnlCZ29PZ056TzdPaEpDdExUWWxGZTVadkRrS3ZUQm5yMUprcEw3WUZnMW80Y1ZBTGVjY2JNaExHV0o0SXIyWGpSb3hjUS1lVkR2N1VWeXFveTN4OFNEMTBET0NXR1E3WUVJQ3Q1djcwR2pHVlJQNTExNnVHSG8xZ2IwV3NZeXdaaFpMWVBsM2FXUFAwcktLNEpuV0U4QVEzSEhZX1JJOEhLRmc1bjd6ejFBLWd2NA?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": "Costa Rica"
-  },
-  {
-   "title": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFRwQWxfcmJJYjdURlh4dEJ6bHRBMXdvZUt3Ry0wMGRmMDduc2N0NXVleHBaSWtFbENkbzVkSjRCMDNrUlp5LTdtdHd1WHBfZ044QllESlc1eTdRLTZCQ1NOTHo0aDVJX2xoeDRxOVZPSGxhdVYyOEZPT2w1eDBkZ0RlWUowdC1DWW52Wl85eEYtTHhNb1ZkMENTVmdzdHRTcEluMTZnSU9QSFF2c19rQ3Z0QXBoS3RoS3AtYy0yUQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Spain's Sanchez insists he will defy polls as election campaign wraps up - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWJleDNqeFIxY19DeHdSdjNfMWJKYkxMMmtnTWJkZzZDYzFidEVrOXZ0Und0eTJldEx1c1llcnp6VmhSRnJWczVGOXNwbUM5RVZPbDNOUmFPaTRzbWp6YnRtTFM1Y3FxREs5WkFKaUZzeUh3d0hhci1rWlB0QlEwbFNxY1h6bEI0Mkp3NG55aXRBc2JzVmstZk5xeE0wMWg5TS1jVnE5T2U4UlBGR3Y3V0hHZzlfM3B3?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "S&P lifts South Africa ratings on improving fiscal position - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQklQRkxLSGpCOEgyT2VnaDRTWTFpZ2gteFI2SHhaN2EwYW1zZHllNUVJY0RPYnJ6UjBlN2QwX0FHZC1ZWlZhc2VLSk45eWx0SmdJbDF0cGpiazRCQWE3emI5VEs4cDVRT2UtMEUyeWx1REd1TXJQTVFoajFQZWg4Vmh1ZmRCUGVQME51NU5QZnBTVEd3V1NRelYtZG45Q2swM0JqRFhBdw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Cargo ship sinks off Cuba, leaving one dead and three missing - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSllJdGhGWXFGV21OLWJUT0l0VDZlb29SLXBldDdIckw0NHdMQWRSUlhuUEl5U2hra0pnLXN6dHdraVVJREtmQ3g1WkozeG9RUnk1NjNEWjlMb25hbGozQmt0RTNYV0VfVkltdXRqQ3RobFUzV09TeHI0WUwzQ3BpMDU0ZEk1emdLWU1OQm5Vbnl1cjRjZGo1cDYxaEw5UXpvM3piSjlqQzU5Xzg?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": "Cuba"
-  },
-  {
-   "title": "Christopher Luxon favoured for second term as New Zealand Prime Minister - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSmNCNlRJNEl1MXNtUFJYX3NBQjhqdFdYTnlwX0t1OUtaV051cF9BM0J3akdyN2ZBWENOQnFGWk9CTGxPcjlGYnEyWGxFem9lQkQteVNUOXRwaW45NHF5YVpDZmpPZWR0ZDVnTDlwT1NQbzZzbzdaRVVGVEU2aUZST05KNTZIRnlqM3o1ZzF4Z1ZWT19hSkRGc2JUdWwycTZrSDhjVFhPdHZ3aTlXR2w2LU1jRWtqTzluaklBMg?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Explainer: Parties to negotiate after no one wins majority in New Zealand election - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUWJBaUxjVk96cHhaMmw1MGNNZlR3OWNObmJCdVd3b2haTmlNY0F1ejBsaERXQnVXSGdVbTNSbTlvRG0yZnk5SF9hNUEwQl9ULXJ5U1kxSE9PUEQxZTZvYUJKajNacndrcnkzSEdaSW5OTWJaV1BWQjNVT2d5MF80NDZYeVZVQkc0NE1VUVZ6OVAzNzFtaG9sRzF1alUxTjMxYmhQVHB0UmRaeXZ3T3FuNS1KMVN0UGRWZFJLeA?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Taiwan's economy expected to grow at its fastest rate in nearly 50 years due to AI demand - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1lkakFoSnF2VGJSOUxUR2NYTGVNaEZBYVFNU3N6RC0yOF9xODdILU9Lcm41Ujk0N1dHOXpOMW1OMGE0Q0V6UDYxR0dNalFVRWlabDZzQUZsemhRaGpnejk0UzdCRUIzOHBJamNCbVRSc050SHJLb0ZkbV84d2dlenhkeG83UjFyS1kxY25maVBZUFlfYlBfLUExLU9DMzBUaWxmOHZkbVZVZ1ZNQjlvQ0ZKWjhYTjI5OVlQWGRCb0NaSElwal9MMzktQQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
    "title": "Canada's top court upholds Quebec law banning religious symbols in test of unity - Reuters",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPa2xTN3lIM0VNZ0t1dTRlSy13WUo1T0JIek5NZThtRklXazNKZlhyUUN0VWxOOXpRY2drMkFOZXlZd1BFM0FrYWpPQjlnYk1kUzB0dzZVczV4b1B2YjZ2MmtJYXM5dEIwNi1VVW9TcUVGWHRPbUNybDdyV2ZzNTZObm5FQTUwLUt2VjNtOWx4N3c4MDdTZGFvS3VGdHVaSno4aWh6ZzNRRURtNmdTMmxrS1lIdmhTZVdCVWFyak9QY2FjRHJsd1dJWA?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Poland's Russia-friendly party creates conundrum for conservatives ahead of 2027 vote - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWDc2S1dpMVlLemM0Qnlkbzl1ZGgtS3NkZGpiVWVVQ1J1QW1MWHFjNG5OYkEzdnhLM0lKRFJSbDBpR1ByWVRRMWFZRmFxWmkyWERXVGhlNnpMTzc1ZUx3ZnJMSTRvdk9vOEpZVTJkNWVyYzA5XzhlMUdPUkttUjFwZzRGYWJBNUNiXzdXVnZBVEc3ZDRrNkRyZTRpMEx3OVJWYWdYMTRJd1BzTlkwVWpRSU1aS05VbmY1d1ZJ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Conservatives would win election in Australia's second state, says poll - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNHQxbDdtbl85elpYcUp3MERqcUQ2am1id0JiaDByWVpPajQwVDhRNkR2NGh6eTR6cDFwQnJoMWdua1p2NnhNbkVHb2RFYm5pcWlob3VMUFBtQkdIVGd2WVBUZVEwOG5oVXNhRzZudkpzUXVHdG9aVWNrMlpseUI5M0Nvemd4QjFhUWZxOWplOXpIWVFVN1ZmakV0Z0N3MnNpR2pkVFJ1YnJoZGxBTFI1dGc4LTVpcS1wX1ZHMUFn?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "German lower house of parliament passes 2027 budget - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb0NTNGRsZDZoYXRuazB5cXJMc3VNQkZPZ3pMeURQeExUZmExRm55U2NJbXZ1aHlLTzNhdHUzcVREX3hvUnFtcU5rOFd2UkV1TVRnTWRyckdmS0ZyS29US2I4Nl92eGJTU3Roa1VWRWNBbEZvbzZXMTF6WjdBeVNBcmJiOHRfV2t5T0Yzc28wLXZQc1Za?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Global markets rally as end of bruising month approaches - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDB1T1E2SVA0LVpuZFR6d2d5dWFobkEwdkN5aFVmZUZKN1pSVWExbEJzWlZhV0tKcklRQ09yZlFTZklkLTBNSGFwbHBfbHR2SWZoQTdXcWtFdEViWGdQamN2a0JjWjZ4M0Mydmlpc1lrQUdYaFBNVkFBdTQ4djVpbjZrRQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Global equity funds log biggest weekly outflow in 14 months - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWTZpU3RzSnllQi1jd3N1NUlfSFBGN2NkaW8yYWI3QV9GNTlpVWc1VWxkTnVJS2FKbnVUckJ6VGhVUHlEQ2FaNWRNdFkxbFh3UTdncUI5WVA2ZGhFOFdYQ3BoTExrNXhBb01lNFdVQm8zY05jV2twSnRxYzRaOGlzTFdR?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
    "date": "2026-11-27",
    "country": null
@@ -1019,37 +1600,23 @@
    "country": null
   },
   {
-   "title": "Centre Party could give Sweden a government, but far-right backing stores up trouble - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlk2M0piUTA1cGp2TGRhbzZRTVd3TU80Q0ZLbXBPWmhObGhzR2lSRTk2YjNDNjZpTVAzdUNhYXNlSGE2ejF3VDAwZk1PN2tPUFUtekdxU0k2SXFuU0EydlJHelpJeGU5ZHVLYkUtVG0xcDY2dDBMSW5XbkNld0ZaLW9MUm9DMDdtdDZJa2UzREUtSElEbjQzLVpKVXVqRVItVmpxZm5QWGpNdzhQN1d0QmtTNmJuaUhaYlNj?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
+   "title": "Auditoría Externa Internacional concluyó que la segunda vuelta presidencial (…) - Registraduría Nacional del Estado Civil",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZnpGWlM1R25aLVVYOXNKTE9FMmZCdGVZLTY0dXlIc2NETGtyUmxZN3V1N3dCdUltMDNIZ0ttQ04wUEpnZGp3dmk1aDJEbGJfbmZrY2JrQjhVM2RhcW1tSEF2bTAzVHluZ3J1bHhfWUhRUDZMLWZIV0J3NHB2SkNwLU1reDhHLW5Za0lBN1Uzb1dBZHhhVEgwQnRvRGNiWHJfUi1LS1lvYjJLZjUzSlNnVWJGaw?oc=5",
+   "source": "Registraduria Colombia",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "Dollar set for weekly gain as risk appetite returns - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWkt5OU9rSlNUam1waVVQSzc0cWNjMWk3N0xXSnk5Q1p4UlVHSG5JdGpkZGxVLWI5bW9QOVUwMGRsOExnNkc1VkZWUHllWWQxOV9QX0xTLUVxbGcxOFV3NHQxUnpUQUJRTFh6aXZ6MlpOb3d0eHRucTNQOERjNHlfS01YTlk3dTBwX2ZfWVFjdER1Tkl5V0NDODlzclpSckpUT3c?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
+   "title": "Mapa del sitio - Registraduría Nacional del Estado Civil",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9peHZpYWtQTHF5MDZfVkFZM2FOQ21MejdpQk1iN0dkdm1uV3dJZVZUdmw5bU44WnVyT0h6aGtBazhocTJYdkVpbm52RTNUODgyY01GbkZ3?oc=5",
+   "source": "Registraduria Colombia",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "EXCLUSIVE: India's election body website flaw exposing voter data fixed after Reuters findings - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQmxHYlRsZWJBc0E5YmI5dWJMMlZueVZHY2Z2VnVvRHlFTDdZbnpTVDNHcVBPeG1sczJuMWQ4R3BHU3dBWmVqVlRKOTQ4RzRscm9JdWxkVVZlQU5KMlQ2WThVcTl3dEhGN2s1VDl6ZF9vWGpMNjY5cWUyWG8zWVYyazdXSXhaRVNQUGYzMVJxUXk1bkpfRkNCZkhWZXlkN0VvOHBCaUg5d1YyX3lsMWhveTNYYUlJQQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "India central bank cuts reserve ratio maintenance to 90% from 99% - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMTZCVkNFN1hpMXFNenlmV015NDBlOER3VzJidHV4WndKWFVqLWNxQnNFdWl0clZiNFV0RGdsN3YzdjFQYzVISWNtZDJGaU55bFdzYVpVS3RPYk9pMEdHUFdfRVQ5N0hKcWdDYTVZc2F0YnMxUkJVYk02Z09Sa1NMV1FldUo4RDRNd1ZGVWRNQjJKYnZLYlVaR2R4eEdMcTBoMGNRT0tB?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
+   "title": "Hallan muerta a una mujer secuestrada hace más de 100 días por la guerrilla del ELN en el noreste colombiano - EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNT25jUTNyMFNhZHU3SDh4eVpEbXJXd0xzSlFwUGdkVjMwbWdMR3BhcTJscVhOWmhBYlZ4R1Y3ZS1ITURqTHhGVFo1Z1h2cUYtZVRwWld4QWVnaTJOWkRRcVZkV2JiS2hVN0dkejdIa2xXMUZpY1VpNUtQUmxDNXVwX3pDTjZ5WE56YzFwR1dCc3A3UFZ6X3c?oc=5",
+   "source": "EFE",
    "date": "2026-11-27",
    "country": null
   },
@@ -1061,36 +1628,8 @@
    "country": "Brazil"
   },
   {
-   "title": "Elecciones en España: 4 datos que explican cómo está la economía del país tras 8 años de gobierno de Pedro Sánchez",
-   "url": "https://www.bbc.com/mundo/articles/c3rrgd44kqk2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "4 movimientos que debes evitar para tener una columna saludable",
-   "url": "https://www.bbc.com/mundo/articles/cqevr0l23e1vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
    "title": "Los estafadores que engañaron a miles de migrantes detenidos en EE.UU. con servicios de fianzas fraudulentos",
    "url": "https://www.bbc.com/mundo/articles/c6gm3jxzy3dro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "\"Comiendo frutas y bebiendo agua de manantiales\": el hombre de 74 años con alzhéimer que sobrevivió 11 días perdido en el Amazonas",
-   "url": "https://www.bbc.com/mundo/articles/ckp809pd5ve9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "La científica mexicana que ayudó a descubrir el origen de los murciélagos y por qué son inmunes a los virus que transmiten",
-   "url": "https://www.bbc.com/mundo/articles/cm62y8017lxpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-11-27",
    "country": null
@@ -1110,8 +1649,22 @@
    "country": "Colombia"
   },
   {
-   "title": "Zelensky critica la \"extraña\" amistad entre Trump y Putin en entrevista con la BBC",
-   "url": "https://www.bbc.com/mundo/articles/cqvg2vv9mzmwo?at_medium=RSS&at_campaign=rss",
+   "title": "La científica mexicana que ayudó a descubrir el origen de los murciélagos y por qué son inmunes a los virus que transmiten",
+   "url": "https://www.bbc.com/mundo/articles/cm62y8017lxpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "4 movimientos que debes evitar para tener una columna saludable",
+   "url": "https://www.bbc.com/mundo/articles/cqevr0l23e1vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "\"Comiendo frutas y bebiendo agua de manantiales\": el hombre de 74 años con alzhéimer que sobrevivió 11 días perdido en el Amazonas",
+   "url": "https://www.bbc.com/mundo/articles/ckp809pd5ve9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-11-27",
    "country": null
@@ -1131,13 +1684,6 @@
    "country": null
   },
   {
-   "title": "Sánchez culmina su sexta campaña con el mitin más multitudinario de su trayectoria: “Tenemos la mayoría progresista a la vista, ¡sí se puede!”",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-27/sanchez-culmina-su-sexta-campana-con-el-mitin-mas-multitudinario-de-su-trayectoria-tenemos-la-mayoria-progresista-a-la-vista-si-se-puede.html",
-   "source": "El País América",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
    "title": "Las crisis no transforman los sistemas energéticos: lo hacen las políticas y Uruguay es un ejemplo",
    "url": "https://elpais.com/america-futura/2026-11-27/las-crisis-no-transforman-los-sistemas-energeticos-lo-hacen-las-politicas-y-uruguay-es-un-ejemplo.html",
    "source": "El País América",
@@ -1152,387 +1698,30 @@
    "country": null
   },
   {
-   "title": "Sánchez wraps up his sixth campaign with the biggest rally of his career: “A progressive majority is within sight. Yes, we can!”",
-   "url": "https://english.elpais.com/spain/2026-11-27/sanchez-wraps-up-his-sixth-campaign-with-the-biggest-rally-of-his-career-a-progressive-majority-is-within-sight-yes-we-can.html",
-   "source": "El País América",
+   "title": "No, el PP no incluye en su programa electoral el 5% de gasto en defensa, pese a las acusaciones de Sánchez en los debates - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZldWeXByT0JCaC1jLTRHc1VIS1hQMC1yQi1DbmxLa1BfTnA1QWJ1d2Nwc2RPN0k0SktEaXJOU2d6YzN4akwxUm1yWC1CZWJzRVkycjVPTTFyemR5dTAtc3llaTJaczIxRWs4bUU5M3F6RHI0WXJDRzRXdE5HU2gycldwV2QtODFjc3JQVmplYkVDV1dfT2tBRjJ5aWFhNTVuZUw5RFlLMGFDaUNEZG9tcFhlVWctTmFZTzlhZU5oYnJJaFAtM2luMUhfd2pPd0lDUFF4dC1SSzM?oc=5",
+   "source": "Infodefensa",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "The longest-living fisherman of Robinson Crusoe Island: ‘They’ll have to take me out of my boat in a coffin’",
-   "url": "https://english.elpais.com/international/2026-11-27/the-longest-living-fisherman-of-robinson-crusoe-island-theyll-have-to-take-me-out-of-my-boat-in-a-coffin.html",
-   "source": "El País América",
+   "title": "La Cámara de los Lores advierte de que Reino Unido no puede demostrar que cumple los compromisos de preparación civil de la OTAN - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcldsenNidTFpU2ZJTnNiZmszUXJVa1YwSll1bThZd3paVTBhT01lXzdrZE1vQXhqRTBURjZMdDdOS0ZVeWJkVUktM2U2aDJhWHZfVDlNaDZlN3h2WUxkdWlKd3FWbnRWYVo2Y3JseVIzOGZKQnZENzRNd01KUzRqQmhOdExGaGUxakkxLTdjMzFDWFRPUmxBa2ZjTVpvclVOMXJxZG5vRmxLQXg0RjZhemhBVVp0dVNLcUVNZjFaSEFoZTNSTDRGRzY1WVEtLWVqNmlOU1JRNnJkMHMxb2pOWDF6TjV5dw?oc=5",
+   "source": "Infodefensa",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "Spain becomes Mexico’s last chance to pursue $150 million embezzlement case against Inés Gómez Mont",
-   "url": "https://english.elpais.com/international/2026-11-27/spain-becomes-mexicos-last-chance-to-pursue-150-million-embezzlement-case-against-ines-gomez-mont.html",
-   "source": "El País América",
-   "date": "2026-11-27",
-   "country": "Mexico"
-  },
-  {
-   "title": "Presidente Abelardo De La Espriella habló por primera vez sobre el salario mínimo y propuso 'salario solidario' para informales: ¿en qué consiste?",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-hablo-por-primera-vez-del-salario-minimo-y-propuso-el-salario-solidario-con-cajas-de-compensacion-para-informales-3604985",
-   "source": "El Tiempo Colombia",
+   "title": "Cooperación Tecnológica e Industrial entre Chile y Brasil - Infodefensa",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOWxESEtIbmN0amZYc2k2aUlVek10ZlpEeEdVOHBZUEtVWVRwNjRjQWNsTTB1dnVpdl9MUUgyN1NwUFRuUTVYQS1VSy01WlhFR2tSMHpzRW5iZ19pbXJ5Ym52WTBWcXJrZ25VZVV2VWpPWVZod2gzS1V2dVIyd0J5R1FvOS1vaHU0ZGlLejk5eGs?oc=5",
+   "source": "Infodefensa",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "Entrevista | José Félix Lafaurie responde al presidente De La Espriella por invitación a Iván Cepeda: 'El país conoce mis diferencias con Cepeda'",
-   "url": "https://www.eltiempo.com/politica/partidos-politicos/entrevista-jose-felix-lafaurie-responde-al-presidente-de-la-espriella-por-invitacion-a-ivan-cepeda-el-pais-conoce-mis-diferencias-con-cepeda-3604941",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Excanciller Álvaro Leyva publica nueva carta abierta a Gustavo Petro: cuestiona sus llamados a movilización y cita testimonios sobre Angie Rodríguez",
-   "url": "https://www.eltiempo.com/politica/partidos-politicos/excanciller-alvaro-leyva-publica-nueva-carta-abierta-a-gustavo-petro-cuestiona-sus-llamados-a-movilizacion-y-cita-testimonios-sobre-angie-rodriguez-3604923",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Angie Rodríguez, exdirectora del Dapre, denunció presuntas irregularidades en títulos de exsecretaria de Gustavo Petro vinculada a UTL de congresista",
-   "url": "https://www.eltiempo.com/politica/gobierno/angie-rodriguez-exdirectora-del-dapre-denuncio-presuntas-irregularidades-en-titulos-de-exsecretaria-de-gustavo-petro-vinculada-a-utl-de-congresista-3604905",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "María Fernanda Cabal responde a De La Espriella por foto de José Félix Lafaurie con Iván Cepeda: 'Jamás vamos a estar aliados con ningún comunista'",
-   "url": "https://www.eltiempo.com/politica/partidos-politicos/maria-fernanda-cabal-responde-a-de-la-espriella-por-foto-de-jose-felix-lafaurie-con-ivan-cepeda-jamas-vamos-a-estar-aliados-con-ningun-comunista-3604884",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Habla el vicepresidente José Manuel Restrepo desde el Congreso Nacional de la Infraestructura",
-   "url": "https://www.eltiempo.com/politica/gobierno/habla-el-vicepresidente-jose-manuel-restrepo-desde-el-congreso-nacional-de-la-infraestructura-3604873",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Presidente De La Espriella se pronuncia ante captura de Carlos Caicedo, exgobernador del Magdalena, en España: 'Bienvenido a la Patria Milagro'",
-   "url": "https://www.eltiempo.com/politica/gobierno/presidente-de-la-espriella-se-pronuncia-ante-captura-carlos-caicedo-exgobernador-del-magdalena-en-espana-bienvenido-a-la-patria-milagro-3604861",
-   "source": "El Tiempo Colombia",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Las que cruzaron para salvarse: alas que protegen a madres y a niños migrantes en la frontera",
-   "url": "https://runrun.es/noticias/626329/las-que-cruzaron-para-salvarse-alas-que-protegen-a-madres-y-a-ninos-migrantes-en-la-frontera/",
-   "source": "Runrun.es",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Sindicalistas denuncian silencio del Ministerio del Trabajo y exigen elecciones como vía de cambio",
-   "url": "https://runrun.es/noticias/626576/sindicalistas-denuncian-silencio-del-ministerio-del-trabajo-y-exigen-elecciones-como-via-de-cambio/",
-   "source": "Runrun.es",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Reglamento contra la violencia hacia las mujeres llega con casi dos décadas de retraso y sin resolver fallas estructurales",
-   "url": "https://runrun.es/inicio/626564/reglamento-contra-la-violencia-hacia-las-mujeres-llega-con-casi-dos-decadas-de-retraso-y-sin-resolver-fallas-estructurales/",
-   "source": "Runrun.es",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "La Conversa | Para Luis Peche oposición enfrenta dilemas estratégicos mientras EEUU fortalece tutela sobre Venezuela",
-   "url": "https://runrun.es/noticias/626565/la-conversa-para-luis-peche-oposicion-enfrenta-dilemas-estrategicos-mientras-eeuu-fortalece-tutela-sobre-venezuela/",
-   "source": "Runrun.es",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Linda Loaiza impugnó a 26 aspirantes al TSJ vinculados con su caso",
-   "url": "https://runrun.es/inicio/626558/linda-loaiza-impugno-a-26-aspirantes-al-tsj-vinculados-con-su-caso/",
-   "source": "Runrun.es",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Guyana descarta presiones de EE UU para negociar con Venezuela sobre el Esequibo",
-   "url": "https://www.elnacional.com/2026/11/guyana-descarta-presiones-de-ee-uu-para-negociar-con-venezuela-sobre-el-esequibo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Gustavo Petro denuncia censura tras el retiro de su retrato oficial de la galería presidencial en Colombia",
-   "url": "https://www.elnacional.com/2026/11/gustavo-petro-denuncia-censura-tras-el-retiro-de-su-retrato-oficial-de-la-galeria-presidencial-en-colombia/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Colombia"
-  },
-  {
-   "title": "CAVE respalda incentivos del gobierno para impulsar la producción nacional de libros",
-   "url": "https://www.elnacional.com/2026/11/cave-respalda-incentivos-del-gobierno-para-impulsar-la-produccion-nacional-de-libros/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "La OMS acuerda con Venezuela un plan de cooperación para invertir en la producción de vacunas durante la visita de Tedros Adhanom",
-   "url": "https://www.elnacional.com/2026/11/la-oms-acuerda-con-venezuela-un-plan-de-cooperacion-para-invertir-en-la-produccion-de-vacunas-durante-la-visita-de-tedros-adhanom/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Comisión Internacional de Juristas pide excluir del TSJ venezolano a candidatos señalados por violaciones de derechos humanos",
-   "url": "https://www.elnacional.com/2026/11/la-comision-internacional-de-juristas-pide-excluir-del-tsj-venezolano-a-candidatos-senalados-por-violaciones-de-derechos-humanos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Organizaciones venezolanas rechazan reformas parciales y exigen derogar tres leyes",
-   "url": "https://www.elnacional.com/2026/11/organizaciones-venezolanas-rechazan-reformas-parciales-y-reclaman-derogar-tres-leyes/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "La Vinotinto femenina cae en el inicio de su gira de amistosos por 4-2 ante Francia",
-   "url": "https://www.elnacional.com/2026/11/la-vinotinto-femenina-cae-en-el-inicio-de-su-gira-de-amistosos-por-4-2-ante-francia/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Venevisión presenta su mensaje de Navidad: Lo mejor está por venir",
-   "url": "https://www.elnacional.com/2026/11/venevision-presenta-su-mensaje-de-navidad-lo-mejor-esta-por-venir/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Brayan Rocchio se uniformó con Tiburones de La Guaira",
-   "url": "https://www.elnacional.com/2026/11/brayan-rocchio-se-uniformo-con-tiburones-de-la-guaira/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Guardianes de los DDHH exige derogar también las leyes contra el Odio, el Terrorismo y el Racismo",
-   "url": "https://www.elnacional.com/2026/11/guardianes-de-los-ddhh-exige-derogar-tambien-las-leyes-contra-el-odio-el-terrorismo-y-el-racismo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Iniciativa Punto de Acuerdo convoca a gremios y vecinos de Caroní a consultas ciudadanas",
-   "url": "https://www.elnacional.com/2026/11/iniciativa-punto-de-acuerdo-convoca-a-gremios-y-vecinos-de-caroni-a-consultas-ciudadanas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "América concentra el repunte mundial de sarampión con 73.000 contagios en 2025",
-   "url": "https://www.elnacional.com/2026/11/america-concentra-el-repunte-mundial-de-sarampion-con-73-000-contagios-en-2025/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Cierran en Venezuela las votaciones para las elecciones generales de España con participación de 11,2%",
-   "url": "https://www.elnacional.com/2026/11/cierran-en-venezuela-las-votaciones-para-las-elecciones-generales-de-espana-con-una-participacion-del-112/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Delcy Rodríguez ordena eliminar el requisito de visa para ciudadanos panameños a fin de impulsar el turismo en Venezuela",
-   "url": "https://www.elnacional.com/2026/11/delcy-rodriguez-ordena-eliminar-el-requisito-de-visa-para-ciudadanos-panamenos-a-fin-de-impulsar-el-turismo-en-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "BID Invest habilita créditos para empresas y emprendedores venezolanos",
-   "url": "https://www.elnacional.com/2026/11/bid-invest-habilita-creditos-para-empresas-y-emprendedores-venezolanos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "A dos días de las elecciones en España: una última jornada de campaña para apelar al voto",
-   "url": "https://www.elnacional.com/2026/11/a-dos-dias-de-las-elecciones-en-espana-una-ultima-jornada-de-campana-para-apelar-al-voto/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Draymond Green pierde la etiqueta de “intocable” en Golden State",
-   "url": "https://www.elnacional.com/2026/11/draymond-green-pierde-la-etiqueta-de-intocable-en-golden-state/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Delegación de la Asamblea Nacional de 2015 se reúne con economistas en la UCAB para evaluar la deuda externa y el plan Venezuela Renace",
-   "url": "https://www.elnacional.com/2026/11/delegacion-asamblea-nacional-2015-economistas-ucab-deuda-externa-venezuela-renace/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Prórroga de postulaciones modifica fecha para renovar magistrados del TSJ",
-   "url": "https://www.elnacional.com/2026/11/prorroga-de-postulaciones-modifica-fecha-para-renovar-magistrados-del-tsj/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Consecomercio solicita revisar la carga tributaria y simplificar trámites para impulsar la actividad económica en Venezuela",
-   "url": "https://www.elnacional.com/2026/11/consecomercio-solicita-revisar-la-carga-tributaria-y-simplificar-tramites-para-impulsar-la-actividad-economica-en-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Protestan frente al Ministerio Público para exigir atención médica a los militares en huelga de hambre en Ramo Verde",
-   "url": "https://www.elnacional.com/2026/11/protestan-frente-al-ministerio-publico-para-exigir-atencion-medica-a-los-militares-en-huelga-de-hambre-en-ramo-verde/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Lester Toledo: “Eliminar la Ley Simón Bolívar es un avance, pero Venezuela debe desmontar todo el aparato legal de censura”",
-   "url": "https://www.elnacional.com/2026/11/lester-toledo-eliminar-ley-simon-bolivar-avance-desmontar-censura/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Francesca Albanese narra cómo retuvo su pasaporte para evitar que la embarcaran rumbo a París desde Costa Rica",
-   "url": "https://www.elnacional.com/2026/11/francesca-albanese-relatora-onu-narra-como-aseguro-pasaporte-costa-rica/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Costa Rica"
-  },
-  {
-   "title": "José Materán: «La gente piensa que la mesa con el gobierno no ha estado a la altura de las expectativas»",
-   "url": "https://www.elnacional.com/2026/11/jose-materan-mesa-negociacion-gobierno-expectativas-medios-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Falleció el padre del preso político César Omaña a la espera de medidas humanitarias",
-   "url": "https://www.elnacional.com/2026/11/fallecio-el-padre-del-preso-politico-cesar-omana-a-la-espera-de-medidas-humanitarias/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "La Vinotinto queda invicta en la fase de grupos del Mundial sub-17 al empatar contra México",
-   "url": "https://www.elnacional.com/2026/11/la-vinotinto-queda-invicta-en-la-fase-de-grupos-del-mundial-sub-17-al-empatar-contra-mexico/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Mexico"
-  },
-  {
-   "title": "Trabajadores de Ferrominera paralizan operaciones y exigen bono sustitutivo de utilidades de 800 dólares",
-   "url": "https://www.elnacional.com/2026/11/trabajadores-ferrominera-paralizan-operaciones-bono-utilidades-800-dolares/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "«Otra vez la fe»: la tarde en que María Corina Machado visitó de sorpresa los barrios de Caracas",
-   "url": "https://www.elnacional.com/2026/11/otra-vez-fe-maria-corina-machado-visito-sorpresa-barrios-caracas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Dinorah Figuera celebra anuncio sobre derogación de la Ley Simón Bolívar: \"Sirvió para criminalizar\"",
-   "url": "https://www.elnacional.com/2026/11/dinorah-figuera-celebra-anuncio-sobre-derogacion-de-la-ley-simon-bolivar-sirvio-para-criminalizar/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Los países afrontan en La Haya el dilema de salvar a la CPI sin renunciar a sus principios",
-   "url": "https://www.elnacional.com/2026/11/los-paises-afrontan-en-la-haya-el-dilema-de-salvar-a-la-cpi-sin-renunciar-a-sus-principios/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Caribes no consigue la fórmula para superar su mal momento",
-   "url": "https://www.elnacional.com/2026/11/caribes-no-consigue-la-formula-para-superar-su-mal-momento/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Concluye paro universitario de 72 horas: gremios esperan lineamientos y respuestas del Ejecutivo",
-   "url": "https://www.elnacional.com/2026/11/concluye-paro-universitario-de-72-horas-gremios-esperan-lineamientos-y-respuestas-del-ejecutivo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "¡Llévatelo todo con el 0% de inicial! Arrancó el último 4x4 del año en Redvital Makro desde el 27 hasta el 30 de noviembre",
-   "url": "https://www.elnacional.com/2026/11/llevatelo-todo-con-el-0-de-inicial-arranco-el-ultimo-4x4-del-ano-en-redvital-makro-desde-el-27-hasta-el-30-de-noviembre/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Cardenales hace espacio en su roster al dar de baja a uno de sus brazos importados",
-   "url": "https://www.elnacional.com/2026/11/cardenales-hace-espacio-en-su-roster-al-dar-de-baja-a-uno-de-sus-brazos-importados/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Nepal inicia el proceso para declarar muertas a 3.915 personas tras la riada de agosto",
-   "url": "https://www.elnacional.com/2026/11/nepal-inicia-el-proceso-para-declarar-muertas-a-3-915-personas-tras-la-riada-de-agosto/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Reuters: EE UU instó a Venezuela e Irak a evaluar su retiro de la OPEP",
-   "url": "https://www.elnacional.com/2026/11/reuters-ee-uu-insto-a-venezuela-e-irak-a-evaluar-su-retiro-de-la-opep/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Tres venezolanos aspiran a escaños en el Congreso y el Senado de España por el PP",
-   "url": "https://www.elnacional.com/2026/11/tres-venezolanos-aspiran-a-escanos-en-el-congreso-y-el-senado-de-espana-por-el-pp/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Delegado de Reino Unido visitará Caracas en los próximos días para negociar el desbloqueo del oro",
-   "url": "https://www.elnacional.com/2026/11/delegado-de-reino-unido-visitara-caracas-en-los-proximos-dias-para-negociar-el-desbloqueo-del-oro/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Binance habilita retiros en bolívares por Pago Móvil: conoce el paso a paso",
-   "url": "https://www.elnacional.com/2026/11/binance-habilita-retiros-en-bolivares-por-pago-movil-conoce-el-paso-a-paso/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Guatemala y Chile celebran la VI Reunión de Comisión Mixta de Cooperación Técnica y Científica - Gobierno de Guatemala",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWHpyZjJvNHBWMGg1VUVpR3p0SnJob29YSTN6ckFmakZlcHNIRDVlbVBpUjE3aG5kX3BRZXVzR0xaVEtHX3FzQU5uWWtaQTBDZGFjMU1KcVhWZjk3UFhVR0Z4WWdqUVEyZDRZYmU0emE0Q1NwMHVOcTJFY2pYbDY2a0RYRmJnUW9KZWtvSC1ja0RSbkI2V2dKUVc2VHJKbjhRSWdyajBSY2FCbXJ1Ynl3X1A1ZnlUSGx4SkVMZQ?oc=5",
-   "source": "Guatemala MINDEF",
+   "title": "El espejo de Santucho: qué dice de nuestra cultura democrática el homenaje suspendido - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGJ5M05RWkJxbHU2am0ySnZIZmFUYUhvZk5KVjk2VzVTWGJfVVpxeVMyUmJHM2ZPWTc1QWdqTW14dndGNVd6blE1NzBWUTFfSXY3S1hzMWZSVE5IaW1HODd0TlRqaWNOQS1Od25PT1o3Z0ZZVTJCVDdsYzRJMnNqdEFrYnZqSmt3MmxqMERjcVo5TU1iZDYtR0FjRnhscmJNODFzVkQyTGhPSVJLYXBtaWZ4ZXpuVFBlTXplM2k4UjJrVi1udVN1R19OYzc2Zw?oc=5",
+   "source": "La Nación Argentina",
    "date": "2026-11-27",
    "country": null
   },
@@ -1546,13 +1735,6 @@
   {
    "title": "Elecciones en España: qué muestran los datos sobre la inmigración, uno de los temas más polarizantes de la campaña - La Nación",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeUVjVGFDanMyX2VqU20zOWZSRm0xSEtfbk1LNndvZ21RV3JvYjBHS0NKSTFmRHBYc0JWTllUeXN5aXlXQ0pZTlN2anFibDJEYnVUWWlLS09kZFFtRUFLR1AwNE1fWEVLMHRlNTdGdEp1QzZ2ZVMyUXhxTERyZ3ZKY0FLZTJZRktCd05RM1hfSDVYcG1reVZGUHlJN2JtQjJUeGxyN0pTdERwczViWGswcGdPQWFvRmhobldwcFBzZklRT0ZKVW9xZW80Y0FpdXVvbzhiRTJWUlhmaXE3bzhwVjhB?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "El espejo de Santucho: qué dice de nuestra cultura democrática el homenaje suspendido - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWGJ5M05RWkJxbHU2am0ySnZIZmFUYUhvZk5KVjk2VzVTWGJfVVpxeVMyUmJHM2ZPWTc1QWdqTW14dndGNVd6blE1NzBWUTFfSXY3S1hzMWZSVE5IaW1HODd0TlRqaWNOQS1Od25PT1o3Z0ZZVTJCVDdsYzRJMnNqdEFrYnZqSmt3MmxqMERjcVo5TU1iZDYtR0FjRnhscmJNODFzVkQyTGhPSVJLYXBtaWZ4ZXpuVFBlTXplM2k4UjJrVi1udVN1R19OYzc2Zw?oc=5",
    "source": "La Nación Argentina",
    "date": "2026-11-27",
    "country": null
@@ -1740,144 +1922,158 @@
    "country": null
   },
   {
-   "title": "End of 20-year partnership? Lionel Messi reportedly moves to ban AFA from using his name and image amid corruption probe",
-   "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/end-of-20-year-partnership-lionel-messi-reportedly-moves-to-ban-afa-from-using-his-name-and-image-amid-corruption-probe/articleshow/136223029.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Why is Israel celebrating Costa Rica’s ban on Francesca Albanese?",
-   "url": "https://www.aljazeera.com/news/2026/11/27/why-is-israel-celebrating-costa-ricas-ban-on-francesca-albanese",
+   "title": "Kenyan cult leader guilty of manslaughter more than 123 starvation deaths",
+   "url": "https://www.aljazeera.com/news/2026/11/27/kenyan-cult-leader-guilty-of-manslaughter-more-than-123-starvation-deaths",
    "source": "Al Jazeera English",
    "date": "2026-11-27",
-   "country": "Costa Rica"
-  },
-  {
-   "title": "Watch video: Police storm training pitch in Brazil to arrest top-flight footballer David Correa mid-session over serious criminal allegations",
-   "url": "https://timesofindia.indiatimes.com/sports/football/top-stories/watch-video-police-storm-training-pitch-in-brazil-to-arrest-top-flight-footballer-david-correa-mid-session-over-serious-criminal-allegations/articleshow/136200208.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": "Brazil"
-  },
-  {
-   "title": "How East Germany boosted Vietnam's coffee industry",
-   "url": "https://www.dw.com/en/how-east-germany-boosted-vietnams-coffee-industry/a-80029974",
-   "source": "DW (English)",
-   "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "‘Cycle already punctured’, says UP min on Azam’s ‘revolution’ remark",
-   "url": "https://timesofindia.indiatimes.com/city/bareilly/cycle-already-punctured-says-up-min-on-azams-revolution-remark/articleshow/136219485.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "2 Gzb men killed, 2 critical as car rams into tractor-trolley while returning from wedding",
-   "url": "https://timesofindia.indiatimes.com/city/meerut/2-gzb-men-killed-2-critical-as-car-rams-into-tractor-trolley-while-returning-from-wedding/articleshow/136219481.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Latin America’s ‘Orange Wave’ Is Not Spurning China",
-   "url": "https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-economics-orange-wave/",
-   "source": "Foreign Policy",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Sulur minor girl murder case: Coimbatore court convicts two accused, to pronounce quantum of sentence on Dec 4",
-   "url": "https://timesofindia.indiatimes.com/city/chennai/sulur-minor-girl-murder-case-coimbatore-court-convicts-two-accused-to-pronounce-quantum-of-sentence-on-dec-4/articleshow/136218930.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "Weeks after Canada union win, Amazon workers protest in Germany, the US, Poland and Brazil from Black Friday to Cyber Monday; union leader says the question now is not whether Amazon workers can win, but...",
-   "url": "https://timesofindia.indiatimes.com/technology/tech-news/weeks-after-canada-union-win-amazon-workers-protest-in-germany-the-us-poland-and-brazil-from-black-friday-to-cyber-monday-union-leader-says-the-question-now-is-not-whether-amazon-workers-can-win-but-/articleshow/136217768.cms",
-   "source": "The Times of India",
-   "date": "2026-11-27",
-   "country": "Brazil"
-  },
-  {
-   "title": "Costa Rica denies entry to UN’s Albanese over ‘links to terrorist acts’",
-   "url": "https://www.aljazeera.com/news/2026/11/27/costa-rica-denies-entry-to-uns-albanese-over-links-to-terrorist",
-   "source": "Al Jazeera English",
-   "date": "2026-11-27",
-   "country": "Costa Rica"
-  },
-  {
-   "title": "How the Gaza Encampments Unleashed the Blue Tsunami and Helped Spark a Worldwide Movement",
-   "url": "https://theintercept.com/2026/11/27/midterms-columbia-palestine-student-protests/",
-   "source": "The Intercept",
-   "date": "2026-11-27",
-   "country": null
-  },
-  {
-   "title": "U.S. opens hotline for tips about cartels, angering Mexico",
-   "url": "https://www.cbsnews.com/news/us-opens-hotline-tips-cartels-angering-mexico/",
+   "title": "25-year sentence sought for former chef who aided 14 suicides",
+   "url": "https://www.cbsnews.com/news/former-chef-kennth-law-poison-suicides-prosecutors-seek-25-years/",
    "source": "CBS News",
    "date": "2026-11-27",
-   "country": "Mexico"
+   "country": null
   },
   {
-   "title": "U.S. Pushed Venezuela, Iraq To Consider Leaving OPEC: Reuters",
-   "url": "https://www.huffpost.com/entry/us-pushed-venezuela-iraq-opec-exit_n_6b0947ebe4b01d8bd1dc09f1",
-   "source": "HuffPost",
-   "date": "2026-11-27",
-   "country": "Venezuela"
-  },
-  {
-   "title": "New Mexico authorities search for pregnant woman who escaped during prison transport",
-   "url": "https://abcnews.com/US/wireStory/new-mexico-authorities-search-pregnant-woman-escaped-prison-138473645",
-   "source": "Abcnews.com",
-   "date": "2026-11-27",
-   "country": "Mexico"
-  },
-  {
-   "title": "Pregnant prisoner escapes in New Mexico corrections vehicle after Whataburger pit stop",
-   "url": "https://nypost.com/2026/11/26/us-news/pregnant-prisoner-on-the-lam-after-escaping-in-new-mexico-corrections-vehicle/",
-   "source": "New York Post",
-   "date": "2026-11-27",
-   "country": "Mexico"
-  },
-  {
-   "title": "Illegal immigrant allegedly confessed to killing elderly military veteran for $50K in home attack: docs",
-   "url": "https://www.foxnews.com/us/illegal-immigrant-allegedly-confessed-killing-elderly-military-veteran-50k-home-attack-docs",
+   "title": "DHS accuses California of endangering ICE officers after bodycam shows police telling agents 'good luck'",
+   "url": "https://www.foxnews.com/us/dhs-accuses-california-endangering-ice-officers-bodycam-shows-police-telling-agents-good-luck",
    "source": "Fox News",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-   "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
-   "source": "NPR",
+   "title": "Murdered college student's parents fume over accused killer's request for 'special pillow' in jail",
+   "url": "https://www.foxnews.com/us/murdered-college-student-parents-fume-accused-killer-request-special-pillow-jail",
+   "source": "Fox News",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "China link, US curbs & new executive controversy: Why Nvidia halted AI server shipments to 4 Southeast Asian countries",
-   "url": "https://timesofindia.indiatimes.com/business/international-business/china-link-us-curbs-new-executive-controversy-why-nvidia-halted-ai-server-shipments-to-4-southeast-asian-countries/articleshow/136206977.cms",
+   "title": "US pushed Venezuela, Iraq to quit OPEC to boost oil output: Report",
+   "url": "https://timesofindia.indiatimes.com/world/us/us-pushed-venezuela-iraq-to-quit-opec-to-boost-oil-output-report/articleshow/136235653.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Mexican President Claudia Sheinbaum protests new DEA tip line for reporting criminals, corrupt officials",
+   "url": "https://www.foxnews.com/us/mexico-president-claudia-sheinbaum-protests-new-dea-tip-line-reporting-criminals-corrupt-officials",
+   "source": "Fox News",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Democrats choose sides against Americans — and keep stoking anti-ICE violence",
+   "url": "https://nypost.com/2026/11/27/opinion/democrats-choose-sides-against-americans-and-stoke-anti-ice-violence/",
+   "source": "New York Post",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Mexico Files Formal Complaint To U.S. Over DEA Tip Line",
+   "url": "https://www.huffpost.com/entry/mexico-files-formal-complaint-us-over-dea-tip-line_n_6b09f19ae4b01f494a03e892",
+   "source": "HuffPost",
+   "date": "2026-11-27",
+   "country": "Mexico"
+  },
+  {
+   "title": "Indiana cop saves shelter dogs from death — and turns them into crime-fighting K-9s: ‘Take a chance’",
+   "url": "https://nypost.com/2026/11/27/us-news/indiana-cop-saves-shelter-dogs-from-death-turns-them-into-k-9s/",
+   "source": "New York Post",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Mexico files formal complaint to US over DEA tip line",
+   "url": "https://abcnews.com/International/wireStory/mexico-files-formal-complaint-us-dea-tip-line-138484649",
+   "source": "Abcnews.com",
+   "date": "2026-11-27",
+   "country": "Mexico"
+  },
+  {
+   "title": "Friends on social media, man steal woman’s scooter, valuables worth Rs1.37L near Dagduseth Ganapati temple",
+   "url": "https://timesofindia.indiatimes.com/city/pune/friends-on-social-media-man-steal-womans-scooter-valuables-worth-rs1-37l-near-dagduseth-ganapati-temple/articleshow/136231641.cms",
    "source": "The Times of India",
    "date": "2026-11-27",
    "country": null
   },
   {
-   "title": "Argentina bans its central bank from printing money for the government",
-   "url": "https://abcnews.com/Business/wireStory/argentina-bans-central-bank-printing-money-government-138472439",
-   "source": "Abcnews.com",
+   "title": "DSP booked for sexually harassing boy at police academy",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/dsp-booked-for-sexually-harassing-boy-at-police-academy/articleshow/136231627.cms",
+   "source": "The Times of India",
    "date": "2026-11-27",
-   "country": "Argentina"
+   "country": null
   },
   {
-   "title": "Argentina bars Central Bank from printing money to fund government spending",
-   "url": "https://www.aljazeera.com/news/2026/11/27/argentina-bars-central-bank-from-printing-money-to-fund-government-spending",
+   "title": "Khudian assures of time-bound action on farmers’ demands",
+   "url": "https://timesofindia.indiatimes.com/city/chandigarh/khudian-assures-of-time-bound-action-on-farmers-demands/articleshow/136231567.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "HC judge recuses from hearing pvt schools cheating case",
+   "url": "https://timesofindia.indiatimes.com/city/chennai/hc-judge-recuses-from-hearing-pvt-schools-cheating-case/articleshow/136231577.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Trapped in fishing nets off Vadhvan coast, 2 dolphins rescued & released into sea",
+   "url": "https://timesofindia.indiatimes.com/city/mumbai/trapped-in-fishing-nets-off-vadhvan-coast-2-dolphins-rescued-released-into-sea/articleshow/136231572.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Man hacked to death by brother-in-law during drinking session",
+   "url": "https://timesofindia.indiatimes.com/city/kochi/man-hacked-to-death-by-brother-in-law-during-drinking-session/articleshow/136231557.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Food safety officials close Salt Lake restaurant over rotten food",
+   "url": "https://timesofindia.indiatimes.com/city/kolkata/food-safety-officials-close-salt-lake-restaurant-over-rotten-food/articleshow/136231556.cms",
+   "source": "The Times of India",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Mexico files complaint with US over tip line on alleged drug traffickers",
+   "url": "https://www.aljazeera.com/news/2026/11/27/mexico-files-complaint-with-us-over-tip-line-on-alleged-drug-traffickers",
    "source": "Al Jazeera English",
    "date": "2026-11-27",
-   "country": "Argentina"
+   "country": "Mexico"
+  },
+  {
+   "title": "What’s really behind the post-midterm ‘neocon’ smear?",
+   "url": "https://nypost.com/2026/11/27/opinion/whats-really-behind-the-post-midterm-neocon-smear/",
+   "source": "New York Post",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "Christian McCaffrey and his ‘psychotic tendencies’ quietly becoming underrated",
+   "url": "https://nypost.com/2026/11/27/sports/49ers-christian-mccaffrey-quietly-stellar-season/",
+   "source": "New York Post",
+   "date": "2026-11-27",
+   "country": null
+  },
+  {
+   "title": "UN rapporteur Albanese in limbo at airport after being denied entry to Costa Rica",
+   "url": "https://abcnews.com/International/wireStory/rapporteur-albanese-limbo-airport-after-denied-entry-costa-138484778",
+   "source": "Abcnews.com",
+   "date": "2026-11-27",
+   "country": "Costa Rica"
+  },
+  {
+   "title": "Lula’s choice of Bradesco banker as Brazil’s finance minister lifts markets",
+   "url": "https://abcnews.com/International/wireStory/lulas-choice-bradesco-banker-brazils-finance-minister-lifts-138482032",
+   "source": "Abcnews.com",
+   "date": "2026-11-27",
+   "country": "Brazil"
   },
   {
    "title": "Ecuador Profile",
@@ -1901,205 +2097,9 @@
    "country": null
   },
   {
-   "title": "Ukraine says North Korea temporarily halted missile shipments to ally Russia - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUlh1aXJHRXBESmZFWlZxOVZaYzNjR2JFVkVOc3NzV0pjbks2NE9HclFKS1ZzeUR4ODJOMEl5MnRIZFRRQjhfanVCazN5OGszYnNnMXZCOXJNQ2t6c0RlMk9ycVNLa2Z6UUF1aWRoU3pxbHRhQW9WaHRDUUszZF9YSjdxb3Rhc2x3T0ZpdERfQ3A1a2FaZjRqQmZSYjVpREkxM28teHF1SG53NU5LUXI2Z1NNRlpDclBYNEFPdlVqR3E0dHFrS0FXaDBzb0FqZUF2YWc?oc=5",
+   "title": "EXCLUSIVE: US chip curbs, distillation crackdown threaten Chinese AI model development, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSHo5VjlHR1l4UkdCSmFGNUd6WVlZNXlwZXl6Yk5oYUFnTm9ISC1ZSWdmbi1aZ3R1b1Q3bXhpaXVoSXRaNy1hcWdSWHdCd2RFVGx6WlhYN25pZXI4Q2xHWGpQVkJYN2MwTk1ma2NERnBKTHhBUXpHSElLeFdwdEpVZFZZcWhxMm1QUEVpeHRYSXczYXNJelJTUWtHdEkxSGpud2NxeV90R0VjTXVkTmE4U0JRZWVRM1RFUmt3UGhIbw?oc=5",
    "source": "Reuters LatAm",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Turkmenistan's Afghan gas link brings South Asia pipeline dream a little closer - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcnRaU1dqOW1kRDdIRmRsQVhsYkdpa0FtSkJjcklhN3RFZWVadE1jZkJUcDJnaXZYekZzTjZyeWlSN09FUF96MFlhM3hTZ2dLcUU4aVdSdWdDcXBOSDBzNzhIV0ZUdTZMRHlNSVJpYWFfdjg0RG44cU1QZ0FmMmphMlRJZndBZ3BKbmF0X0tOd2VXam9udG5WOFhsNWliUEhUN2wtSm9JUEtZa2J5cmpUTVBiejQydk5BSkRJb2s1WlYtX0hLNVBB?oc=5",
-   "source": "Reuters LatAm",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Zelenskyy warns of imminent major Russian attack on Ukraine’s power grid - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dNRHNDWkJtLWk2U1poUUJkTjNwb2lHcXZweUN1d3ZNRDRkZ0FsRU5adXNVRzcxWVVvbGE2ZTBYRzZDUlhPa3IwT3JlMlpzS055Z0Rqb3R0RTdHQkwwVXlzSXhXamVNU2c4cS1iQTZoREZicHZKUmVGRHNKQlQ1QjNGMnNWdm1lcWk1Nk9MZ1FJNmRtRjNmZEJB?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Indian rupee bulls return after 18 months, rupiah bears tighten grip - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNjhYZFc5bURObnk0U25wd0NjOXg4bjFnZVE1Y2JOSUMwM29pMXExZzVzSDlkdDUwOXBvcmpfdnVVT0doaHdodm96c0dXUnF4Z1FiS1M1WDJkdWRXVnBUaTRsYkNRQUpyUk1uYnZpVEVabFlOeV81dm9mVkYwVFgwTVZKQWRJXzE1MTZjQkhuRnBHRzdQUVhmRF9seDM4S3VXaC13aDBmNTZvN3RVc1F3Q2JxQXF4Zw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Settlers smash foundations of Palestinian family's homes in West Bank - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb1JfSF9vcWp6cVBxNTNjV2NnZkd4aUN5ektmYU4wSF9Qa18weEFlbGhTZlRtTEhuY1haWW1pTk4wZjExSHo3Rk5jY1VHd09FblJPSHJfazNMenFsYWRlVDdYYjJobXd2TnRFRlYwWXBvaWlLWjQyWTFIZnF0VWNVSHYzQmxMRVVxYUlad21JWXBseHJ3VUlqOXVFRk5EQXpHODZoUExmMWFVVW5HT1Nrd1ZCMklXVHc?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "South African rand holds steady after October producer inflation - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNejFWZndKZmdWbWwyZzN0aUtyQll5YlRvbHp2MnEtODJJdWppNFdGdUtlaFNTQ2stQ0E4elBzbTdkMXVFTUZWQWFSRTNHLUxfY0hPcEVQUms2RGdwdnJZNnc0c1F3bzZIX3JUOWpXcF9PeV9mYVQwVkNXMm5meUEwdkRhVy1CZWkxSWY0WXcyUUZDWXpEb1VTaDFvNVRoOGROTE9LMDVRcw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Photos of the week - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3VjFjbHpEVk1WOVVSS3Vnb2loeDZXc0podXVuYTNLRkNOUDRSUnBJajdNRHU4MmRSa1h1dW5sZ2V0VDlXazdrbUtRanA3QlVyWlhtMGlZYzdMa3dESGxKX1lsTjlOLVk?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "China's Weimob plans own GPU cluster with Nvidia's RTX PRO 5500 - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdDJDTURTXzhBM01qbWY1b2IyN3JBcFN5a0lLRWtWU3hndEMxT2xpRkVScDZJLW1TUXNFOWhzUnpyTkN4THlTOG9HV0hmYWU1TDlGVXhVQUdqOWRESTFZMHM0MUE1ME9LNWREc1VsWEVpcVJhaEliZWVvZG1ZckpKV3RmZlQxZlBZVWVndHlrVF8tbHR6RnNxYUhCcTNCcm54dTdkNThzbXpzeHU0NTdwN2dCVFNaQWs?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "King tides pound Northern California coast amid flood warnings - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTFJqcGJlWm13M0puUXpXRUVYZzZaamdkQmVYQmJ0ZUpvdkNCLVl5N2VVTURTRGJRODhzYUMzeWZDSEdoMTVXSzRXU05INDZNOUJXeklITEY2UHRYZ1ZRREZ0c3Q4dXc?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "La España de los (casi) 50 millones: cómo la inmigración ha transformado el país en la última década y se ha convertido en tema clave de las elecciones",
-   "url": "https://www.bbc.com/mundo/articles/ckq5vgpwwq76o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "\"La suerte se le terminó\": el migrante que fue detenido por ICE en EE.UU. días después de ganar la lotería",
-   "url": "https://www.bbc.com/mundo/articles/c6lym4rjyp3go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Efecto BYD: por qué Brasil se ha convertido en un \"laboratorio en América Latina\" para las empresas chinas",
-   "url": "https://www.bbc.com/mundo/articles/ck1ewnv46x70o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": "Brazil"
-  },
-  {
-   "title": "Inés Gómez Mont, la exestrella de TV mexicana prófuga de la justicia cuya huida a España causó un roce diplomático entre los gobiernos de Trump y Sheinbaum",
-   "url": "https://www.bbc.com/mundo/articles/crjeqy9ynvnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Los desesperados mensajes de mujeres que están en el corredor de la muerte en Irán por participar en protestas contra el gobierno",
-   "url": "https://www.bbc.com/mundo/articles/cj62p7wv9qnxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Starmind, el polémico proyecto de Elon Musk aprobado por EE.UU. para lanzar 1 millón de satélites al espacio",
-   "url": "https://www.bbc.com/mundo/articles/c5y4j0nyelemo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Las imágenes del asteroide seleccionado para poner a prueba las defensas de la Tierra revelan un cráter del tamaño de un estadio",
-   "url": "https://www.bbc.com/mundo/articles/ck1l0j9lg0l7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Por qué nuestros cerebros no están preparados para hacer varias tareas a la vez (aunque creas que lo haces bien)",
-   "url": "https://www.bbc.com/mundo/articles/cw808pxm2ndzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "El papa Francisco y el diablo: cómo el cristianismo moldeó la figura de satán para combatir a otras religiones",
-   "url": "https://www.bbc.com/mundo/articles/c6zjrm77lrgwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "\"Si puedes reconocer como padre a alguien sin vínculo biológico, también es justo que puedas dejar de hacerlo si no hay relación\"",
-   "url": "https://www.bbc.com/mundo/articles/cwm2m625qej3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "¿Quién va a ganar las elecciones? La probabilidad de cada mayoría según las encuestas",
-   "url": "https://elpais.com/espana/elecciones-generales/2026-11-26/quien-va-a-ganar-las-elecciones-la-probabilidad-de-cada-mayoria-segun-las-encuestas.html",
-   "source": "El País América",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "El caballo de Troya de la COP31",
-   "url": "https://elpais.com/america-futura/2026-11-26/el-caballo-de-troya-de-la-cop31.html",
-   "source": "El País América",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "La Biblioteca del Congreso de Estados Unidos se abre a América (con tilde)",
-   "url": "https://elpais.com/us/2026-11-26/la-biblioteca-del-congreso-de-estados-unidos-se-abre-a-america-con-tilde.html",
-   "source": "El País América",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Sin democracia no hay gobernanza climática: la deuda de Venezuela, Nicaragua y Cuba - TalCual Digital",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTjNmRzRzVVlwODQxaURDa3lWZVlHaUNzbGh3UDdYRl9VcUt6Z1dxWWFRcXFrZk9YT3lXVER3eUJRNGdYUmhVNllqWUZsQzVvbzBramFDSFNULVJnVnhQc0NLRTVGUDFDWlFlZklyWkVtYmNrT1RnLUhscXBsXzlYeG5ETU9pNlpmWm9MdFNiSE9MQU91enc5QTFHUUYzQnpRRmRUTUNqbVFFT1VsRktmVEZ6LVFzQzA1?oc=5",
-   "source": "TalCual",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Tensión en la General Paz tras un choque: uno de los conductores estaba armado con un revólver .357 Magnum y lo redujeron con una Taser - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXFVclpaSzRMWEJHUnpVNnZnN2k3WWplT2hrYkJJeTJMMVNHN2Y5bzljd2hZWlVyd1BSVk1oOWYyYmxvdDBKNHY1SzVhOU02MkM3dlRiUWFkU1BPYmhXMV9kTVplNEpQcnpHcWplQ04xSGNYVXcxdkNzVF9CTzhqWjBjQ3VncjNNbkk0N0ZNalFRRXFfcXRtTjdYNE5jX1dXYkdfRzV0Y2lZT08yTDVoQkpMbHFpT2pGam0wX2tvQ1FxSjVtSkJITm9xYXJiUnNia2lCWkRjYU5mZnZ3LWRUWWtn?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Citaron a indagatoria y allanaron a un exfuncionario de Salud por una “pluralidad de planes delictivos” en el PAMI - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVW1hNm9yMlZMR2FCYnJrclh5SUcxTDBsYm5IOTdiaGRzUzBzR1VLb0FnMWtpRkFtOFAtME15SVB3RHNXMlg3QXpWTXlmOFNXcUdwaXViSkNaUi1lbXNmSDNOS0JiTlpTSDQwSWM3Z2JEMG94ai1rNHI3TVNYZEZ3TEdnZlFqZ0dNenB5aFFvXy1JZ0xFTlNUWk42OEdyUnZkMFF1X21ESkRDRjVXZ0MtWVFwOG10NE5VNHU1NW5MRWg5WTIwczRuVEpLY3BwSm5qUUF3ODJ2OA?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Bolsonaro segue internado, tem melhora clínica e inicia dieta líquida, diz boletim",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/bolsonaro-segue-internado-tem-melhora-clinica-e-inicia-dieta-liquida-diz-boletim.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Colocar o povo para dentro do governo exige mais do que discurso",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/transparencia-publica/2026/11/colocar-o-povo-para-dentro-do-governo-exige-mais-do-que-discurso.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "PF indicia prefeito de Palmas em caso de suspeita de vazamentos de decisões do STJ",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/pf-indicia-prefeito-de-palmas-em-caso-de-suspeita-de-vazamentos-de-decisoes-do-stj.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-11-26",
-   "country": null
-  },
-  {
-   "title": "Governo descarta nova ligação de Lula a Trump sobre tarifas e aguarda setor privado",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-descarta-nova-ligacao-de-lula-a-trump-sobre-tarifas-e-aguarda-setor-privado.shtml",
-   "source": "Folha de S.Paulo",
    "date": "2026-11-26",
    "country": null
   }
