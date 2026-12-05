@@ -269,14 +269,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 30.61,
+          "score": 30.64,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -511,7 +511,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 11.32,
+          "score": 11.36,
           "drivers": [
             {
               "code": "cmr_balance",
@@ -674,7 +674,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "guarded",
-          "score": 23.46,
+          "score": 23.44,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -861,9 +861,9 @@
         "leading_trend": "stable",
         "leading_construct": "regime_vulnerability",
         "overall_risk_level": "guarded",
-        "overall_risk_score": 22.46,
-        "raw_overall_risk_score": 23.79,
-        "regime_vulnerability_score": 30.61
+        "overall_risk_score": 22.47,
+        "raw_overall_risk_score": 23.81,
+        "regime_vulnerability_score": 30.64
       }
     },
     {
@@ -1058,14 +1058,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 30.65,
+          "score": 30.67,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -1300,7 +1300,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 19.81,
+          "score": 19.85,
           "drivers": [
             {
               "code": "cmr_balance",
@@ -1463,7 +1463,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 9.15,
+          "score": 9.11,
           "drivers": [
             {
               "code": "security_governance_gap",
@@ -1652,7 +1652,7 @@
         "overall_risk_level": "low",
         "overall_risk_score": 18.97,
         "raw_overall_risk_score": 20.53,
-        "regime_vulnerability_score": 30.65
+        "regime_vulnerability_score": 30.67
       }
     },
     {
@@ -1898,14 +1898,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 49.67,
+          "score": 49.7,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -2140,7 +2140,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "severe",
-          "score": 79.33,
+          "score": 79.35,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -2490,9 +2490,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 49.84,
-        "raw_overall_risk_score": 49.4,
-        "regime_vulnerability_score": 49.67
+        "overall_risk_score": 49.86,
+        "raw_overall_risk_score": 49.42,
+        "regime_vulnerability_score": 49.7
       }
     },
     {
@@ -2502,13 +2502,13 @@
           "code": "cmr_balance",
           "goal": "Track the degree of military political influence, institutional autonomy, and stress in civilian control.",
           "label": "Civil-Military Stress",
-          "pulse_score": 27.67,
+          "pulse_score": 26.01,
           "trend_label": "stable",
           "baseline_mode": "observed",
           "pulse_summary": {
-            "raw_pulse": 0.324,
-            "event_count": 6,
-            "pulse_score": 27.67,
+            "raw_pulse": 0.3012,
+            "event_count": 5,
+            "pulse_score": 26.01,
             "trend_label": "stable",
             "window_days": 90,
             "short_window_raw": 0.0,
@@ -2516,7 +2516,7 @@
             "dominant_recent_signal": "protest"
           },
           "baseline_score": 31.54,
-          "composite_score": 30.19,
+          "composite_score": 29.6,
           "top_pulse_events": [
             {
               "event_id": "1382f8a906ad",
@@ -2551,12 +2551,12 @@
               "contribution": 0.0253
             },
             {
-              "event_id": "df7d5144664b",
+              "event_id": "d619a74090a0",
               "salience": "low",
               "confidence": "medium",
-              "event_date": "2026-09-05",
-              "event_type": "reform",
-              "contribution": 0.0228
+              "event_date": "2026-09-15",
+              "event_type": "coop",
+              "contribution": 0.0127
             }
           ],
           "baseline_components": [
@@ -2716,13 +2716,13 @@
           "code": "external_security_alignment",
           "goal": "Track how foreign cooperation, aid, exercises, and procurement may be changing the strategic posture of the state.",
           "label": "External Security Alignment",
-          "pulse_score": 15.81,
+          "pulse_score": 14.31,
           "trend_label": "stable",
           "baseline_mode": "neutral_fallback",
           "pulse_summary": {
-            "raw_pulse": 0.1721,
-            "event_count": 4,
-            "pulse_score": 15.81,
+            "raw_pulse": 0.1544,
+            "event_count": 3,
+            "pulse_score": 14.31,
             "trend_label": "stable",
             "window_days": 90,
             "short_window_raw": 0.0,
@@ -2730,7 +2730,7 @@
             "dominant_recent_signal": "coop"
           },
           "baseline_score": 50.0,
-          "composite_score": 39.74,
+          "composite_score": 39.29,
           "top_pulse_events": [
             {
               "event_id": "ce7f92b13bb4",
@@ -2755,14 +2755,6 @@
               "event_date": "2026-09-15",
               "event_type": "coop",
               "contribution": 0.038
-            },
-            {
-              "event_id": "df7d5144664b",
-              "salience": "low",
-              "confidence": "medium",
-              "event_date": "2026-09-05",
-              "event_type": "reform",
-              "contribution": 0.0177
             }
           ],
           "baseline_components": [
@@ -2802,14 +2794,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 49.01,
+          "score": 48.8,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -2833,22 +2825,22 @@
               "code": "cmr_balance",
               "kind": "monitor_composite",
               "label": "Civil-Military Stress",
-              "score": 30.19,
+              "score": 29.6,
               "weight": 0.18,
               "trend_label": "stable",
-              "weighted_contribution": 5.43
+              "weighted_contribution": 5.33
             }
           ],
-          "raw_score": 40.38,
+          "raw_score": 40.23,
           "components": [
             {
               "code": "cmr_balance",
               "kind": "monitor_composite",
               "label": "Civil-Military Stress",
-              "score": 30.19,
+              "score": 29.6,
               "weight": 0.18,
               "trend_label": "stable",
-              "weighted_contribution": 5.43
+              "weighted_contribution": 5.33
             },
             {
               "code": "security_pressure",
@@ -2863,10 +2855,10 @@
               "code": "cmr_balance",
               "kind": "monitor_pulse",
               "label": "Civil-Military Stress pulse",
-              "score": 27.67,
+              "score": 26.01,
               "weight": 0.06,
               "trend_label": "stable",
-              "weighted_contribution": 1.66
+              "weighted_contribution": 1.56
             },
             {
               "code": "security_pressure",
@@ -3044,7 +3036,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "elevated",
-          "score": 41.76,
+          "score": 41.43,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -3059,10 +3051,10 @@
               "code": "cmr_balance",
               "kind": "monitor_composite",
               "label": "Civil-Military Stress",
-              "score": 30.19,
+              "score": 29.6,
               "weight": 0.22,
               "trend_label": "stable",
-              "weighted_contribution": 6.64
+              "weighted_contribution": 6.51
             },
             {
               "code": "military_governance_administration_role",
@@ -3074,25 +3066,25 @@
               "weighted_contribution": 6.49
             }
           ],
-          "raw_score": 21.94,
+          "raw_score": 21.71,
           "components": [
             {
               "code": "cmr_balance",
               "kind": "monitor_composite",
               "label": "Civil-Military Stress",
-              "score": 30.19,
+              "score": 29.6,
               "weight": 0.22,
               "trend_label": "stable",
-              "weighted_contribution": 6.64
+              "weighted_contribution": 6.51
             },
             {
               "code": "cmr_balance",
               "kind": "monitor_pulse",
               "label": "Civil-Military Stress pulse",
-              "score": 27.67,
+              "score": 26.01,
               "weight": 0.1,
               "trend_label": "stable",
-              "weighted_contribution": 2.77
+              "weighted_contribution": 2.6
             },
             {
               "code": "military_domestic_coercion_role",
@@ -3207,7 +3199,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "high",
-          "score": 74.73,
+          "score": 74.77,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -3237,7 +3229,7 @@
               "weighted_contribution": 10.56
             }
           ],
-          "raw_score": 63.77,
+          "raw_score": 63.75,
           "components": [
             {
               "code": "security_pressure",
@@ -3369,10 +3361,10 @@
               "code": "cmr_balance",
               "kind": "monitor_composite",
               "label": "Civil-Military Stress",
-              "score": 30.19,
+              "score": 29.6,
               "weight": 0.04,
               "trend_label": "stable",
-              "weighted_contribution": 1.21
+              "weighted_contribution": 1.18
             }
           ],
           "trend_label": "stable",
@@ -3394,9 +3386,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 57.61,
-        "raw_overall_risk_score": 56.67,
-        "regime_vulnerability_score": 49.01
+        "overall_risk_score": 57.46,
+        "raw_overall_risk_score": 56.53,
+        "regime_vulnerability_score": 48.8
       }
     },
     {
@@ -3658,14 +3650,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 21.11,
+          "score": 21.14,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -3900,7 +3892,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 15.26,
+          "score": 15.3,
           "drivers": [
             {
               "code": "cmr_balance",
@@ -4063,7 +4055,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "guarded",
-          "score": 26.42,
+          "score": 26.41,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -4250,9 +4242,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "guarded",
-        "overall_risk_score": 20.26,
-        "raw_overall_risk_score": 21.73,
-        "regime_vulnerability_score": 21.11
+        "overall_risk_score": 20.27,
+        "raw_overall_risk_score": 21.75,
+        "regime_vulnerability_score": 21.14
       }
     },
     {
@@ -4376,13 +4368,13 @@
           "code": "security_pressure",
           "goal": "Track the intensity of conflict, organized crime, and coercive stress affecting the country security environment.",
           "label": "Security Pressure",
-          "pulse_score": 89.5,
+          "pulse_score": 88.39,
           "trend_label": "stable",
           "baseline_mode": "observed",
           "pulse_summary": {
-            "raw_pulse": 2.2542,
-            "event_count": 22,
-            "pulse_score": 89.5,
+            "raw_pulse": 2.1529,
+            "event_count": 21,
+            "pulse_score": 88.39,
             "trend_label": "stable",
             "window_days": 90,
             "short_window_raw": 0.0,
@@ -4390,7 +4382,7 @@
             "dominant_recent_signal": "conflict"
           },
           "baseline_score": 52.86,
-          "composite_score": 69.35,
+          "composite_score": 68.85,
           "top_pulse_events": [
             {
               "event_id": "7398b6551309",
@@ -4476,13 +4468,13 @@
           "code": "external_security_alignment",
           "goal": "Track how foreign cooperation, aid, exercises, and procurement may be changing the strategic posture of the state.",
           "label": "External Security Alignment",
-          "pulse_score": 43.33,
+          "pulse_score": 40.98,
           "trend_label": "stable",
           "baseline_mode": "neutral_fallback",
           "pulse_summary": {
-            "raw_pulse": 0.5678,
-            "event_count": 9,
-            "pulse_score": 43.33,
+            "raw_pulse": 0.5273,
+            "event_count": 8,
+            "pulse_score": 40.98,
             "trend_label": "stable",
             "window_days": 90,
             "short_window_raw": 0.0,
@@ -4490,7 +4482,7 @@
             "dominant_recent_signal": "coop"
           },
           "baseline_score": 50.0,
-          "composite_score": 48.0,
+          "composite_score": 47.29,
           "top_pulse_events": [
             {
               "event_id": "a547e8871f10",
@@ -4570,14 +4562,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 59.0,
+          "score": 58.9,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -4607,7 +4599,7 @@
               "weighted_contribution": 5.94
             }
           ],
-          "raw_score": 46.77,
+          "raw_score": 46.69,
           "components": [
             {
               "code": "cmr_balance",
@@ -4622,10 +4614,10 @@
               "code": "security_pressure",
               "kind": "monitor_composite",
               "label": "Security Pressure",
-              "score": 69.35,
+              "score": 68.85,
               "weight": 0.08,
               "trend_label": "stable",
-              "weighted_contribution": 5.55
+              "weighted_contribution": 5.51
             },
             {
               "code": "cmr_balance",
@@ -4640,10 +4632,10 @@
               "code": "security_pressure",
               "kind": "monitor_pulse",
               "label": "Security Pressure pulse",
-              "score": 89.5,
+              "score": 88.39,
               "weight": 0.05,
               "trend_label": "stable",
-              "weighted_contribution": 4.48
+              "weighted_contribution": 4.42
             },
             {
               "code": "democratic_fragility",
@@ -4812,7 +4804,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 37.5,
+          "score": 37.53,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -4975,7 +4967,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "severe",
-          "score": 86.48,
+          "score": 86.19,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -4990,40 +4982,40 @@
               "code": "security_pressure",
               "kind": "monitor_composite",
               "label": "Security Pressure",
-              "score": 69.35,
+              "score": 68.85,
               "weight": 0.24,
               "trend_label": "stable",
-              "weighted_contribution": 16.64
+              "weighted_contribution": 16.52
             },
             {
               "code": "security_pressure",
               "kind": "monitor_pulse",
               "label": "Security Pressure pulse",
-              "score": 89.5,
+              "score": 88.39,
               "weight": 0.16,
               "trend_label": "stable",
-              "weighted_contribution": 14.32
+              "weighted_contribution": 14.14
             }
           ],
-          "raw_score": 71.39,
+          "raw_score": 71.14,
           "components": [
             {
               "code": "security_pressure",
               "kind": "monitor_composite",
               "label": "Security Pressure",
-              "score": 69.35,
+              "score": 68.85,
               "weight": 0.24,
               "trend_label": "stable",
-              "weighted_contribution": 16.64
+              "weighted_contribution": 16.52
             },
             {
               "code": "security_pressure",
               "kind": "monitor_pulse",
               "label": "Security Pressure pulse",
-              "score": 89.5,
+              "score": 88.39,
               "weight": 0.16,
               "trend_label": "stable",
-              "weighted_contribution": 14.32
+              "weighted_contribution": 14.14
             },
             {
               "code": "criminality_baseline",
@@ -5162,9 +5154,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "high",
-        "overall_risk_score": 65.62,
-        "raw_overall_risk_score": 64.16,
-        "regime_vulnerability_score": 59.0
+        "overall_risk_score": 65.47,
+        "raw_overall_risk_score": 64.02,
+        "regime_vulnerability_score": 58.9
       }
     },
     {
@@ -5377,14 +5369,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "low",
-          "score": 8.01,
+          "score": 8.04,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -5619,7 +5611,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 11.79,
+          "score": 11.83,
           "drivers": [
             {
               "code": "military_governance_administration_role",
@@ -5782,7 +5774,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 8.13,
+          "score": 8.1,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -5969,9 +5961,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "low",
-        "overall_risk_score": 6.52,
-        "raw_overall_risk_score": 8.88,
-        "regime_vulnerability_score": 8.01
+        "overall_risk_score": 6.53,
+        "raw_overall_risk_score": 8.9,
+        "regime_vulnerability_score": 8.04
       }
     },
     {
@@ -6248,14 +6240,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "high",
-          "score": 63.39,
+          "score": 63.42,
           "drivers": [
             {
               "code": "democratic_fragility",
@@ -6490,7 +6482,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "high",
-          "score": 71.38,
+          "score": 71.4,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -6653,7 +6645,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 12.51,
+          "score": 12.48,
           "drivers": [
             {
               "code": "territorial_state_capacity",
@@ -6840,9 +6832,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 47.09,
-        "raw_overall_risk_score": 46.83,
-        "regime_vulnerability_score": 63.39
+        "overall_risk_score": 47.1,
+        "raw_overall_risk_score": 46.84,
+        "regime_vulnerability_score": 63.42
       }
     },
     {
@@ -7037,14 +7029,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 24.77,
+          "score": 24.79,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -7279,7 +7271,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 31.87,
+          "score": 31.91,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -7442,7 +7434,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 4.39,
+          "score": 4.34,
           "drivers": [
             {
               "code": "security_governance_gap",
@@ -7629,9 +7621,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "low",
-        "overall_risk_score": 17.34,
-        "raw_overall_risk_score": 19.0,
-        "regime_vulnerability_score": 24.77
+        "overall_risk_score": 17.32,
+        "raw_overall_risk_score": 18.99,
+        "regime_vulnerability_score": 24.79
       }
     },
     {
@@ -7933,14 +7925,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 57.69,
+          "score": 57.71,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -8175,7 +8167,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 38.92,
+          "score": 38.95,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -8338,7 +8330,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "high",
-          "score": 66.89,
+          "score": 66.95,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -8525,9 +8517,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 57.83,
-        "raw_overall_risk_score": 56.87,
-        "regime_vulnerability_score": 57.69
+        "overall_risk_score": 57.86,
+        "raw_overall_risk_score": 56.91,
+        "regime_vulnerability_score": 57.71
       }
     },
     {
@@ -8756,14 +8748,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 53.28,
+          "score": 53.31,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -8998,7 +8990,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "elevated",
-          "score": 59.32,
+          "score": 59.34,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -9161,7 +9153,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "guarded",
-          "score": 35.57,
+          "score": 35.58,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -9348,9 +9340,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 48.59,
-        "raw_overall_risk_score": 48.23,
-        "regime_vulnerability_score": 53.28
+        "overall_risk_score": 48.6,
+        "raw_overall_risk_score": 48.25,
+        "regime_vulnerability_score": 53.31
       }
     },
     {
@@ -9588,14 +9580,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "high",
-          "score": 60.26,
+          "score": 60.29,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -9830,7 +9822,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "high",
-          "score": 66.82,
+          "score": 66.84,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -9993,7 +9985,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "elevated",
-          "score": 45.01,
+          "score": 45.03,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -10180,9 +10172,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 57.12,
-        "raw_overall_risk_score": 56.21,
-        "regime_vulnerability_score": 60.26
+        "overall_risk_score": 57.15,
+        "raw_overall_risk_score": 56.24,
+        "regime_vulnerability_score": 60.29
       }
     },
     {
@@ -10377,14 +10369,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 31.11,
+          "score": 31.14,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -10619,7 +10611,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 21.6,
+          "score": 21.64,
           "drivers": [
             {
               "code": "military_governance_administration_role",
@@ -10969,9 +10961,9 @@
         "leading_trend": "stable",
         "leading_construct": "regime_vulnerability",
         "overall_risk_level": "low",
-        "overall_risk_score": 16.07,
-        "raw_overall_risk_score": 17.82,
-        "regime_vulnerability_score": 31.11
+        "overall_risk_score": 16.09,
+        "raw_overall_risk_score": 17.84,
+        "regime_vulnerability_score": 31.14
       }
     },
     {
@@ -11249,14 +11241,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "high",
-          "score": 66.25,
+          "score": 66.28,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -11491,7 +11483,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 39.28,
+          "score": 39.31,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -11654,7 +11646,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "high",
-          "score": 67.21,
+          "score": 67.27,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -11841,9 +11833,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "high",
-        "overall_risk_score": 61.88,
-        "raw_overall_risk_score": 60.66,
-        "regime_vulnerability_score": 66.25
+        "overall_risk_score": 61.92,
+        "raw_overall_risk_score": 60.7,
+        "regime_vulnerability_score": 66.28
       }
     },
     {
@@ -12047,14 +12039,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 49.93,
+          "score": 49.96,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -12289,7 +12281,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "elevated",
-          "score": 53.24,
+          "score": 53.27,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -12452,7 +12444,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "elevated",
-          "score": 44.07,
+          "score": 44.09,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -12639,9 +12631,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
-        "overall_risk_score": 48.93,
-        "raw_overall_risk_score": 48.55,
-        "regime_vulnerability_score": 49.93
+        "overall_risk_score": 48.96,
+        "raw_overall_risk_score": 48.58,
+        "regime_vulnerability_score": 49.96
       }
     },
     {
@@ -12836,14 +12828,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 24.63,
+          "score": 24.65,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -13078,7 +13070,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 32.87,
+          "score": 32.91,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -13241,7 +13233,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 4.71,
+          "score": 4.67,
           "drivers": [
             {
               "code": "security_pressure",
@@ -13430,7 +13422,7 @@
         "overall_risk_level": "low",
         "overall_risk_score": 17.62,
         "raw_overall_risk_score": 19.27,
-        "regime_vulnerability_score": 24.63
+        "regime_vulnerability_score": 24.65
       }
     },
     {
@@ -13740,14 +13732,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "high",
-          "score": 66.13,
+          "score": 66.15,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -13982,7 +13974,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "severe",
-          "score": 85.92,
+          "score": 85.94,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -14145,7 +14137,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "severe",
-          "score": 92.29,
+          "score": 92.39,
           "drivers": [
             {
               "code": "security_pressure",
@@ -14332,9 +14324,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "severe",
-        "overall_risk_score": 82.45,
-        "raw_overall_risk_score": 79.9,
-        "regime_vulnerability_score": 66.13
+        "overall_risk_score": 82.5,
+        "raw_overall_risk_score": 79.95,
+        "regime_vulnerability_score": 66.15
       }
     },
     {
@@ -14538,14 +14530,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 59.19,
+          "score": 59.21,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -14780,7 +14772,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "high",
-          "score": 64.26,
+          "score": 64.28,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -14943,7 +14935,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 18.05,
+          "score": 18.02,
           "drivers": [
             {
               "code": "security_pressure",
@@ -15131,8 +15123,8 @@
         "leading_construct": "militarization",
         "overall_risk_level": "elevated",
         "overall_risk_score": 45.66,
-        "raw_overall_risk_score": 45.49,
-        "regime_vulnerability_score": 59.19
+        "raw_overall_risk_score": 45.5,
+        "regime_vulnerability_score": 59.21
       }
     },
     {
@@ -15386,14 +15378,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 31.19,
+          "score": 31.22,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -15628,7 +15620,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 33.17,
+          "score": 33.2,
           "drivers": [
             {
               "code": "military_governance_administration_role",
@@ -15791,7 +15783,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 19.46,
+          "score": 19.45,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -15978,9 +15970,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "guarded",
-        "overall_risk_score": 26.32,
-        "raw_overall_risk_score": 27.4,
-        "regime_vulnerability_score": 31.19
+        "overall_risk_score": 26.33,
+        "raw_overall_risk_score": 27.42,
+        "regime_vulnerability_score": 31.22
       }
     },
     {
@@ -16209,14 +16201,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 33.13,
+          "score": 33.16,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -16451,7 +16443,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 35.9,
+          "score": 35.93,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -16614,7 +16606,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "guarded",
-          "score": 22.3,
+          "score": 22.29,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -16801,9 +16793,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "guarded",
-        "overall_risk_score": 28.93,
-        "raw_overall_risk_score": 29.84,
-        "regime_vulnerability_score": 33.13
+        "overall_risk_score": 28.94,
+        "raw_overall_risk_score": 29.86,
+        "regime_vulnerability_score": 33.16
       }
     },
     {
@@ -17089,14 +17081,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "elevated",
-          "score": 40.29,
+          "score": 40.32,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -17331,7 +17323,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 38.56,
+          "score": 38.59,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -17681,9 +17673,9 @@
         "leading_trend": "stable",
         "leading_construct": "regime_vulnerability",
         "overall_risk_level": "guarded",
-        "overall_risk_score": 36.11,
-        "raw_overall_risk_score": 36.56,
-        "regime_vulnerability_score": 40.29
+        "overall_risk_score": 36.13,
+        "raw_overall_risk_score": 36.58,
+        "regime_vulnerability_score": 40.32
       }
     },
     {
@@ -17878,14 +17870,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 28.77,
+          "score": 28.8,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -18120,7 +18112,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 16.18,
+          "score": 16.22,
           "drivers": [
             {
               "code": "military_domestic_coercion_role",
@@ -18283,7 +18275,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 10.35,
+          "score": 10.32,
           "drivers": [
             {
               "code": "security_governance_gap",
@@ -18470,9 +18462,9 @@
         "leading_trend": "stable",
         "leading_construct": "regime_vulnerability",
         "overall_risk_level": "low",
-        "overall_risk_score": 17.73,
-        "raw_overall_risk_score": 19.37,
-        "regime_vulnerability_score": 28.77
+        "overall_risk_score": 17.74,
+        "raw_overall_risk_score": 19.38,
+        "regime_vulnerability_score": 28.8
       }
     },
     {
@@ -18667,14 +18659,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "guarded",
-          "score": 22.8,
+          "score": 22.82,
           "drivers": [
             {
               "code": "governance_erosion",
@@ -18909,7 +18901,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "guarded",
-          "score": 31.94,
+          "score": 31.97,
           "drivers": [
             {
               "code": "m3_impunity",
@@ -19259,9 +19251,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "low",
-        "overall_risk_score": 14.77,
-        "raw_overall_risk_score": 16.6,
-        "regime_vulnerability_score": 22.8
+        "overall_risk_score": 14.79,
+        "raw_overall_risk_score": 16.62,
+        "regime_vulnerability_score": 22.82
       }
     },
     {
@@ -19465,14 +19457,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "low",
-          "score": 14.3,
+          "score": 14.32,
           "drivers": [
             {
               "code": "regime_shift_pressure",
@@ -19707,7 +19699,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "low",
-          "score": 18.16,
+          "score": 18.2,
           "drivers": [
             {
               "code": "m3_public_security_role",
@@ -19870,7 +19862,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "low",
-          "score": 18.4,
+          "score": 18.38,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -20057,9 +20049,9 @@
         "leading_trend": "stable",
         "leading_construct": "security_fragmentation",
         "overall_risk_level": "low",
-        "overall_risk_score": 14.8,
-        "raw_overall_risk_score": 16.63,
-        "regime_vulnerability_score": 14.3
+        "overall_risk_score": 14.81,
+        "raw_overall_risk_score": 16.64,
+        "regime_vulnerability_score": 14.32
       }
     },
     {
@@ -20377,14 +20369,14 @@
         "method": "anchor_country_affine_fit",
         "applied": true
       },
-      "generated_at": "2026-12-04T15:51:22.582795+00:00",
+      "generated_at": "2026-12-05T16:17:30.211062+00:00",
       "risk_constructs": [
         {
           "code": "regime_vulnerability",
           "goal": "Estimate the near-term vulnerability of the governing order to destabilizing pressure, elite-security rupture, or coercive contestation.",
           "label": "Regime Vulnerability",
           "level": "severe",
-          "score": 87.04,
+          "score": 87.07,
           "drivers": [
             {
               "code": "democratic_fragility",
@@ -20619,7 +20611,7 @@
           "goal": "Estimate how far coercive institutions are moving into politics, public security, and routine governance.",
           "label": "Militarization",
           "level": "severe",
-          "score": 88.42,
+          "score": 88.43,
           "drivers": [
             {
               "code": "cmr_balance",
@@ -20782,7 +20774,7 @@
           "goal": "Estimate whether conflict, organized crime, and uneven state capacity are fragmenting the coercive environment.",
           "label": "Security Fragmentation",
           "level": "severe",
-          "score": 81.29,
+          "score": 81.37,
           "drivers": [
             {
               "code": "oc_actor_density",
@@ -20969,9 +20961,9 @@
         "leading_trend": "stable",
         "leading_construct": "militarization",
         "overall_risk_level": "severe",
-        "overall_risk_score": 88.19,
-        "raw_overall_risk_score": 85.27,
-        "regime_vulnerability_score": 87.04
+        "overall_risk_score": 88.24,
+        "raw_overall_risk_score": 85.32,
+        "regime_vulnerability_score": 87.07
       }
     }
   ],
@@ -20979,23 +20971,23 @@
     "method": "anchor_country_affine_fit",
     "transforms": {
       "overall_risk": {
-        "slope": 1.069186,
-        "intercept": -2.978321,
+        "slope": 1.06922,
+        "intercept": -2.984972,
         "anchor_count": 15
       },
       "militarization": {
-        "slope": 1.558486,
-        "intercept": 7.562119,
+        "slope": 1.55784,
+        "intercept": 7.607633,
         "anchor_count": 12
       },
       "regime_vulnerability": {
-        "slope": 1.563025,
-        "intercept": -14.104091,
+        "slope": 1.563126,
+        "intercept": -14.080492,
         "anchor_count": 13
       },
       "security_fragmentation": {
-        "slope": 1.541703,
-        "intercept": -23.580388,
+        "slope": 1.544229,
+        "intercept": -23.669739,
         "anchor_count": 14
       }
     },
@@ -21064,7 +21056,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T15:51:22.849382+00:00",
+  "generated_at": "2026-12-05T16:17:30.432339+00:00",
   "source_files": {
     "acled_index": "data/cleaned/acled_index.json",
     "event_source": "data/canonical/events_actor_coded.json",
