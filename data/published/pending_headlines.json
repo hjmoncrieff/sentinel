@@ -1,32 +1,522 @@
 {
- "generated_at": "2026-12-24T14:45:55.607903+00:00",
- "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiLjPMuhobtoTPcGiMFft'}",
+ "generated_at": "2026-12-25T14:39:56.180170+00:00",
+ "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiNcjnGfgm8Nz6zfTurEC'}",
  "note": "Collected and keyword-filtered, but not yet coded or checked. Countries are guessed from the headline.",
  "headlines": [
   {
    "title": "On Our Radar",
    "url": "https://www.crisisgroup.org/sco/global/our-radar",
    "source": "Crisis Group",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "country": null
   },
   {
    "title": "Army Killings of Militia Members Deepen Tensions in Northern Mozambique",
    "url": "https://www.crisisgroup.org/anb/africa/mozambique/army-killings-militia-members-deepen-tensions-northern-mozambique",
    "source": "Crisis Group",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "country": null
   },
   {
-   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-12-24",
+   "title": "Mueren 11 soldados y 60 terroristas en combates entre el Ejército de Chad y yihadistas - EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxON1pxMm5TRFZyYXVMQUtLOHNfVXgxaHM4TXhBS0xlN1FtOGRWUWdESEZEYmFwUE1GTnlXOFZieUdocmN5Rzh4UFRDeFhGSWNYT1dJMVlWWS1iaTU5bXFhSDRPSk12cG8wNUg1RzktaFBYcEw4OG5zaEwwTnJXWXF0OQ?oc=5",
+   "source": "EFE",
+   "date": "2026-12-25",
    "country": null
   },
   {
-   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+   "title": "Taybeh, el último pueblo enteramente cristiano de Cisjordania que vive bajo los ataques de colonos judíos",
+   "url": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "El abusador detenido después de que la víctima hiciera señales a un extraño mientras hacía compras",
+   "url": "https://www.bbc.com/mundo/articles/cmz99xdq2dewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Chester, el superpollo cuyo origen está rodeado de misterio y que conquistó la Navidad en Brasil",
+   "url": "https://www.bbc.com/mundo/articles/cqlymprzz1e9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-25",
+   "country": "Brazil"
+  },
+  {
+   "title": "We can be heroes: the inspiring people we met around the world in 2026",
+   "url": "https://www.theguardian.com/global-development/2026/dec/25/we-can-be-heroes-inspiring-people-world-2026",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Best of 2026: ‘Lawrence is karma’: the gangster who became an icon of Modi’s India – podcast",
+   "url": "https://www.theguardian.com/news/audio/2026/dec/25/best-of-2026-lawrence-is-karma-the-gangster-who-became-an-icon-of-modis-india-podcast",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Javier Milei busca suavizar su discurso tras su año más complicado y con la mirada puesta en la campaña de 2027",
+   "url": "https://elpais.com/argentina/2026-12-25/javier-milei-busca-suavizar-su-discurso-tras-su-ano-mas-complicado-y-con-la-mirada-puesta-en-la-campana-de-2027.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Gildo Insfrán, el caudillo que lleva tres décadas gobernando un rincón de Argentina",
+   "url": "https://elpais.com/argentina/2026-12-25/gildo-insfran-el-caudillo-que-lleva-tres-decadas-gobernando-un-rincon-de-argentina.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Argentina"
+  },
+  {
+   "title": "“¿Santa me puede devolver a mi papá?”: la desolación de las familias que pasan esta Navidad separadas por el ICE",
+   "url": "https://elpais.com/us/migracion/2026-12-25/santa-me-puede-devolver-a-mi-papa-la-desolacion-de-las-familias-que-pasan-esta-navidad-separadas-por-el-ice.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+   "url": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Cuba"
+  },
+  {
+   "title": "Los exguerrilleros de las FARC, tras el asesinato de más de 500 de sus compañeros: “No podemos pasar el pesimismo a nuestros niños”",
+   "url": "https://elpais.com/america-colombia/2026-12-25/los-exguerrilleros-de-las-farc-tras-el-asesinato-de-mas-de-500-de-sus-companeros-no-podemos-pasar-el-pesimismo-a-nuestros-ninos.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Buenas intenciones y 82 estrenos en rojo y verde: la imparable industria del cine navideño",
+   "url": "https://elpais.com/cultura/cine/2026-12-25/buenas-intenciones-y-82-estrenos-en-rojo-y-verde-la-imparable-industria-del-cine-navideno.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "De las 50.000 bombillas del árbol del Rockefeller Center a las fiestas en guerra de Ucrania: las luces de Navidad por el mundo",
+   "url": "https://elpais.com/videos/2026-12-25/de-las-50000-bombillas-del-arbol-del-rockefeller-center-a-las-fiestas-en-guerra-de-ucrania-las-luces-de-navidad-por-el-mundo.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Por qué decidí invitar en Nochebuena a una desconocida de 90 años",
+   "url": "https://elpais.com/espana/madrid/2026-12-25/por-que-decidi-invitar-en-nochebuena-a-una-desconocida-de-90-anos.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "David Summers, vida íntima de una figura pública: “El día que yo o mis compañeros de Hombres G pensemos que esto es un curro, creo que se acabó”",
+   "url": "https://elpais.com/gente/2026-12-25/david-summers-vida-intima-de-una-figura-publica-el-dia-que-yo-o-mis-companeros-de-hombres-g-pensemos-que-esto-es-un-curro-creo-que-se-acabo.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Australia, campo de ensayo de los ciberataques que vienen: supermercados en apuros, compras suspendidas y emergencia nacional",
+   "url": "https://elpais.com/tecnologia/2026-12-25/australia-campo-de-ensayo-de-los-ciberataques-que-vienen-supermercados-en-apuros-compras-suspendidas-y-emergencia-nacional.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "20 nombres a los que seguir la pista en 2027",
+   "url": "https://elpais.com/eps/2026-12-25/20-nombres-a-los-que-seguir-la-pista-en-2027.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "El mundo no cierra en Navidad (y eso tiene consecuencias en las empresas)",
+   "url": "https://elpais.com/economia/negocios/2026-12-25/el-mundo-no-cierra-en-navidad-y-eso-tiene-consecuencias-en-las-empresas.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "La Navidad está en el congelador",
+   "url": "https://elpais.com/television/2026-12-25/la-navidad-esta-en-el-congelador.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+   "url": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Las Navidades en la cárcel de dos alcaldesas del Estado de México acusadas de corrupción",
+   "url": "https://elpais.com/mexico/2026-12-25/las-navidades-en-la-carcel-de-dos-alcaldesas-del-estado-de-mexico-acusadas-de-corrupcion.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Mexico"
+  },
+  {
+   "title": "Inflación, embalses bajos y riesgo de dengue: se agudizan los efectos de ‘El Niño’ en Colombia",
+   "url": "https://elpais.com/america-colombia/2026-12-25/inflacion-embalses-bajos-y-riesgo-de-dengue-se-agudizan-los-efectos-de-el-nino-en-colombia.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Colombia"
+  },
+  {
+   "title": "El prodigio secreto",
+   "url": "https://elpais.com/opinion/2026-12-25/el-prodigio-secreto.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Una escuela vacía en el corazón de Vaca Muerta por altas emisiones de metano",
+   "url": "https://elpais.com/america-futura/2026-12-25/una-escuela-vacia-en-el-corazon-de-vaca-muerta-por-altas-emisiones-de-metano.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Senderismo, playas poco concurridas y cenotes: los destinos en tendencia de México",
+   "url": "https://elpais.com/mexico/2026-12-25/senderismo-playas-poco-concurridas-y-cenotes-los-destinos-en-tendencia-de-mexico.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Mexico"
+  },
+  {
+   "title": "Distracción",
+   "url": "https://elpais.com/opinion/2026-12-25/distraccion.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "‘El nombre de la rosa’ cumple 40 años, el clásico que se impuso a las malas críticas y el rechazo a Sean Connery: “¿007 en un monasterio?”",
+   "url": "https://elpais.com/icon/2026-12-25/el-nombre-de-la-rosa-cumple-40-anos-el-clasico-que-se-impuso-a-las-malas-criticas-y-el-rechazo-a-sean-connery-007-en-un-monasterio.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Maia Sandu, presidenta de Moldavia: “Rusia continuará siendo una fuente de inestabilidad durante muchos años”",
+   "url": "https://elpais.com/internacional/2026-12-25/maia-sandu-presidenta-de-moldavia-rusia-continuara-siendo-una-fuente-de-inestabilidad-durante-muchos-anos.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Italia plantea el pago de los salarios en cuentas individuales para favorecer la autonomía económica de las mujeres",
+   "url": "https://elpais.com/sociedad/2026-12-25/italia-plantea-el-pago-de-los-salarios-en-cuentas-individuales-para-favorecer-la-autonomia-economica-de-las-mujeres.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Sito Miñanco, un preso “respetado” en un “módulo de cacos comunes”",
+   "url": "https://elpais.com/espana/galicia/2026-12-25/sito-minanco-un-preso-respetado-en-un-modulo-de-cacos-comunes.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
+   "url": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Europa, ‘anno Domini’ 2027: un panorama tenebroso",
+   "url": "https://elpais.com/opinion/2026-12-25/europa-anno-domini-2027-un-panorama-tenebroso.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Alto riesgo de desgarro",
+   "url": "https://elpais.com/opinion/2026-12-25/alto-riesgo-de-desgarro.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "El Roto: sin pestañear",
+   "url": "https://elpais.com/opinion/2026-12-25/el-roto-sin-pestanear.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Lo que los ratones sabían",
+   "url": "https://elpais.com/opinion/2026-12-25/lo-que-los-ratones-sabian.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "“Ojalá existiera un virus que atacara la crueldad hasta hacerla desaparecer”, desea un lector",
+   "url": "https://elpais.com/opinion/2026-12-25/ojala-existiera-un-virus-que-atacara-la-crueldad-hasta-hacerla-desaparecer-desea-un-lector.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Los mejores restaurantes cerca de sitios turísticos de Ciudad de México",
+   "url": "https://elpais.com/mexico/2026-12-25/los-mejores-restaurantes-cerca-de-sitios-turisticos-de-ciudad-de-mexico.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": "Mexico"
+  },
+  {
+   "title": "El caldo de Navidad se ha estropeado: que no cunda el pánico",
+   "url": "https://elpais.com/gastronomia/2026-12-25/el-caldo-de-navidad-se-ha-estropeado-que-no-cunda-el-panico.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Estibaliz Díaz, experta en anguilas: “No me comería una cazuela de angulas, hago caso a la ciencia”",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-25/estibaliz-diaz-experta-en-anguilas-no-me-comeria-una-cazuela-de-angulas-hago-caso-a-la-ciencia.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Mia Couto, escritor: “En vez de reivindicar el pasado, hay que cambiar el presente”",
+   "url": "https://elpais.com/planeta-futuro/2026-12-25/mia-couto-escritor-en-vez-de-reivindicar-el-pasado-hay-que-cambiar-el-presente.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "‘¡Chéjov, Chéjov!’: Unas lonchas de jamón de oso, cortadas por Javier Bardem",
+   "url": "https://elpais.com/babelia/2026-12-25/chejov-chejov-unas-lonchas-de-jamon-de-oso-cortadas-por-javier-bardem.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Hallado un asentamiento romano fortificado en una sierra de Granada",
+   "url": "https://elpais.com/cultura/2026-12-25/hallado-un-asentamiento-romano-fortificado-en-una-sierra-de-granada.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Así funcionan las jerarquías invisibles dentro de los grupos de amigos",
+   "url": "https://elpais.com/estilo-de-vida/2026-12-25/asi-funcionan-las-jerarquias-invisibles-dentro-de-los-grupos-de-amigos.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "El salto de calidad del Barcelona de Flick",
+   "url": "https://elpais.com/deportes/futbol/2026-12-25/el-salto-de-calidad-del-barcelona-de-flick.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "FC Krasava, el equipo ruso de fútbol que renació en el exilio tras criticar la guerra: “No importa el resultado, importa qué dirás a tus hijos”",
+   "url": "https://elpais.com/deportes/2026-12-25/fc-krasava-el-equipo-ruso-de-futbol-que-renacio-en-el-exilio-tras-criticar-la-guerra-no-importa-el-resultado-importa-que-diras-a-tus-hijos.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Ferrari vuelve a tirar los dados",
+   "url": "https://elpais.com/deportes/formula-1/2026-12-25/ferrari-vuelve-a-tirar-los-dados.html",
+   "source": "El País América",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Presidente Abelardo De La Espriella sancionó la reforma tributaria y de ajuste fiscal: así funcionarán los recortes y cambios que aprobó el Congreso",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-sanciono-la-reforma-tributaria-y-de-ajuste-fiscal-asi-funcionaran-los-recortes-y-cambios-que-aprobo-el-congreso-3611863",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Presidente Abelardo De La Espriella envió un mensaje de Navidad a los colombianos y dedicó sus oraciones a soldados, policías y secuestrados",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-envio-un-mensaje-de-navidad-a-los-colombianos-y-dedico-sus-oraciones-a-soldados-policias-y-secuestrados-3611861",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Michelle Tejeda fue electa delegada en funciones de presidente de Morena en Baja California",
+   "url": "https://zetatijuana.com/2026/12/michelle-tejeda-fue-electa-delegada-en-funciones-de-presidente-de-morena-en-baja-california/?utm_source=rss&utm_medium=rss&utm_campaign=michelle-tejeda-fue-electa-delegada-en-funciones-de-presidente-de-morena-en-baja-california",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Alza en jitomate, papa y cebolla aceleraron inflación en México; federación busca fortalecer abasto y estabilizar precios",
+   "url": "https://zetatijuana.com/2026/12/alza-en-jitomate-papa-y-cebolla-aceleraron-inflacion-en-mexico-federacion-busca-fortalecer-abasto-y-estabilizar-precios/?utm_source=rss&utm_medium=rss&utm_campaign=alza-en-jitomate-papa-y-cebolla-aceleraron-inflacion-en-mexico-federacion-busca-fortalecer-abasto-y-estabilizar-precios",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-25",
+   "country": "Mexico"
+  },
+  {
+   "title": "Juez federal ordena a gobierno de Burgueño hacer acciones para prevenir y evitar riesgos por El Niño",
+   "url": "https://zetatijuana.com/2026/12/juez-federal-ordena-a-gobierno-de-burgueno-hacer-acciones-para-prevenir-y-evitar-riesgos-por-el-nino/?utm_source=rss&utm_medium=rss&utm_campaign=juez-federal-ordena-a-gobierno-de-burgueno-hacer-acciones-para-prevenir-y-evitar-riesgos-por-el-nino",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Echan basura al Ayuntamiento de Ensenada, protestan por falta de aguinaldos y salarios.",
+   "url": "https://zetatijuana.com/2026/12/echan-basura-al-ayuntamiento-de-ensenada-protestan-por-falta-de-aguinaldos-y-salarios/?utm_source=rss&utm_medium=rss&utm_campaign=echan-basura-al-ayuntamiento-de-ensenada-protestan-por-falta-de-aguinaldos-y-salarios",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Sin aclarar origen de su casa en La Jolla y bajo investigación, sale Armando Carrazco de la CESPM",
+   "url": "https://zetatijuana.com/2026/12/sin-aclarar-origen-de-su-casa-en-la-jolla-y-bajo-investigacion-sale-armando-carrazco-de-la-cespm/?utm_source=rss&utm_medium=rss&utm_campaign=sin-aclarar-origen-de-su-casa-en-la-jolla-y-bajo-investigacion-sale-armando-carrazco-de-la-cespm",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Papa León XIV lamenta el aumento de la violencia entre jóvenes y el egoísmo",
+   "url": "https://efectococuyo.com/internacionales/elon-xiv-lamenta-aumento-violencia-jovenes/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Venezolanos honran en Nochebuena a víctimas de los sismos en devastada región de La Guaira",
+   "url": "https://efectococuyo.com/la-humanidad/venezolanos-honran-nochebuena-victimas-doble-terromoto/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Foro Penal pidió libertad para los presos políticos que pasaron la Navidad en prisión",
+   "url": "https://www.elnacional.com/2026/12/foro-penal-pidio-libertad-para-los-presos-politicos-que-pasaron-la-navidad-en-prision/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Autoridades habilitarán tres perímetros de seguridad, refugio y un espacio para mascotas durante implosión del Costabella",
+   "url": "https://www.elnacional.com/2026/12/autoridades-habilitaran-tres-perimetros-de-seguridad-refugio-y-un-espacio-para-mascotas-durante-implosion-del-costabella/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Yadier Molina denunció amenazas contra su vida tras polémica por pelotazo a Jackson Chourio",
+   "url": "https://www.elnacional.com/2026/12/yadier-molina-denuncio-amenazas-contra-su-vida-tras-polemica-por-pelotazo-a-jackson-chourio/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Irán amenaza con paralizar la producción regional de petróleo y gas si es atacado de nuevo",
+   "url": "https://www.elnacional.com/2026/12/iran-amenaza-con-paralizar-la-produccion-regional-de-petroleo-y-gas-si-es-atacado-de-nuevo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Dinorah Figuera llama a mantener la lucha por la democracia y destaca reencuentros familiares",
+   "url": "https://www.elnacional.com/2026/12/dinorah-figuera-llama-a-mantener-la-lucha-por-la-democracia-y-destaca-reencuentros-familiares-en-su-mensaje-navideno/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Aumentaron a 89 los fallecidos y a 357.798 los impactados por el fenómeno de El Niño en Ecuador",
+   "url": "https://www.elnacional.com/2026/12/el-nino-en-ecuador/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Manuel Rosales rechazó apagón que afectó a Maracaibo durante la Nochebuena",
+   "url": "https://www.elnacional.com/2026/12/manuel-rosales-rechazo-apagon-que-dejo-a-maracaibo-sin-electricidad-durante-la-nochebuena/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Álvarez de Toledo da su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
+   "url": "https://www.elnacional.com/2026/12/alvarez-de-toledo-da-su-apoyo-al-presidente-del-parlamento-de-ucrania-y-asegura-que-viajara-al-pais-cuanto-antes/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Más de 400.000 pasajeros viajaron por carretera previo a las festividades navideñas",
+   "url": "https://www.elnacional.com/2026/12/mas-de-400-000-pasajeros-viajaron-por-carretera-previo-a-las-festividades-navidenas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Familias de La Guaira honraron a sus seres queridos seis meses después de los terremotos y en la víspera de la Navidad",
+   "url": "https://www.elnacional.com/2026/12/familias-de-la-guaira-honraron-a-sus-seres-queridos-seis-meses-despues-de-los-terremotos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "República Dominicana incauta 1,3 toneladas de presunta cocaína y detiene a 13 personas",
+   "url": "https://www.elnacional.com/2026/12/republica-dominicana-incauta-13-toneladas-de-presunta-cocaina-y-detiene-a-13-personas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": "Dominican Republic"
+  },
+  {
+   "title": "Cortes eléctricos y cacerolazos marcaron la Nochebuena en varios estados de Venezuela",
+   "url": "https://www.elnacional.com/2026/12/cortes-electricos-y-cacerolazos-marcaron-la-nochebuena-en-varios-estados-de-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Academia de Ciencias Políticas y Sociales pide una transición democrática urgente y liberación plena de presos políticos en su mensaje navideño",
+   "url": "https://www.elnacional.com/2026/12/academia-de-ciencias-politicas-y-sociales-pide-una-transicion-democratica-urgente-y-liberacion-plena-de-presos-politicos-en-su-mensaje-navideno/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Jornalista que fez entrevista histórica com presidente Figueiredo ganha biografia atualizada",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/jornalista-que-fez-entrevista-historica-com-presidente-figueiredo-ganha-biografia-atualizada.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/novo-presidente-da-camara-municipal-quer-ampliar-atuacao-no-planejamento-de-sp.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "Lula ganhou Alcorão, amostras da Lua, obra de Augusto Cury e mais de 70 camisas de futebol",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-ganhou-alcorao-amostras-da-lua-obra-de-augusto-cury-e-mais-de-70-camisas-de-futebol.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-25",
+   "country": null
+  },
+  {
+   "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
    "source": "AP LatAm — Emergencies & Elections",
    "date": "2026-12-24",
    "country": null
@@ -39,11 +529,11 @@
    "country": null
   },
   {
-   "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
-   "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Americas",
    "date": "2026-12-24",
-   "country": "Venezuela"
+   "country": "Cuba"
   },
   {
    "title": "Escucha BBC Mundo | La familia que invitó a un extraño a su casa para Navidad y lo acogió por 45 años",
@@ -60,13 +550,6 @@
    "country": null
   },
   {
-   "title": "La primera renovación en 600 años de la Gruta de la Natividad, el lugar donde se cree que nació Jesús",
-   "url": "https://www.bbc.com/mundo/articles/cj2006kgvg1qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
    "title": "Francisco de Asís, el santo que quiso recrear la primera Navidad y terminó inventando el pesebre",
    "url": "https://www.bbc.com/mundo/articles/crgqq2d7k7edo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -74,15 +557,22 @@
    "country": null
   },
   {
-   "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
-   "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
+   "title": "Las espectaculares imágenes de la última superluna de 2026 que iluminó el cielo nocturno en todo el mundo",
+   "url": "https://www.bbc.com/mundo/articles/cke88yg2ld7yo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
-   "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss",
+   "title": "La NASA comparte una exclusiva imagen del cúmulo estelar \"Árbol de Navidad\" en vísperas de las fiestas",
+   "url": "https://www.bbc.com/mundo/articles/cm9337e67dy1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Los bancos canadienses intentan aliviar la preocupación por la escasez de efectivo tras advertencia de un ciberataque",
+   "url": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-24",
    "country": null
@@ -93,6 +583,27 @@
    "source": "BBC Mundo",
    "date": "2026-12-24",
    "country": "Chile"
+  },
+  {
+   "title": "\"Quizá celebremos que estamos vivos\": la Navidad en La Guaira, la zona devastada por dos terremotos en Venezuela",
+   "url": "https://www.bbc.com/mundo/articles/cqp833lknnkmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+   "url": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Los consejos de expertos para mantenerte en forma en las fiestas (incluso si cortas la dieta y el ejercicio)",
+   "url": "https://www.bbc.com/mundo/articles/cmx22x17z2g4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-24",
+   "country": null
   },
   {
    "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
@@ -109,15 +620,29 @@
    "country": "Mexico"
   },
   {
-   "title": "De la Espriella se mira en el espejo de la baja popularidad de la nueva derecha en Sudamérica",
-   "url": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html",
+   "title": "‘Pancha’ Rodríguez, una chilena universal cuya rebeldía no se jubila",
+   "url": "https://elpais.com/america-futura/2026-12-24/pancha-rodriguez-una-chilena-universal-cuya-rebeldia-no-se-jubila.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Milei entra en modo reelección: “Si no hay fraude les ganamos”",
-   "url": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html",
+   "title": "Espíritu de equipo",
+   "url": "https://elpais.com/opinion/2026-12-24/espiritu-de-equipo.html",
+   "source": "El País América",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Palestinian Christians face their bleakest Christmas yet",
+   "url": "https://english.elpais.com/international/2026-12-24/palestinian-christians-face-their-bleakest-christmas-yet.html",
+   "source": "El País América",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "A bad week for Huang, Trump, Lutnick and the masters of the universe",
+   "url": "https://english.elpais.com/usa/2026-12-24/a-bad-week-for-huang-trump-lutnick-and-the-masters-of-the-universe.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
@@ -130,169 +655,22 @@
    "country": "Chile"
   },
   {
-   "title": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
-   "url": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
+   "title": "Milei entra en modo reelección: “Si no hay fraude les ganamos”",
+   "url": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "La Navidad alrededor del mundo, en imágenes",
-   "url": "https://elpais.com/internacional/2026-12-24/la-navidad-alrededor-del-mundo-en-imagenes.html",
+   "title": "De la Espriella se mira en el espejo de la baja popularidad de la nueva derecha en Sudamérica",
+   "url": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "El ejército de Estados Unidos vigilando a Papa Noel: historia de un error convertido en tradición",
-   "url": "https://elpais.com/icon-design/arquitectura/2026-12-24/el-ejercito-de-estados-unidos-vigilando-a-papa-noel-historia-de-un-error-convertido-en-tradicion.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "De villana a icono: por qué ahora todos le dan la razón a Britney Spears",
-   "url": "https://elpais.com/smoda/feminismo/2026-12-24/de-villana-a-icono-por-que-ahora-todos-le-dan-la-razon-a-britney-spears.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "La gordofobia va a por los hombres: “La igualdad no era someterlos a ellos al mismo escrutinio que a ellas”",
-   "url": "https://elpais.com/icon/2026-12-24/la-gordofobia-va-a-por-los-hombres-la-igualdad-no-era-someterlos-a-ellos-al-mismo-escrutinio-que-a-ellas.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Así ha cambiado el éxito de ‘Emily in Paris’ la vida de sus protagonistas",
-   "url": "https://elpais.com/gente/2026-12-24/asi-ha-cambiado-el-exito-de-emily-in-paris-la-vida-de-sus-protagonistas.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "‘Sucederá esta noche’: lo que más me gusta de Nanni Moretti no está aquí",
-   "url": "https://elpais.com/cultura/cine/2026-12-24/sucedera-esta-noche-lo-que-mas-me-gusta-de-nanni-moretti-no-esta-aqui.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "El espejismo de la multitarea: por qué nos empeñamos en hacer varias cosas a la vez",
-   "url": "https://elpais.com/estilo-de-vida/2026-12-24/el-espejismo-de-la-multitarea-por-que-nos-empenamos-en-hacer-varias-cosas-a-la-vez.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
-   "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": "Bolivia"
-  },
-  {
-   "title": "La mala racha de Huang, Trump, Lutnick y otros amos del universo",
-   "url": "https://elpais.com/us/2026-12-24/la-mala-racha-de-huang-trump-lutnick-y-otros-amos-del-universo.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "China amenaza a Estados Unidos con nuevas represalias pese a prorrogar la tregua comercial",
-   "url": "https://elpais.com/internacional/2026-12-24/china-amenaza-a-estados-unidos-con-nuevas-represalias-pese-a-prorrogar-la-tregua-comercial.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Los niños pagan el precio de la Operación Metro Surge del ICE",
-   "url": "https://elpais.com/us/migracion/2026-12-24/los-ninos-pagan-el-precio-de-la-operacion-metro-surge-del-ice.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "El caos de La Familia Michoacana en el Estado de México: “5.000 pesos semanales solo por sembrar y los taxistas en apoyo de los extorsionadores”",
-   "url": "https://elpais.com/mexico/2026-12-24/el-caos-de-la-familia-michoacana-en-el-estado-de-mexico-5000-pesos-semanales-solo-por-sembrar-y-los-taxistas-en-apoyo-de-los-extorsionadores.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": "Mexico"
-  },
-  {
-   "title": "Elon Musk se arroga el dominio del espacio tras el retorno completo de su nuevo Starship con el respaldo del mercado",
-   "url": "https://elpais.com/economia/2026-12-24/elon-musk-se-arroga-el-dominio-del-espacio-tras-el-retorno-completo-de-su-nuevo-starship-con-el-respaldo-del-mercado.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "‘Pancha’ Rodríguez, una chilena universal cuya rebeldía no se jubila",
-   "url": "https://elpais.com/america-futura/2026-12-24/pancha-rodriguez-una-chilena-universal-cuya-rebeldia-no-se-jubila.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Estados Unidos retira la visa a cuatro candidatos presidenciales de Guatemala",
-   "url": "https://elpais.com/america/2026-12-24/estados-unidos-retira-la-visa-a-cuatro-candidatos-presidenciales-de-guatemala.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": "Guatemala"
-  },
-  {
-   "title": "Dos tumbas excepcionales apuntan al poder de las mujeres en la sociedad que levantó los dólmenes de Antequera hace 5.000 años",
-   "url": "https://elpais.com/ciencia/2026-12-24/dos-tumbas-excepcionales-apuntan-al-poder-de-las-mujeres-en-la-sociedad-que-levanto-los-dolmenes-de-antequera-hace-5000-anos.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú",
-   "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
-   "url": "https://elpais.com/internacional/2026-12-24/la-creciente-amenaza-rusa-plantea-a-polonia-el-dilema-de-como-responder.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en la Franja”",
-   "url": "https://elpais.com/internacional/2026-12-24/gabriel-romanelli-parroco-de-gaza-no-hay-horizonte-de-esperanza-en-gaza.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
-   "url": "https://elpais.com/espana/2026-12-24/pp-y-vox-abren-su-primer-frente-en-el-congreso-el-uso-de-las-lenguas-cooficiales.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Miguel Calleja: “Los agentes del CNI fueron asesinados por temor a que encontrasen a Sadam Husein”",
-   "url": "https://elpais.com/espana/2026-12-24/los-agentes-del-cni-fueron-asesinados-por-temor-a-que-encontrasen-a-sadam-husein.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "La cifra oficial de muertos por las inundaciones de agosto en Nepal asciende a 4.568, tras declarar fallecidos a cientos de desaparecidos",
-   "url": "https://elpais.com/internacional/2026-12-24/la-cifra-oficial-de-muertos-por-las-inundaciones-de-agosto-en-nepal-supera-los-4500-tras-declarar-fallecidos-a-cientos-de-desaparecidos.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Reino Unido no deja de pasar factura a Telefónica",
-   "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
+   "title": "Endesa se suma a la lista de empresas ciberatacadas este diciembre",
+   "url": "https://elpais.com/economia/2026-12-24/endesa-se-suma-a-la-lista-de-empresas-ciberatacadas-este-diciembre.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
@@ -305,64 +683,29 @@
    "country": null
   },
   {
-   "title": "Ya es firme: “Se acabó”",
-   "url": "https://elpais.com/opinion/2026-12-24/ya-es-firme-se-acabo.html",
+   "title": "Reino Unido no deja de pasar factura a Telefónica",
+   "url": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "A la luna de Europa",
-   "url": "https://elpais.com/opinion/2026-12-24/a-la-luna-de-europa.html",
+   "title": "Dos mexicanos mueren tras el derrumbe de un almacén en Texas",
+   "url": "https://elpais.com/mexico/2026-12-24/dos-mexicanos-mueren-tras-el-derrumbe-de-un-almacen-en-texas.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Juan sin miedo",
-   "url": "https://elpais.com/opinion/2026-12-24/juan-sin-miedo.html",
+   "title": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
+   "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
    "source": "El País América",
    "date": "2026-12-24",
-   "country": null
+   "country": "Bolivia"
   },
   {
-   "title": "El Roto: estrellados",
-   "url": "https://elpais.com/opinion/2026-12-24/el-roto-estrellados.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Dejar el trabajo, escribir poesía, tener una hija, casarse, ser desenchufados",
-   "url": "https://elpais.com/opinion/2026-12-24/dejar-el-trabajo-escribir-poesia-tener-una-hija-casarse-ser-desenchufados.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Los terrores de la Navidad",
-   "url": "https://elpais.com/opinion/2026-12-24/los-terrores-de-la-navidad.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "El día que un autobús urbano de Sevilla paró en Taiwán",
-   "url": "https://elpais.com/opinion/2026-12-24/el-dia-que-un-autobus-urbano-de-sevilla-paro-en-taiwan.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
-   "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-   "url": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html",
+   "title": "Sergio-Jesús Rodríguez: “Tanto la jueza como los jóvenes que me detuvieron estaban desconcertados”",
+   "url": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
@@ -375,99 +718,64 @@
    "country": null
   },
   {
-   "title": "Un Jesús oriental (transformado por copistas y traductores)",
-   "url": "https://elpais.com/babelia/2026-12-24/un-jesus-oriental-transformado-por-copistas-y-traductores.html",
+   "title": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+   "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
-   "url": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
+   "title": "Manu González sube de Moto2 a MotoGP con Trackhouse",
+   "url": "https://elpais.com/deportes/motociclismo/2026-12-24/manu-gonzalez-sube-de-moto2-a-motogp-con-trackhouse.html",
    "source": "El País América",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Ser vegano en Navidad: ideas para reinventar tradiciones y lidiar con quienes insisten en que pruebes el jamón",
-   "url": "https://elpais.com/gastronomia/2026-12-24/ser-vegano-en-navidad-ideas-para-reinventar-tradiciones-y-lidiar-con-quienes-insisten-en-que-pruebes-el-jamon.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Toneladas de hortalizas con una segunda vida: la ‘start up’ que aprovecha la verdura que iba para compost",
-   "url": "https://elpais.com/economia/negocios/2026-12-24/toneladas-de-hortalizas-con-una-segunda-vida-la-start-up-que-aprovecha-la-verdura-que-iba-para-compost.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Al norte de la villa de Santa Claus, el pueblo sami mantiene sus tradiciones en un paisaje helado",
-   "url": "https://elpais.com/elviajero/2026-12-24/al-norte-de-la-villa-de-santa-claus-el-pueblo-sami-mantiene-sus-tradiciones-en-un-paisaje-helado.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Cuento de Navidad: Antonio y la lata de fabada en Nochebuena",
-   "url": "https://elpais.com/smoda/2026-12-24/cuento-de-navidad-antonio-y-la-lata-de-fabada-en-nochebuena.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "La fórmula de un emprendedor para eliminar los microplásticos del agua",
-   "url": "https://elpais.com/economia/negocios/2026-12-24/la-formula-de-un-emprendedor-para-eliminar-los-microplasticos-del-agua.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Los trastornos de la conducta alimentaria no tienen edad: la realidad invisible de las mujeres mayores de 40 años",
-   "url": "https://elpais.com/salud-y-bienestar/2026-12-24/los-trastornos-de-la-conducta-alimentaria-no-tienen-edad-la-realidad-invisible-de-las-mujeres-mayores-de-40-anos.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "El mourinhismo involuntario",
-   "url": "https://elpais.com/deportes/futbol/2026-12-24/el-mourinhismo-involuntario.html",
-   "source": "El País América",
-   "date": "2026-12-24",
-   "country": null
-  },
-  {
-   "title": "Presidente Abelardo De La Espriella publicó resultados de su chequeo médico y reveló que se sometió a examen toxicológico: 'Tienen derecho a conocer'",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-publico-resultados-de-su-chequeo-medico-y-revelo-que-se-sometio-a-examen-toxicologico-tienen-derecho-a-conocer-3611693",
+   "title": "Presidente Abelardo De La Espriella envía saludo de Navidad a la Fuerza Pública y sus familias: 'Eso es vocación de servicio, eso es patriotismo'",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-envia-saludo-de-navidad-a-la-fuerza-publica-y-sus-familias-eso-es-vocacion-de-servicio-eso-es-patriotismo-3611849",
    "source": "El Tiempo Colombia",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Presidente Abelardo De La Espriella habló sobre cambios en Casa Militar y destacó trayectoria de nuevo jefe: 'Le tocó más difícil que a todo el mundo'",
-   "url": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-destaca-trayectoria-del-nuevo-jefe-de-la-casa-militar-a-ese-hombre-le-toco-mas-dificil-que-a-todo-el-mundo-3611682",
+   "title": "Presidente De La Espriella celebra regreso de 79 colombianos estafados en Brasil tras operativo humanitario en Navidad: 'Ningún colombiano está solo'",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-celebra-regreso-de-79-colombianos-estafados-en-brasil-tras-operativo-humanitario-en-navidad-ningun-colombiano-esta-solo-3611828",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-24",
+   "country": "Brazil"
+  },
+  {
+   "title": "Tras alerta preventiva de la Procuraduría, gerente del Fondo Milagro ordena revisión de contrato de asesoría para demoliciones",
+   "url": "https://www.eltiempo.com/politica/gobierno/tras-alerta-preventiva-de-la-procuraduria-gerente-del-fondo-milagro-ordena-revision-de-contrato-de-asesoria-para-demoliciones-y-activa-auditoria-3611816",
    "source": "El Tiempo Colombia",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Presidente Abelardo De La Espriella anuncia una recompensa de hasta $4.000 millones por alias Pablo Beltrán, segundo cabecilla del Eln",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-anuncia-una-recompensa-de-hasta-4-000-millones-por-alias-pablo-beltran-segundo-cabecilla-del-eln-3611681",
+   "title": "Presidente Abelardo De La Espriella se pronunció por la muerte del artista colombiano David Manzur y envió mensaje a su familia: 'Grandes referentes'",
+   "url": "https://www.eltiempo.com/politica/gobierno/presidente-abelardo-de-la-espriella-se-pronuncio-por-la-muerte-del-artista-david-manzur-y-envio-sentido-mensaje-a-su-familia-grandes-referentes-3611798",
    "source": "El Tiempo Colombia",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Iván Cepeda se pronuncia sobre imputación a miembros de su campaña de consulta interna del Pacto Histórico",
-   "url": "https://www.eltiempo.com/politica/partidos-politicos/ivan-cepeda-se-pronuncia-sobre-imputacion-a-miembros-de-su-campana-presidencial-3611617",
+   "title": "Cancillería denuncia el hallazgo de 230 contratos adjudicados en un solo día antes de Ley de Garantías y remite 19 casos a los entes de control",
+   "url": "https://www.eltiempo.com/politica/gobierno/cancilleria-denuncia-el-hallazgo-de-230-contratos-adjudicados-en-un-solo-dia-antes-de-ley-de-garantias-y-remite-19-casos-a-los-entes-de-control-3611785",
    "source": "El Tiempo Colombia",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "'El diálogo era nulo y hoy tenemos un Gobierno que va a las regiones y habla con los alcaldes': Andrés Santamaría, director de Asocapitales",
-   "url": "https://www.eltiempo.com/politica/partidos-politicos/el-dialogo-era-nulo-y-hoy-tenemos-un-gobierno-que-va-a-las-regiones-y-habla-con-los-alcaldes-andres-santamaria-director-de-asocapitales-3611536",
+   "title": "¿Por qué fue archivado el proyecto para cerrar la Jurisdicción Especial para la Paz en 2028? Deberá radicarse de nuevo en el Congreso en julio de 2027",
+   "url": "https://www.eltiempo.com/politica/congreso/por-que-fue-archivado-el-proyecto-para-cerrar-la-jurisdiccion-especial-para-la-paz-en-2028-debera-radicarse-de-nuevo-en-el-congreso-en-julio-de-3611739",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Ministro del Interior, Alejandro Ordóñez, envía saludo de Navidad: destaca la tradición cristiana, el bien común y la labor de líderes regionales",
+   "url": "https://www.eltiempo.com/politica/gobierno/ministro-del-interior-alejandro-ordonez-envia-saludo-de-navidad-destaca-la-tradicion-cristiana-el-bien-comun-y-la-labor-de-lideres-regionales-3611727",
    "source": "El Tiempo Colombia",
    "date": "2026-12-24",
    "country": null
@@ -529,6 +837,34 @@
    "country": "Cuba"
   },
   {
+   "title": "Agentes de BC al servicio de Los Mayos: Podcast.",
+   "url": "https://zetatijuana.com/2026/12/agentes-de-bc-al-servicio-de-los-mayos-podcast/?utm_source=rss&utm_medium=rss&utm_campaign=agentes-de-bc-al-servicio-de-los-mayos-podcast",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Cerrarán cuatro guarderías subrogadas del IMSS en Baja California",
+   "url": "https://zetatijuana.com/2026/12/cerraran-cuatro-guarderias-subrogadas-del-imss-en-baja-california/?utm_source=rss&utm_medium=rss&utm_campaign=cerraran-cuatro-guarderias-subrogadas-del-imss-en-baja-california",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Nochebuena y Navidad serán muy heladas: Protección Civil",
+   "url": "https://zetatijuana.com/2026/12/nochebuena-y-navidad-seran-muy-heladas-proteccion-civil/?utm_source=rss&utm_medium=rss&utm_campaign=nochebuena-y-navidad-seran-muy-heladas-proteccion-civil",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Incendio abrasa casa en el Cañón del Pato; hay un lesionado",
+   "url": "https://zetatijuana.com/2026/12/incendio-abrasa-casa-en-el-canon-del-pato-hay-un-lesionado/?utm_source=rss&utm_medium=rss&utm_campaign=incendio-abrasa-casa-en-el-canon-del-pato-hay-un-lesionado",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
    "title": "Vinculan a proceso a tres implicados en el secuestro y asesinato del empresario Medina Armenta.",
    "url": "https://zetatijuana.com/2026/12/vinculan-a-proceso-a-tres-implicados-en-el-secuestro-y-asesinato-del-empresario-medina-armenta/?utm_source=rss&utm_medium=rss&utm_campaign=vinculan-a-proceso-a-tres-implicados-en-el-secuestro-y-asesinato-del-empresario-medina-armenta",
    "source": "Zeta Tijuana",
@@ -536,30 +872,51 @@
    "country": null
   },
   {
-   "title": "Operarán menos unidades de transporte en Baja California en Navidad y Año Nuevo",
-   "url": "https://zetatijuana.com/2026/12/operaran-menos-unidades-de-transporte-en-baja-california-en-navidad-y-ano-nuevo/?utm_source=rss&utm_medium=rss&utm_campaign=operaran-menos-unidades-de-transporte-en-baja-california-en-navidad-y-ano-nuevo",
-   "source": "Zeta Tijuana",
+   "title": "Pedro Tellechea sale de El Rodeo I bajo arresto domiciliario",
+   "url": "https://runrun.es/noticias/628610/pedro-tellechea-sale-de-el-rodeo-i-bajo-arresto-domiciliario/",
+   "source": "Runrun.es",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Ingeniería de Bombas y Controles ya no es parte del consorcio que participa en licitación de CESPT, aclara",
-   "url": "https://zetatijuana.com/2026/12/ingenieria-de-bombas-y-controles-ya-no-es-parte-del-consorcio-que-participa-en-licitacion-de-cespt-aclara/?utm_source=rss&utm_medium=rss&utm_campaign=ingenieria-de-bombas-y-controles-ya-no-es-parte-del-consorcio-que-participa-en-licitacion-de-cespt-aclara",
-   "source": "Zeta Tijuana",
+   "title": "Excarcelan bajo medidas cautelares a 25 detenidos del caso «Pdvsa Obrero»",
+   "url": "https://runrun.es/noticias/628600/excarcelan-bajo-medidas-cautelares-a-25-detenidos-del-caso-pdvsa-obrero/",
+   "source": "Runrun.es",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Colapsada, Aduana de Tijuana por nuevo sistema aduanal; fila de camiones de carga alcanza 11 kilómetros",
-   "url": "https://zetatijuana.com/2026/12/colapsada-aduana-de-tijuana-por-nuevo-sistema-aduanal-fila-de-camiones-de-carga-alcanza-11-kilometros/?utm_source=rss&utm_medium=rss&utm_campaign=colapsada-aduana-de-tijuana-por-nuevo-sistema-aduanal-fila-de-camiones-de-carga-alcanza-11-kilometros",
-   "source": "Zeta Tijuana",
+   "title": "Incendio en el Parque Nacional General Juan Pablo Peñaloza lleva 11 días quemando los páramos El Batallón y La Negra",
+   "url": "https://runrun.es/rr-es-plus/628537/incendio-en-el-parque-nacional-general-juan-pablo-penaloza-lleva-11-dias-quemando-los-paramos-el-batallon-y-la-negra/",
+   "source": "Runrun.es",
    "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "Toman calles de Ensenada Policías, Bomberos, por falta de pago de aguinaldo",
-   "url": "https://zetatijuana.com/2026/12/toman-calles-de-ensenada-policias-bomberos-por-falta-de-pago-de-aguinaldo/?utm_source=rss&utm_medium=rss&utm_campaign=toman-calles-de-ensenada-policias-bomberos-por-falta-de-pago-de-aguinaldo",
-   "source": "Zeta Tijuana",
+   "title": "OVP denuncia al menos 64 privados de libertad fallecidos bajo la custodia del Estado en 2026",
+   "url": "https://runrun.es/noticias/628546/ovp-denuncia-al-menos-64-privados-de-libertad-fallecidos-bajo-la-custodia-del-estado-en-2026/",
+   "source": "Runrun.es",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "¿Qué falta para elegir nuevo presidente en Venezuela? Transparencia electoral analiza los avances y rezagos",
+   "url": "https://runrun.es/noticias/628579/que-falta-para-elegir-nuevo-presidente-en-venezuela-transparencia-electoral-analiza-los-avances-y-rezagos/",
+   "source": "Runrun.es",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Súmate pide para Venezuela elecciones libres, instituciones nuevas y cese a la persecución",
+   "url": "https://runrun.es/noticias/628569/sumate-pide-para-venezuela-elecciones-libres-instituciones-nuevas-y-cese-a-la-persecucion/",
+   "source": "Runrun.es",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "La primera Navidad sin ellos: seis meses después, La Guaira sigue de duelo",
+   "url": "https://runrun.es/rr-es-plus/628446/la-primera-navidad-sin-ellos-seis-meses-despues-la-guaira-sigue-de-duelo/",
+   "source": "Runrun.es",
    "date": "2026-12-24",
    "country": null
   },
@@ -567,6 +924,251 @@
    "title": "Wilber Garcés queda en libertad en EE. UU. tras un disparo y una detención por parte del ICE",
    "url": "https://runrun.es/noticias/628541/wilber-garces-queda-en-libertad-en-ee-uu-tras-un-disparo-y-una-detencion-por-parte-del-ice/",
    "source": "Runrun.es",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "El capitán Caguaripano reaparece y asegura que no será “una piedra de tranca” en las negociaciones",
+   "url": "https://efectococuyo.com/la-humanidad/el-capitan-caguaripano-reaparece-y-asegura-que-no-sera-una-piedra-de-tranca-en-las-negociaciones/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "La resistencia de Residencias Caribe: seis meses bajo los escombros para rescatar el último cuerpo",
+   "url": "https://efectococuyo.com/la-humanidad/la-resistencia-de-residencias-caribe-seis-meses-bajo-los-escombros-para-rescatar-el-ultimo-cuerpo/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "EEUU espera fortalecer la relación con Venezuela en 2027 y seguir con plan de tres fases",
+   "url": "https://efectococuyo.com/politica/eeuu-espera-fortalecer-la-relacion-con-venezuela-y-seguir-con-plan-de-tres-fases/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "La roca a la que miraba desde el piso 11 de un edificio en Vargas",
+   "url": "https://efectococuyo.com/la-humanidad/la-roca-a-la-que-miraba-desde-el-piso-11-de-un-edificio-en-vargas/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "La OEA pide liberar a todos los presos políticos en Venezuela, Cuba y Nicaragua",
+   "url": "https://efectococuyo.com/internacionales/oea-pide-liberar-todos-los-presos-politicos/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Excarcelados cinco presos políticos en las últimas 48 horas",
+   "url": "https://efectococuyo.com/la-humanidad/excarcelados-cinco-presos-politicos-en-las-ultimas-48-horas/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Quién es Pedro Tellechea, el exministro venezolano que recibió casa por cárcel",
+   "url": "https://efectococuyo.com/politica/quien-es-pedro-tellechea-el-exministro-venezolano-que-recibio-casa-por-carcel/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Trasladan a Miguel Rodríguez Torres al Hospital Militar - TalCual Digital",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOTNjZllIbzFPbTVFMW1vYnVMYTZwU2p3S0Rfc3VNbTVVcW1OU05TMmRsMy1vNmNwUy1CWFoxdzZ6NVllbS1fUFQxY0xKaWM2WmVlTFUxdHBrODlFVGlVQmg4VEIxaWIwejh0VEdQUW1YUWxELUJpcWhTM0dkbUlCZEQ4SUlzQjNCZnFkc2syZ0lCeEVVWjVGcWEwWklidVcxYThBTV90bi1ZUlUyQWFfaVZIZTlMeUF2SEl6Mw?oc=5",
+   "source": "TalCual",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Camioneta se estrelló contra supermercado en Los Ruices durante la tarde de este #24Dic",
+   "url": "https://www.elnacional.com/2026/12/camioneta-se-estrello-contra-supermercado-en-los-ruices-durante-la-tarde-de-este-24dic/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Localizan sin vida a funcionario de la PNB reportado como desaparecido en Yaracuy",
+   "url": "https://www.elnacional.com/2026/12/localizan-sin-vida-a-funcionario-de-la-pnb-reportado-como-desaparecido-en-yaracuy/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "\"Que se libere hasta el último\": el llamado del capitán Juan Caguaripano tras su excarcelación",
+   "url": "https://www.elnacional.com/2026/12/que-se-libere-hasta-el-ultimo-el-llamado-del-capitan-juan-caguaripano-tras-su-excarcelacion/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Una niña de 12 años encuentra un diente de mamut de hace 700.000 años en Inglaterra",
+   "url": "https://www.elnacional.com/2026/12/una-nina-de-12-anos-encuentra-un-diente-de-mamut-de-hace-700-000-anos-en-inglaterra/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Avengers: Doomsday tiene sello venezolano gracias al talento de Alex Livinalli",
+   "url": "https://www.elnacional.com/2026/12/avengers-doomsday-tiene-sello-venezolano-gracias-al-talento-de-alex-livinalli/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Trump espera que ni Rusia ni Ucrania rompan el alto el fuego navideño",
+   "url": "https://www.elnacional.com/2026/12/trump-espera-que-ni-rusia-ni-ucrania-rompan-el-alto-el-fuego-navideno/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Newsweek muestra cinco escenarios de una posible intervención de EE UU en Cuba",
+   "url": "https://www.elnacional.com/2026/12/newsweek-muestra-cinco-escenarios-de-una-posible-intervencion-de-ee-uu-en-cuba/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "Venezolano murió electrocutado en Santa Marta mientras trabajaba para comprarle un regalo de Navidad a su hija",
+   "url": "https://www.elnacional.com/2026/12/venezolano-murio-electrocutado-en-santa-marta-mientras-trabajaba-para-comprarle-un-regalo-de-navidad-a-su-hija/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Salomón Rondón, la explosión del fútbol mexicano en 2026",
+   "url": "https://www.elnacional.com/2026/12/salomon-rondon-la-explosion-del-futbol-mexicano-en-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "León XIV, en la misa de gallo: \"Que la paz de la Navidad se difunda hoy en todo el mundo\"",
+   "url": "https://www.elnacional.com/2026/12/leon-xiv-en-la-misa-de-gallo-que-la-paz-de-la-navidad-se-difunda-hoy-en-todo-el-mundo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Tormenta invernal causa estragos en EE UU antes de Navidad",
+   "url": "https://www.elnacional.com/2026/12/tormenta-invernal-causa-estragos-en-estados-unidos-antes-de-navidad/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Testigos contradicen versión policial de choque que involucra a funcionario de la Dgcim y dejó un fallecido en Altamira",
+   "url": "https://www.elnacional.com/2026/12/testigos-contradicen-version-policial-de-choque-que-involucra-a-funcionario-de-la-dgcim-y-dejo-un-fallecido-en-altamira/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Doble sismo de junio en Venezuela dejó 34.800 muertos, según estudio",
+   "url": "https://www.elnacional.com/2026/12/doble-sismo-de-junio-en-venezuela-dejo-34-800-muertos-segun-estudio/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Ecuador decomisa 2,35 toneladas de cocaína en Galápagos con apoyo de EE UU",
+   "url": "https://www.elnacional.com/2026/12/ecuador-decomisa-235-toneladas-de-cocaina-en-galapagos-con-apoyo-de-ee-uu/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Embajada de EE UU envía mensaje navideño a Venezuela y apuesta por fortalecer las relaciones en 2027",
+   "url": "https://www.elnacional.com/2026/12/embajada-de-estados-unidos-envia-mensaje-navideno-a-venezuela-y-apuesta-por-fortalecer-las-relaciones-en-2027/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Escritor mexicano queda libre de cargos de apología del delito por novela de terror",
+   "url": "https://www.elnacional.com/2026/12/escritor-mexicano-queda-libre-de-cargos-de-apologia-del-delito-por-novela-de-terror/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Vecinos de comunidad en Barquisimeto denuncian que tienen siete años con botes de aguas servidas",
+   "url": "https://www.elnacional.com/2026/12/vecinos-de-comunidad-en-barquisimeto-denuncian-que-tienen-siete-anos-con-botes-de-aguas-servidas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Putin dice que la tregua navideña con Ucrania se respeta",
+   "url": "https://www.elnacional.com/2026/12/putin-dice-que-la-tregua-navidena-con-ucrania-se-respeta/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Yeferson Soteldo contrajo matrimonio con Isabel García en una ceremonia privada en Colombia",
+   "url": "https://www.elnacional.com/2026/12/yeferson-soteldo-contrajo-matrimonio-con-isabel-garcia-en-una-ceremonia-privada-en-colombia/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Colombia"
+  },
+  {
+   "title": "Trump redujo expectativas de una operación militar en Cuba porque la isla no tiene petróleo",
+   "url": "https://www.elnacional.com/2026/12/trump-descarto-por-ahora-una-intervencion-militar-en-cuba-porque-la-isla-no-tiene-petroleo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "Imputaron siete cargos a conductor de Uber venezolano por agresión sexual contra pasajera con autismo en Tennessee",
+   "url": "https://www.elnacional.com/2026/12/gran-jurado-de-tennessee-imputo-siete-cargos-a-conductor-de-uber-venezolano-por-agresion-sexual-a-una-pasajera-con-autismo/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Cruz Roja proyectó abrir filial en La Guaira para fortalecer su respuesta a seis meses de los terremotos",
+   "url": "https://www.elnacional.com/2026/12/cruz-roja-proyecto-abrir-filial-en-la-guaira-para-fortalecer-su-respuesta-a-seis-meses-de-los-terremotos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Plataforma Patria aprobó pago de cestaticket y bonos especiales por Navidad para trabajadores universitarios",
+   "url": "https://www.elnacional.com/2026/12/plataforma-patria-aprobo-pago-de-cestaticket-y-bonos-especiales-por-navidad-para-trabajadores-universitarios/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Artistas y periodistas despidieron a Elena Ibarreto, hija y mánager de Gualberto Ibarreto",
+   "url": "https://www.elnacional.com/2026/12/artistas-y-periodistas-despidieron-a-elena-ibarreto-hija-y-manager-de-gualberto-ibarreto/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Detenidos dos venezolanos por falsa oferta de trabajo que terminó en el secuestro de una joven en Bogotá",
+   "url": "https://www.elnacional.com/2026/12/detenidos-dos-venezolanos-por-falsa-oferta-de-trabajo-que-termino-en-el-secuestro-de-una-joven-en-bogota/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Justicia argentina condena a seis profesionales de la salud por negligencia en la muerte de Maradona",
+   "url": "https://www.elnacional.com/2026/12/justicia-argentina-condena-a-seis-profesionales-de-la-salud-por-negligencia-en-la-muerte-de-maradona/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-24",
+   "country": "Argentina"
+  },
+  {
+   "title": "Américo De Grazia anunció la excarcelación del trabajador petrolero César Cifa",
+   "url": "https://www.elnacional.com/2026/12/americo-de-grazia-anuncio-la-excarcelacion-del-trabajador-petrolero-cesar-cifa/",
+   "source": "El Nacional Venezuela",
    "date": "2026-12-24",
    "country": null
   },
@@ -690,6 +1292,69 @@
    "country": null
   },
   {
+   "title": "Tiros en el peaje: diez detenidos y 910 kilos de cocaína en el “procedimiento más importante de los últimos años” - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeGhZUXRadG5fMDhWcW8ycjl4YWdZc25QazloWGh6V1N3VE9pR3dscE94RnlKQjNVRExPY0ZjcERaNVo5TTlrb2M1YWhZWE1PWllCT3lrRlRuUkFaUjN1cWpvVkp2bXJwbzhoZmd2eHlZWUkwSjVrTWE2X1d2OXFva1JqWDg3NUlxV1pTdkhKZkFROHRnSmF5dGdZel9rYTBhdWZFN0J2RlJnOVRlZENzaEptWnNoZEI2NG9uYnBycERqQ1FleU4ydV9sOXRRQ19VRkgyMU0zeGFuSzBFdmt2d3VB?oc=5",
+   "source": "La Nación Argentina",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "A inoportuna presença de Waters",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Presidente do TRF-1 manda soltar ex-assessor do STJ suspeito de venda de decisões",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-trf-1-manda-soltar-ex-assessor-do-stj-suspeito-de-venda-de-decisoes.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "PGR não quer Mendonça à frente do caso Master e faz apelo a Fachin",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-pede-que-fachin-assuma-caso-master-ou-que-novo-sorteio-seja-feito.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Moraes reduz pena de condenado que fez live da sua cadeira no STF nos ataques de 8 de Janeiro",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-pena-de-condenado-que-fez-live-da-sua-cadeira-no-stf-nos-ataqus-de-8-de-janeiro.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Contag defende ministra do Desenvolvimento Agrário e diz ser contra pasta ir para o MST",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/contag-defende-ministra-do-desenvolvimento-agrario-e-diz-ser-contra-pasta-ir-para-o-mst.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Um ano de promessas vazias do STF",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/transparencia-publica/2026/12/um-ano-de-promessas-vazias-do-stf.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Justiça suspende instalação de antena que ameaça palmeira imperial em SP",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-suspende-instalacao-de-antena-que-ameaca-palmeira-imperial-em-sp.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Homens são dois terços dos nomes anunciados por Lula para o 1º escalão do novo mandato",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/homens-sao-dois-tercos-dos-nomes-anunciados-por-lula-para-o-1o-escalao-do-novo-mandato.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
    "title": "PT e DF revisam planos de segurança para posse de Lula após ameaça de atentado",
    "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-e-df-revisam-planos-de-seguranca-para-posse-de-lula-apos-ameaca-de-atentado.shtml",
    "source": "Folha de S.Paulo",
@@ -760,29 +1425,106 @@
    "country": null
   },
   {
-   "title": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine - AP News",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYllYWmo5X19PdFdLZ1BEMndleENNUjdVVzJCVVFGcXVzTjRTYXVWRzlZVWR2eHd1cVNxakdBeHNqSnowNjc4dGJyU1VuQ1VTWUNKSFZDWXdTNVhFVEdONWRXSTYybzhCWGloeDN0bGY4QmozN1ZiLUgtUVFEZHRVUjlKWjRDdVc1cEpsempvakxsZzQzSUZUeUNmdGZfdkRE?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-12-23",
+   "title": "Why Anger Boiled Over in Europe This Year",
+   "url": "https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/",
+   "source": "Foreign Policy",
+   "date": "2026-12-24",
    "country": null
   },
   {
-   "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
+   "title": "The CIA Still Doesn’t Want You to Know About What It Did in Mexico",
+   "url": "https://theintercept.com/2026/12/24/cia-mexico-jfk-classified/",
+   "source": "The Intercept",
+   "date": "2026-12-24",
+   "country": "Mexico"
+  },
+  {
+   "title": "Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader",
+   "url": "https://www.cbc.ca/news/world/lana-nusseibeh-controversial-un-secretary-general-candidate-9.7472802",
+   "source": "CBC News",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Notable deaths 2026",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
+   "source": "BBC News",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "After nearly 70 years, America faces a new opportunity to reshape relations with Cuba",
+   "url": "https://www.foxnews.com/opinion/america-faces-new-opportunity-reshape-relations-cuba",
+   "source": "Fox News",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "NORAD tracks Santa on his trip around the globe",
+   "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+   "source": "CBS News",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Cuba in the Crosshairs: Will Havana Follow Venezuela?",
+   "url": "https://radio.foxnews.com/2026/12/23/cuba-in-the-crosshairs-will-havana-follow-venezuela/",
+   "source": "Fox News",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Rising Castro Heir Emerges as Possible New Leader for Cuba",
+   "url": "https://www.newser.com/story/402225/rising-castro-heir-emerges-as-possible-new-leader-for-cuba.html",
+   "source": "Newser",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "Experts warn Mamdani not to be ‘Grinch’ as tax hike crusade could tank NYC economy",
+   "url": "https://nypost.com/2026/12/24/us-news/experts-warn-mamdani-not-to-be-grinch-as-tax-hike-crusade-could-tank-nyc-economy/",
+   "source": "New York Post",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Former Defense Secretary Issues Dire Warning To Trump About Military Action Against Cuba",
+   "url": "https://www.huffpost.com/entry/former-defense-secretary-cuba-military-trump_n_6b2c71d1e4b03813b7a655b1",
+   "source": "HuffPost",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "Pentagon Considers Options Against Cuba",
+   "url": "https://www.newser.com/story/402214/pentagon-considers-options-against-cuba.html",
+   "source": "Newser",
+   "date": "2026-12-24",
+   "country": "Cuba"
+  },
+  {
+   "title": "Catherine Pollard sworn in as UN's first female interim leader",
+   "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-uns-first-female-interim-leader/a-80290283",
+   "source": "DW (English)",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "What my first Christmas in America taught me about faith, family and freedom",
+   "url": "https://www.foxnews.com/opinion/christmas-america-taught-faith-family-freedom",
+   "source": "Fox News",
+   "date": "2026-12-24",
+   "country": null
+  },
+  {
+   "title": "Finland shoots down flying object in latest security scare - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5",
+   "source": "Reuters LatAm",
    "date": "2026-12-23",
    "country": null
   },
   {
    "title": "Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, AP sources say - AP News",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYmxqd2QzTFBZX2p2MWh3Qzhod3U5cUhLR0htcEdHSXFkYWVZTGJVNS1SMmF3U2pXZmgxMEhjeFVVQ1FNVS14bWp1bGNIMVh2MlozVGxtaFNsLUVsRndVVVloZUVyQmI5Z3Jpcnc2cFhhYl9SeEY5emo3UXRHRUotZ2N3X0NhbHZFbEdZM2lIdXZSTFoxMlI0Q3BhOUlVLXc3bkE?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Trump meets with Israel’s new prime minister in Florida, and other Mideast news - AP News",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWUU1TXNGZ0ZndE1kYUE2ZGVIMDYwdzlKOEFLaWE1eHp4eEd5dTVPZFVuaUNCZFdoXzdXV0R5VnBCamN6V09jTk9IR2hqU2s3OTBOeWVoRHpyQ09VS016SWNncmJtaUZMQXJRams3NkRvcDJrTEpidVVXVWlTVlE0S0dVTjR0dHpkVVlfNmxhNXpnQ29jbUczTk1mcTBaaE5GNE83S1l3cw?oc=5",
    "source": "AP LatAm — Emergencies & Elections",
    "date": "2026-12-23",
    "country": null
@@ -802,25 +1544,11 @@
    "country": "Peru"
   },
   {
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
    "title": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
    "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-23",
    "country": "Cuba"
-  },
-  {
-   "title": "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
-   "url": "https://www.bbc.com/mundo/watch/crd66qd5xp35o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-23",
-   "country": "Panama"
   },
   {
    "title": "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile",
@@ -830,18 +1558,18 @@
    "country": "Chile"
   },
   {
-   "title": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
-   "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
    "title": "Cerca de 60 muertos en Perú por dos deslizamientos de tierra en 5 días tras fuertes lluvias vinculadas con El Niño",
    "url": "https://www.bbc.com/mundo/articles/c9e88vzlk72go?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-23",
    "country": "Peru"
+  },
+  {
+   "title": "6 de los mayores descubrimientos científicos de 2026 (y una revelación exclusiva)",
+   "url": "https://www.bbc.com/mundo/articles/cm5yy3564j40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-23",
+   "country": null
   },
   {
    "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
@@ -900,20 +1628,6 @@
    "country": null
   },
   {
-   "title": "La policía de Brasil desarticula un grupo que pretendía atentar durante la toma de posesión de Lula el 5 de enero",
-   "url": "https://elpais.com/america/2026-12-23/la-policia-de-brasil-desarticula-un-grupo-que-pretendia-atentar-durante-la-toma-de-posesion-de-lula-el-5-de-enero.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": "Brazil"
-  },
-  {
-   "title": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
-   "url": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
    "title": "El ‘museo de los desalojos’ en Vila Autódromo: una iniciativa de memoria y resistencia urbana en Río",
    "url": "https://elpais.com/america-futura/2026-12-23/el-museo-de-los-desalojos-en-vila-autodromo-una-iniciativa-de-memoria-y-resistencia-urbana-en-rio.html",
    "source": "El País América",
@@ -928,57 +1642,8 @@
    "country": null
   },
   {
-   "title": "US faces warnings for snowstorms, flooding and tornadoes ahead of Christmas Eve",
-   "url": "https://english.elpais.com/usa/2026-12-23/us-faces-snowstorms-flooding-and-tornado-warnings-ahead-of-christmas-eve.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Who wants all our personal data? The surge in cyberattacks brings new and unknown dangers: ‘We’re in for a few years of the Wild West’",
-   "url": "https://english.elpais.com/technology/2026-12-23/who-wants-all-our-personal-data-the-surge-in-cyberattacks-brings-new-and-unknown-dangers-were-in-for-a-few-years-of-the-wild-west.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "No contact with women and time to study the Torah: the Israeli army brigades for ultra-Orthodox Jews",
-   "url": "https://english.elpais.com/international/2026-12-23/no-contact-with-women-and-time-to-study-the-torah-the-israeli-army-brigades-for-ultra-orthodox-jews.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Sheinbaum ofrece su apoyo a las mujeres que han denunciado a Manelick de la Parra Vargas: “El abuso infantil es algo deleznable”",
-   "url": "https://elpais.com/mexico/2026-12-23/sheinbaum-ofrece-su-apoyo-a-las-mujeres-que-han-denunciado-a-manelick-de-la-parra-vargas-el-abuso-infantil-es-algo-deleznable.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
-   "url": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": "Bolivia"
-  },
-  {
-   "title": "La inflación en México se dispara a 4,68% por el alza de los productos del campo",
-   "url": "https://elpais.com/mexico/economia/2026-12-23/la-inflacion-en-mexico-se-dispara-a-468-por-el-alza-de-los-productos-del-campo.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": "Mexico"
-  },
-  {
-   "title": "El robo de criptomonedas bate récords en 2026, con pérdidas de unos 10.000 millones de dólares",
-   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/el-robo-de-criptomonedas-bate-records-en-2026-con-perdidas-de-unos-10000-millones-de-dolares.html",
-   "source": "El País América",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Jensen Huang, CEO de Nvidia: “Vamos a construir una de las mayores empresas del mundo por ingresos”",
-   "url": "https://elpais.com/economia/2026-12-23/jensen-huang-ceo-de-nvidia-vamos-a-construir-una-de-las-mayores-empresas-del-mundo-por-ingresos.html",
+   "title": "La NASA improvisa una reparación navideña de emergencia: los astronautas intentarán arreglar la avería desde el exterior de la Estación Espacial",
+   "url": "https://elpais.com/ciencia/2026-12-23/la-nasa-improvisa-una-reparacion-navidena-de-emergencia-los-astronautas-intentaran-arreglar-la-averia-desde-el-exterior-de-la-estacion-espacial.html",
    "source": "El País América",
    "date": "2026-12-23",
    "country": null
@@ -991,37 +1656,9 @@
    "country": null
   },
   {
-   "title": "Falleció Manuel Jaime Guerrero Paz, exministro de Defensa: el general en retiro que estuvo al frente de la cartera entre 1988 y 1989",
-   "url": "https://www.eltiempo.com/politica/fallecio-manuel-jaime-guerrero-paz-exministro-de-defensa-el-general-en-retiro-que-estuvo-al-frente-de-la-cartera-entre-1988-y-3611567",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Buscan a Abel David Cote, colombiano de 23 años desaparecido en Alemania: estas son las pistas sobre su paradero y lo que se sabe del caso",
-   "url": "https://www.eltiempo.com/politica/gobierno/buscan-a-abel-david-cote-colombiano-de-23-anos-desaparecido-en-alemania-estas-son-las-pistas-sobre-su-paradero-y-lo-que-se-sabe-del-caso-3611508",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "La Cámara de Representantes renueva su estrategia de comunicaciones con 12 nuevos formatos para acercar la agenda legislativa a la ciudadanía",
-   "url": "https://www.eltiempo.com/politica/congreso/la-camara-de-representantes-renueva-su-estrategia-de-comunicaciones-con-12-nuevos-formatos-para-acercar-la-agenda-legislativa-a-la-ciudadania-3611494",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Cancillería de Colombia se pronunció sobre la extraña desaparición de Abel David Cote, joven de 23 años, en Alemania: 'Brindamos acompañamiento'",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/gobierno-del-presidente-abelardo-de-la-espriella-se-pronuncio-sobre-desaparicion-de-colombiano-abel-david-cote-en-alemania-brindamos-acompanamiento-3611503",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-23",
-   "country": "Colombia"
-  },
-  {
-   "title": "Vicepresidente José Manuel Restrepo reaccionó a su designación para el Escudo de las Américas: 'Recibo la delegación del presidente'",
-   "url": "https://www.eltiempo.com/politica/gobierno/vicepresidente-jose-manuel-restrepo-reacciono-a-su-designacion-para-el-escudo-de-las-americas-recibo-la-delegacion-del-presidente-3611465",
-   "source": "El Tiempo Colombia",
+   "title": "Philippines: Killing of massacre witness casts shadow on UN human rights review - Amnesty International",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA0emVwdW1TSmp0OEZGcTdGMVN0cFhWaWxDelFuRWIzRWNtRjJLUTRBSmdVUnZPM2lMT3JDdGZQWjlGRVR0c1h2eTVUanFsUnFlMDZPekFfZw?oc=5",
+   "source": "Amnesty International",
    "date": "2026-12-23",
    "country": null
   },
@@ -1047,79 +1684,9 @@
    "country": null
   },
   {
-   "title": "Operación Enjambre en Baja California “hasta donde tope”: Marina del Pilar Ávila Oleda",
-   "url": "https://zetatijuana.com/2026/12/operacion-enjambre-en-baja-california-hasta-donde-tope-marina-del-pilar-avila-oleda/?utm_source=rss&utm_medium=rss&utm_campaign=operacion-enjambre-en-baja-california-hasta-donde-tope-marina-del-pilar-avila-oleda",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Continúan muriendo peces en presa Rodríguez; se han recolectado 2.5 toneladas",
-   "url": "https://zetatijuana.com/2026/12/continuan-muriendo-peces-en-presa-rodriguez-se-han-recolectado-2-5-toneladas/?utm_source=rss&utm_medium=rss&utm_campaign=continuan-muriendo-peces-en-presa-rodriguez-se-han-recolectado-2-5-toneladas",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Por tercera ocasión gobernadora de BC nombra secretario de Medio Ambiente",
-   "url": "https://zetatijuana.com/2026/12/por-tercera-ocasion-gobernadora-de-bc-nombra-secretario-de-medio-ambiente/?utm_source=rss&utm_medium=rss&utm_campaign=por-tercera-ocasion-gobernadora-de-bc-nombra-secretario-de-medio-ambiente",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Asesinan a dueño de restaurante Shirami en Ensenada",
-   "url": "https://zetatijuana.com/2026/12/asesinan-a-dueno-de-restaurante-shirami-en-ensenada/?utm_source=rss&utm_medium=rss&utm_campaign=asesinan-a-dueno-de-restaurante-shirami-en-ensenada",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "La primera Navidad sin ellos: seis meses después, La Guaira sigue de duelo",
-   "url": "https://runrun.es/rr-es-plus/628446/la-primera-navidad-sin-ellos-seis-meses-despues-la-guaira-sigue-de-duelo/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Censura digital en Venezuela: 18 sitios web seguían bloqueados previo a la Navidad",
-   "url": "https://runrun.es/noticias/628524/censura-digital-en-venezuela-18-sitios-web-seguian-bloqueados-previo-a-la-navidad/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Comisión Europea evalúa suspender exención de visados para Venezuela en 2027",
-   "url": "https://runrun.es/noticias/628535/comision-europea-evalua-suspender-exencion-de-visados-para-venezuela-en-2027/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "“Sin lugar a dudas hubo algún tipo de traición”: Nicolás Maduro Guerra sobre captura de su papá",
-   "url": "https://runrun.es/noticias/628520/sin-lugar-a-dudas-hubo-algun-tipo-de-traicion-nicolas-maduro-guerra-sobre-captura-de-su-papa/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Celebran misa de acción de gracias por excarcelaciones y exigen libertad de más de 100 presos políticos",
-   "url": "https://runrun.es/noticias/628506/celebran-misa-de-accion-de-gracias-por-excarcelaciones-y-exigen-libertad-de-mas-de-100-presos-politicos/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Identidades contra el olvido: La Guaira sigue buscando nombrar a sus fallecidos y honrar sus memorias",
-   "url": "https://runrun.es/noticias/628418/identidades-contra-el-olvido-la-guaira-sigue-buscando-nombrar-a-sus-fallecidos-y-honrar-sus-memorias/",
-   "source": "Runrun.es",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Reforma tributaria apunta a más control con incentivos selectivos",
-   "url": "https://runrun.es/rr-es-plus/628453/reforma-tributaria-apunta-a-mas-control-con-incentivos-selectivos/",
-   "source": "Runrun.es",
+   "title": "Es falso el comunicado sobre un apagón nacional programado para el 24 de diciembre",
+   "url": "https://efectococuyo.com/cocuyo-chequea/falso-apagon-navidad/",
+   "source": "Efecto Cocuyo",
    "date": "2026-12-23",
    "country": null
   },
@@ -1180,302 +1747,8 @@
    "country": null
   },
   {
-   "title": "Asamblea General de la ONU nombra a Catherine Pollard secretaria general interina",
-   "url": "https://www.elnacional.com/2026/12/asamblea-general-de-la-onu-nombra-a-catherine-pollard-secretaria-general-interina/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Rob Manfred defiende el tope salarial y revela al Congreso de EE.UU. siete años de pérdidas en la MLB",
-   "url": "https://www.elnacional.com/2026/12/rob-manfred-defiende-el-tope-salarial-y-revela-al-congreso-de-ee-uu-siete-anos-de-perdidas-en-la-mlb/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Espacio Público reporta 18 portales web bloqueados y 17 con anomalías moderadas en Venezuela",
-   "url": "https://www.elnacional.com/2026/12/espacio-publico-reporta-18-portales-web-bloqueados-y-17-con-anomalias-moderadas-en-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "EE UU libera a Wilber Garcés, migrante venezolano baleado por un agente de ICE en Texas",
-   "url": "https://www.elnacional.com/2026/12/ee-uu-libera-a-wilber-garces-migrante-venezolano-baleado-por-un-agente-de-ice-en-texas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "La OEA exige la liberación inmediata de todos los presos políticos en Venezuela, Cuba y Nicaragua  por Navidad",
-   "url": "https://www.elnacional.com/2026/12/la-oea-exige-la-liberacion-inmediata-de-todos-los-presos-politicos-en-venezuela-cuba-y-nicaragua-por-navidad/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Fedenaga asegura abastecimiento de carne y leche ante El Niño y exige combustible, seguridad y financiamiento",
-   "url": "https://www.elnacional.com/2026/12/fedenaga-asegura-abastecimiento-de-carne-y-leche-ante-el-nino-y-exige-combustible-seguridad-y-financiamiento/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "INTT reporta ciberataque a su plataforma tecnológica y asegura que la base de datos no fue vulnerada",
-   "url": "https://www.elnacional.com/2026/12/intt-reporta-ciberataque-a-su-plataforma-tecnologica-y-asegura-que-la-base-de-datos-no-fue-vulnerada/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Análisis descubre que la IA inunda la literatura científica de referencias falsas",
-   "url": "https://www.elnacional.com/2026/12/analisis-descubre-que-la-ia-inunda-la-literatura-cientifica-de-referencias-falsas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Guterres pide diálogo y respeto al derecho internacional ante la escalada de retórica sobre Cuba",
-   "url": "https://www.elnacional.com/2026/12/guterres-pide-dialogo-y-respeto-al-derecho-internacional-ante-la-escalada-de-retorica-sobre-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "Bolivia desplegó un operativo para rescatar a más de 30 mineros atrapados por una riada",
-   "url": "https://www.elnacional.com/2026/12/bolivia-busca-rescatar-a-mas-de-30-mineros-atrapados-por-riada/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Bolivia"
-  },
-  {
-   "title": "La Guaira llega a la Navidad entre escombros, duelo e incertidumbre",
-   "url": "https://www.elnacional.com/2026/12/la-guaira-llega-a-la-navidad-entre-escombros-duelo-e-incertidumbre/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Aragua: autobús se volcó en la ARC y dejó seis lesionados",
-   "url": "https://www.elnacional.com/2026/12/un-autobus-se-volco-en-la-autopista-regional-del-centro-de-aragua/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Cicpc advierte sobre aumento de estafas en venta de entradas para conciertos",
-   "url": "https://www.elnacional.com/2026/12/cicpc-advierte-sobre-estafas-en-venta-de-entradas-para-conciertos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "La recta final de la LVBP: Tiburones y Águilas pelean el pase directo al round robin",
-   "url": "https://www.elnacional.com/2026/12/la-recta-final-de-la-lvbp-tiburones-y-aguilas-pelean-el-pase-directo-al-round-robin/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Binance reportó una falla temporal en su servicio P2P",
-   "url": "https://www.elnacional.com/2026/12/binance-reporto-falla-en-su-servicio-p2p-este-23-de-diciembre/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Fabricante de teleféricos Doppelmayr sufrió un ciberataque",
-   "url": "https://www.elnacional.com/2026/12/el-fabricante-de-telefericos-doppelmayr-sufre-un-ciberataque/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Al menos 34 muertos y más de un centenar de heridos por avalancha de lodo en Perú",
-   "url": "https://www.elnacional.com/2026/12/sube-a-34-la-cifra-de-fallecidos-por-avalancha-de-lodo-en-peru/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Peru"
-  },
-  {
-   "title": "La FAO brinda asistencia agrícola de emergencia para proteger la seguridad alimentaria de más de 22.000 personas en Venezuela",
-   "url": "https://www.elnacional.com/2026/12/la-fao-brinda-asistencia-agricola-de-emergencia-para-proteger-la-seguridad-alimentaria-de-mas-de-22-000-personas-en-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Barclays proyecta tres salidas para la deuda de Venezuela",
-   "url": "https://www.elnacional.com/2026/12/barclays-proyecta-tres-salidas-para-la-deuda-de-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Caribes y Bravos se despiden: los peloteros más atractivos disponibles para el Draft de la LVBP",
-   "url": "https://www.elnacional.com/2026/12/caribes-y-bravos-se-despiden-los-peloteros-mas-atractivos-disponibles-para-el-draft-de-la-lvbp/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Venezuela tiene fecha para el repechaje al Mundial Femenino 2027",
-   "url": "https://www.elnacional.com/2026/12/venezuela-tiene-fecha-para-el-repechaje-al-mundial-femenino-2027/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Familiares siguen buscando cuerpos entre los escombros en La Guaira a seis meses de los terremotos",
-   "url": "https://www.elnacional.com/2026/12/siguen-buscando-cuerpos-a-seis-meses-de-los-terremotos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Baltazar Porras envió un mensaje de esperanza y solidaridad a los venezolanos por Navidad",
-   "url": "https://www.elnacional.com/2026/12/baltazar-porras-envio-un-mensaje-de-esperanza-y-solidaridad/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Carlos Gutiérrez Bruno: excelencia técnica y liderazgo gerencial para la modernización de la industria metalmecánica",
-   "url": "https://www.elnacional.com/2026/12/carlos-gutierrez-bruno-excelencia-tecnica-y-liderazgo-gerencial-para-la-modernizacion-de-la-industria-metalmecanica/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Cúpula del ELN en Venezuela y Cuba planea buscar refugio en Nicaragua ante presiones de EE UU",
-   "url": "https://www.elnacional.com/2026/12/cupula-del-eln-planea-refugio-en-nicaragua-ante-presiones/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "¿Quién es Cayetana Álvarez de Toledo, la nueva presidenta del Congreso de España?",
-   "url": "https://www.elnacional.com/2026/12/cayetana-alvarez-de-toledo-presidenta-del-congreso-de-espana/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Estudiantes surcoreanos protestan por la destitución del jefe del Supremo",
-   "url": "https://www.elnacional.com/2026/12/estudiantes-surcoreanos-protestan-por-destitucion-del-jefe-del-supremo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Robert Eggers con Werwulf lleva el mito del hombre lobo a la Inglaterra medieval",
-   "url": "https://www.elnacional.com/2026/12/robert-eggers-con-werwulf-lleva-el-mito-del-hombre-lobo-a-la-inglaterra-medieval/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Jueza fija el 28 de diciembre como plazo límite para recibir escritos sobre la inmunidad de Maduro",
-   "url": "https://www.elnacional.com/2026/12/fijan-fecha-para-incorporar-expedientes-por-inmunidad-de-maduro/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "El sabor de la pasión: Mayo Heinz encendió la fiesta en un duelo Caracas-Magallanes con asistencia histórica",
-   "url": "https://www.elnacional.com/2026/12/el-sabor-de-la-pasion-mayo-heinz-encendio-la-fiesta-en-un-duelo-caracas-magallanes-con-asistencia-historica/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Alexi Amarista llega a 900 hits en la LVBP y se ubica en el top 15 histórico",
-   "url": "https://www.elnacional.com/2026/12/alexi-amarista-llega-a-900-hits-en-la-lvbp-y-se-ubica-en-el-top-15-historico/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Incendio forestal entre Mérida y Táchira se mantiene activo tras nueve días",
-   "url": "https://www.elnacional.com/2026/12/incendio-forestal-entre-merida-y-tachira-se-mantiene-activo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "SLB prestará servicios petroleros a Shell durante tres años en campos de Monagas",
-   "url": "https://www.elnacional.com/2026/12/slb-prestara-servicios-petroleros-a-shell-en-campos-de-monagas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Comisión Europea amenaza con retirar exención de visados a Venezuela por fallas migratorias y corrupción con pasaportes",
-   "url": "https://www.elnacional.com/2026/12/comision-europea-amenaza-con-retirar-exencion-de-visados-a-venezuela-por-fallas-migratorias-y-corrupcion-con-pasaportes/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Anglo American: dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile y cuál es su historial de accidentes",
-   "url": "https://www.elnacional.com/2026/12/anglo-american-donde-opera-en-america-latina-la-minera-que-contamino-el-principal-rio-de-santiago-de-chile-y-cual-es-su-historial-de-accidentes/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": "Chile"
-  },
-  {
-   "title": "Cautela y desencanto: los cubanos de Miami esperan el próximo paso de EE UU",
-   "url": "https://www.elnacional.com/2026/12/cautela-y-desencanto-los-cubanos-de-miami-esperan-el-proximo-paso-de-ee-uu/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Estados Unidos lanza plan para erradicar el sarampión tras el mayor brote registrado",
-   "url": "https://www.elnacional.com/2026/12/estados-unidos-lanza-plan-para-erradicar-el-sarampion/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "La superluna más grande y brillante de 2026 se verá en Navidad",
-   "url": "https://www.elnacional.com/2026/12/la-superluna-mas-grande-y-brillante-de-2026-ocurrira-en-navidad/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Nicolás Maduro Guerra asegura que una traición permitió la captura de su padre",
-   "url": "https://www.elnacional.com/2026/12/maduro-guerra-dice-que-traicion-permitio-la-captura-de-su-padre/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Colectivos sepultados en lodo, mineros atrapados, evacuados y muchas muertes: El Niño hace estragos en la región - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQUJqc2ZiTUNRSy14N2xhSGdLUnl2TWd5M1NRbndveHJNSlhZaXRLM2hfdmdwR19FV3JNa25IQlFtakJsUzNRcG9KcGFNNTNJZlo0bXZpOG4xTGFMeExjZWwyN1ZadXBsT3ZpbzJ0ZGRSdjdheTRneUZWYXpZNzVtZTRKRU1rVkdzdEtsTV9DS3gzWTk2eEh4SzM3ekg2WExZeGhScnJtYThjVDg3U01Od2FlSENuendFYTNseW1uQ0pscVRYMkc1RmNhU2dVSjk2U0p0c1otTTZhaTc3dXVfMkhyYw?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Paquete bomba en YPF: quién es el detenido y qué se sabe del prófugo que armó el explosivo - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOWG9DYVZWV29PdUtBanYwV0xqNDd0ekVzRk54dGVudzFjS3VqSi03TzNydUtjSUhVVEh2RW9ZaktBSnczdFkyVDdLQUsyWXl3dzU2VnQ0QkUwWkR6TF9xbjl5WkhPX2JidkVUemszVTloWVBsMnFHUkRhWjZDWFR4RVpLN2NBa2xibTZzemdWQmU1ajNiOXEyY0tfV2hSTzdJZ25vUlphNUM3aXZnOC1icUpHa1lqTDRZajF1d3pCQXY5Nk5vMmhUWUc1ZHRIb3RlYThZbjhSVQ?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
    "title": "Javier Milei defendió su gestión en una tensa entrevista con Pedro Rosemblat - La Nación",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWHdtNUo4OUhSREFOb01MTlYwZmVqSmY5cGdaUkV5LTFQVGVSTGwyc0ZpcTBqM0piWmhfZ010RlJpYVlJVDg1YVVRQWxtM0hMR1pRTmwwRFcxaFNuVlFWOTZsQlpCSnFRcEl1eHF4Qmg1NFptekJ4azV6VUk0aWRfeUprQ1pzaEstdTMyX1VLTmdsRVhHb2ZTYmxlRUZ1aERBd2w4UkNmNi1zaFpxbGQyNkV0bmZ0UU0xeHVIaUV4S2duVFot?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "El inicio de la campaña reeleccionista - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLWdMVzBRakhWYk5NUHVKbHRDU2Y1UnJ3TmFUT1p1MEUwTUZMdkM4emJCX3NuczNLUlRQMVZKLWVGSGFNWjU5d0ttYjJrcmdiZUJjZ1BhbjhxMlBSWkg0S2otUlNXWVliZnRqZ2lqVGIyR2VCcGF6Q0FlankxcFJieW5IcTI3MGJDNkpxaS1RSWVMZw?oc=5",
    "source": "La Nación Argentina",
    "date": "2026-12-23",
    "country": null
@@ -1488,32 +1761,11 @@
    "country": null
   },
   {
-   "title": "Hillary Clinton prevé que Trump tomará acciones sobre Cuba en las próximas dos a cuatro semanas - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemI3ekF4MUJ6Z29pRUJGVlhaXzlmV0JKajYzcW5fZV8wWEI0V202b0ZUZ1liTTBCSEMyY182bEc0R0p6UkhQRGdOQTdCMDZpSnRWeldWeFN1NjhITURMelpiWmMwUmtZbjVHVDl6Rkh3MjJKRS10enFXOHh6amx6eEhQMnNXV1hNbTRtN1F0RXpoa1F6aC04YlpRUFR0YXU0dlljcmNmRUZLbzN2cW11dGdIZ1k1bERHN1hSTXQteVZmeTVtY3VEeFY1VzJtSEMyd2RwZUIzNFM3UlVqRnc?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "Tiros en el peaje. Detuvieron a cinco narcos en una camioneta con 800 kilos de cocaína - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQd1p6T00tQm1NLTFxclJyQVl1LTIzTlIxX2IydVQxS0Q3N3VIcmlra2U3WDR1LTJpZEpSWmE4U3ZlbmY0LVpoN0xpcjFjNXY0QzVYS2k2VFM0RmVyd0Z1dTlvRzVPdWJWQmh0QUZIVGhsUFdNdDVReVZZZWtqNGtjNHg2Z1JhWkNBR29TWjlwdHRQRXo5cDR5OE9UVWp0M21nTjB0OUV0RFh2cnNKby1IXzJVZUZVaXlab2QwMmlzS0w0T0k1VTlVM25R?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
    "title": "Colombia, frente a una nueva escalada terrorista - La Nación",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYjJkTkp5Y0c4bUpGbEQ0dzF4d3g4LTBQN09UeEdqQkc0NjFTTkhGT3hEQzh0Qmt5MVB5SkpMUTE3b1FsSWRVVlZXcTZzNjg3RmJPTTVsUmNpcGpYTkd3OF9SNFptbERHQ25Pb3ZpS0xITEw3UGpRaUlXd0dYY2M2ZlhzZFBTWHA3TkZhSE1hUGp1a3hlQUpKQTl5dHA2SVh6bGc?oc=5",
    "source": "La Nación Argentina",
    "date": "2026-12-23",
    "country": "Colombia"
-  },
-  {
-   "title": "China sanciona a empresas japonesas y Corea del Norte advierte a Tokio que podría convertirlo en blanco de sus armas estratégicas - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMXg2MGE0TUxyV2w5dG5Md01vZmlzTlJxdUpDOTR6VEVwRm0zenY2RUtNSFRCcjVYY3hyN19ReEdsbGtzempDV3VYTmt5VFV1cTBSakZxam00V2dqcEdUWW1kNEpUS3dueVpOOVdHdlcxMkRqTXd3dTljZEVRRGRmUV9Ud0RvamdSMnA4TW9HVGdxMHgyR25HSjlSTVFleVhpYm9HTExWWFQ5NkVzTnRKNEVWSE1jbzV3NjM0UmpXbUFRSWstRWkwRG9uRUliSGotQi1rMFFYYUlMYXlQMlNF?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-23",
-   "country": null
   },
   {
    "title": "Gonet pede que procuradoria analise queixa da Conib sobre show de Waters na posse de Lula",
@@ -1649,123 +1901,144 @@
    "country": null
   },
   {
-   "title": "Trump says no ‘immediate situation’ requires military action in Cuba",
-   "url": "https://nypost.com/2026/12/23/us-news/trump-says-no-immediate-situation-requires-military-action-in-cuba/",
+   "title": "How elections around the globe in 2026 brought shifts in power",
+   "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power",
+   "source": "PBS",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "What to know about the key Brazilian ministers shaping Lula’s next cabinet",
+   "url": "https://abcnews.com/International/wireStory/key-brazilian-ministers-shaping-lulas-cabinet-139156175",
+   "source": "Abcnews.com",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "Trump’s Cryptic Cuba Threats",
+   "url": "https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/",
+   "source": "Foreign Policy",
+   "date": "2026-12-23",
+   "country": "Cuba"
+  },
+  {
+   "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis",
+   "source": "Al Jazeera English",
+   "date": "2026-12-23",
+   "country": "Chile"
+  },
+  {
+   "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+   "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays",
+   "source": "Al Jazeera English",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?",
+   "url": "https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf/",
+   "source": "Foreign Policy",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "Inside Ireland's courts: The criminal cases from this year that stayed with one reporter",
+   "url": "https://www.thejournal.ie/central-criminal-court-cases-7260348-Dec2026/",
+   "source": "TheJournal.ie",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "Panama police arrest 6 suspects in ‘execution’ of 2 American women on cacao farm",
+   "url": "https://www.foxnews.com/us/panama-police-arrest-6-suspects-execution-2-american-women-cacao-farm",
+   "source": "Fox News",
+   "date": "2026-12-23",
+   "country": "Panama"
+  },
+  {
+   "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
+   "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill",
+   "source": "Al Jazeera English",
+   "date": "2026-12-23",
+   "country": "Chile"
+  },
+  {
+   "title": "Brazilian police target alleged plot to attack capital ahead of Lula’s inauguration",
+   "url": "https://abcnews.com/International/wireStory/brazilian-police-target-alleged-plot-attack-capital-ahead-139150055",
+   "source": "Abcnews.com",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+   "url": "https://www.foxnews.com/politics/2m-prison-yoga-gastric-bypass-pill-beagles-rand-paul-highlights-government-waste-festivus-report",
+   "source": "Fox News",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "6 arrested in deaths of 2 American women found shot on Panama cacao farm",
+   "url": "https://www.nbcnews.com/news/crime-courts/6-arrested-deaths-2-american-women-found-shot-panama-cacao-farm-rcna616117",
+   "source": "NBC News",
+   "date": "2026-12-23",
+   "country": "Panama"
+  },
+  {
+   "title": "Mexico says it took back a tourist town from a cartel. Its residents tell a different story",
+   "url": "https://abcnews.com/International/wireStory/mexico-back-tourist-town-cartel-residents-story-139153704",
+   "source": "Abcnews.com",
+   "date": "2026-12-23",
+   "country": "Mexico"
+  },
+  {
+   "title": "Suspect charged in murder of Michigan teen is illegal immigrant released by Biden admin, sources say",
+   "url": "https://www.foxnews.com/us/suspect-charged-murder-michigan-teen-illegal-immigrant-released-biden-admin-sources-say",
+   "source": "Fox News",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "Is Trump planning to invade Cuba? What we know",
+   "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know",
+   "source": "Al Jazeera English",
+   "date": "2026-12-23",
+   "country": "Cuba"
+  },
+  {
+   "title": "Africa’s Tumultuous Year",
+   "url": "https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dangote-kenya-democracy-ethiopia-tigray/",
+   "source": "Foreign Policy",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "The ultimate Christmas betting guide: NFL, NBA, bowl games and the best bets for the festive week",
+   "url": "https://www.foxnews.com/outkick-betting/ultimate-christmas-betting-guide-nfl-nba-bowl-games-best-bets-festive-week",
+   "source": "Fox News",
+   "date": "2026-12-23",
+   "country": null
+  },
+  {
+   "title": "DHS fires ICE officer who fatally shot Colombian man in Maine",
+   "url": "https://nypost.com/2026/12/23/us-news/dhs-fires-ice-officer-who-fatally-shot-colombian-man-in-maine/",
    "source": "New York Post",
    "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "source": "CBS News",
-   "date": "2026-12-23",
    "country": null
   },
   {
-   "title": "Trump upended education in America. What can a new Congress do about it?",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-   "source": "NPR",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-   "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-   "source": "CBS News",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-139138444",
-   "source": "Abcnews.com",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "US and Brazil recognize each other’s ambassadors, easing recent tensions",
-   "url": "https://nypost.com/2026/12/23/us-news/us-and-brazil-recognize-each-others-ambassadors-easing-recent-tensions/",
-   "source": "New York Post",
-   "date": "2026-12-23",
-   "country": "Brazil"
-  },
-  {
-   "title": "Clint Eastwood, film icon and Oscar-winning director, dead at 96",
-   "url": "https://abcnews.com/GMA/Culture/clint-eastwood-dead-96/story?id=17454733",
-   "source": "Abcnews.com",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-   "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-   "source": "Fox News",
+   "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+   "url": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats",
+   "source": "Al Jazeera English",
    "date": "2026-12-23",
    "country": "Cuba"
   },
   {
-   "title": "Brasil e EUA encerram crise envolvendo embaixadores",
-   "url": "https://www.dw.com/pt-br/brasil-e-eua-encerram-crise-envolvendo-embaixadores/a-80285187",
-   "source": "DW (English)",
-   "date": "2026-12-23",
-   "country": "Brazil"
-  },
-  {
-   "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-   "url": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
-   "source": "Fox News",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "The lost art of nicknames, and why Brazilians are dropping them",
-   "url": "https://www.bbc.com/sport/football/articles/ck987n03gqyvo",
-   "source": "BBC News",
+   "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+   "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock",
+   "source": "Al Jazeera English",
    "date": "2026-12-23",
    "country": null
-  },
-  {
-   "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
-   "url": "https://www.foxnews.com/entertainment/hollywood-mourns-clint-eastwood-stars-share-emotional-memories-legendary-actor",
-   "source": "Fox News",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "\"La guerra de todo el pueblo\": cómo Cuba se ha preparado durante décadas para una operación militar de EE.UU.",
-   "url": "https://www.bbc.com/mundo/articles/c6n449nkvln7o",
-   "source": "BBC News",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "'If they've weapons…': US ready to strike Cuba? Trump drops chilling warning as troops mobilise",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/if-theyve-weapons-us-ready-to-strike-cuba-trump-drops-chilling-warning-as-troops-mobilise/videoshow/136986087.cms",
-   "source": "The Times of India",
-   "date": "2026-12-23",
-   "country": "Cuba"
-  },
-  {
-   "title": "New U.S. chip controls will be all but impossible to enforce, experts say",
-   "url": "https://www.bbc.com/news/articles/cm200p74pq3eo",
-   "source": "BBC News",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
-   "source": "BBC News",
-   "date": "2026-12-23",
-   "country": null
-  },
-  {
-   "title": "US and Brazil recognize each other's ambassadors, easing recent tensions",
-   "url": "https://abcnews.com/US/wireStory/us-brazil-recognize-ambassadors-easing-recent-tensions-139133265",
-   "source": "Abcnews.com",
-   "date": "2026-12-23",
-   "country": "Brazil"
   },
   {
    "title": "GameChangers 2026: New Management, Same Criminal Order in Venezuela",
@@ -1773,20 +2046,6 @@
    "source": "InSight Crime",
    "date": "2026-12-22",
    "country": "Venezuela"
-  },
-  {
-   "title": "Nigeria shuts some Niger border crossings over refugee influx - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
-   "source": "Reuters LatAm",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Court orders US to reconsider Washington, DC, flight award to Alaska Airlines - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMHZtZXI2Q0pCM3dpT0c1dTlQdkVrV1U0UXdobzB2bzQzckU5QTB4Q293YXhiQkJwZzFXNTRiRGRJTEFTVHRWN2ROS0x3cm4tbVVkcTR2X3ByTlk0NllSc05DbjVFVThidE85WXRMVUR5aVpQTkIxWWZZeHhrMzJmLVpqVW1kVU1Pd3JUTGIwUTJaMldOLWM2SzJhZ2dGV2hteGRMVTJucTBEcFZDeTU0OGxhWE9fcG5zNGVpYTlYWjJ4YzlDbHc?oc=5",
-   "source": "Reuters LatAm",
-   "date": "2026-12-22",
-   "country": null
   },
   {
    "title": "AI firms seek to shape US rules before Democrats take control of Congress - Reuters",
@@ -1810,13 +2069,6 @@
    "country": "Cuba"
   },
   {
-   "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
-   "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-22",
-   "country": "Cuba"
-  },
-  {
    "title": "Anglo American: dónde opera en América Latina la minera que contaminó el principal río de Santiago de Chile y cuál es su historial de accidentes",
    "url": "https://www.bbc.com/mundo/articles/cm7556r1p36qo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -1824,11 +2076,11 @@
    "country": "Chile"
   },
   {
-   "title": "Condenan a hasta 10 años de prisión a 6 miembros del equipo médico de Maradona por la muerte del astro argentino",
-   "url": "https://www.bbc.com/mundo/articles/cwzdd10431qdo?at_medium=RSS&at_campaign=rss",
+   "title": "4 claves para entender la creciente tensión entre EE.UU. y Cuba mientras Washington realiza ejercicios militares cerca de la isla",
+   "url": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-22",
-   "country": null
+   "country": "Cuba"
   },
   {
    "title": "Una invasión estadounidense de Cuba sería una \"invitación al desastre\", le dice a la BBC un destacado senador demócrata",
@@ -1836,13 +2088,6 @@
    "source": "BBC Mundo",
    "date": "2026-12-22",
    "country": "Cuba"
-  },
-  {
-   "title": "La polémica en la prestigiosa Universidad de Stanford por el alumno acusado de violación al que se le permitió regresar al campus",
-   "url": "https://www.bbc.com/mundo/articles/c6lyyl574845o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-22",
-   "country": null
   },
   {
    "title": "The Guardian view on Javier Milei’s recession: the familiar failures of free-market fundamentalism | Editorial",
@@ -1857,251 +2102,6 @@
    "source": "The Guardian LatAm",
    "date": "2026-12-22",
    "country": null
-  },
-  {
-   "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-   "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-22",
-   "country": "Argentina"
-  },
-  {
-   "title": "Ex-US ambassador who was spy for Cuba agrees to be stripped of citizenship",
-   "url": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-22",
-   "country": "Cuba"
-  },
-  {
-   "title": "La basura de las Navidades bogotanas se acumula en el relleno de Doña Juana: “Estas ya no son montañas de Dios”",
-   "url": "https://elpais.com/america-futura/2026-12-22/la-basura-de-las-navidades-bogotanas-se-acumula-en-el-relleno-de-dona-juana-estas-ya-no-son-montanas-de-dios.html",
-   "source": "El País América",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Cuba, la crisis y el peligro de una operación militar estadounidense",
-   "url": "https://elpais.com/america/iberoamerica-democracia/2026-12-22/cuba-la-crisis-y-el-peligro-de-una-operacion-militar-estadounidense.html",
-   "source": "El País América",
-   "date": "2026-12-22",
-   "country": "Cuba"
-  },
-  {
-   "title": "Los límites de la democracia: ganar la gobernabilidad",
-   "url": "https://elpais.com/america/iberoamerica-democracia/2026-12-22/los-limites-de-la-democracia-ganar-la-gobernabilidad.html",
-   "source": "El País América",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Cuando la IA vuelve incierta la verdad",
-   "url": "https://elpais.com/america/iberoamerica-democracia/2026-12-22/cuando-la-ia-vuelve-incierta-la-verdad.html",
-   "source": "El País América",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Tensión en Cuba: marines de los Estados Unidos serán enviados a Guantánamo para realizar ejercicios militares - Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSnZmRFFITDQ3V29hWVhKc0JfOGFDcG9SVUpyT3BRbXJ2ekU3NFVYSmxSdzdpVmlGS0RkZURNeXdKb0lyalZzTkl5R3RQSlVKTmlQLTRuaVhncWZaT0NUWWZ0YW0wOXdwSlNQMVhLalJDeWhKYmRGdkNKMFpkYkVZQ2I1enZBa2VRQ3Y0YWM2VkJJSDZRZ05BV0FDclBMYlhJaDJ5Ty1QcUEwYk5FaVF0bzdFWmw5aHhpc1lRZExLVVRKanBwb012MkcxQTBuUURFR1Bqb3lnSHJpTU42U2MwS281RFVMT3ljY1HSAe8BQVVfeXFMUGxwUXdkNGlwNkxSeUFxT3lfdndVcWhncmdyRGJXZXJWUWhUNXNTNUd2VEcxS2xGbGxxX29kaWhQaWR6UDVzdU5LTmlYS3FfWEwxamxKbWotZG16SzZTQjc5SmJSV2cwVTFfb2UwZ3Y5VnZnbnJucVlybUlmUFJsNVVPX19Hb3VxYzc4MzRPRm5pdGlIMURxN3BvdUg0WTdTYWtpNlNuZGJsaFhqNmI2akI4VTdBRnlzQXp5Umpid3gxak9jb2lHS1Bjd1FfdFR1MVJGUVRYYmVncFYzaFpzdEpjOXFxblNBS2FTUEx1NGM?oc=5",
-   "source": "Semana Colombia",
-   "date": "2026-12-22",
-   "country": "Cuba"
-  },
-  {
-   "title": "Como en Venezuela, el régimen de Cuba publica video de su preparación militar frente a una posible invasión de EE. UU. - Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRU01ZEU0MGtCQ2k1U21RR1pmbFN5Zi1BMHplUWJHYXRHQjA0S1NNNzhSSU1BZG14LUxHbHlGZlFlR1ItR2FqejJGOHc0ZVdWLUluWDVoYmUyWHNZbFljSUhyTm4yZW85NVNYSTkzSVQ5bTJlTmtwU0JPZDF5bFZuRjBadmN1OEx6UE1zYVZ6Yk90d0dVei0wT0hUZDdCbk9QSkUyMGIwa3o5YVVVRkE3d1JvUVdybmZRd2Y4RWRSRTdnelhIQjFXRFdpYjVoemFSUW5YcktYQWJDbFEzNk5GdXQyRGZ3TU1aOW13NUUwTTNkTEXSAfgBQVVfeXFMTmRlRGc3eTZGQ2IySXU0bWhRVDhwd3NhbGZMWFJZNGh5S2h2dENXdTNxS0FBelcyYks5dTVRM2tkWVVGN2NBUl92MVZkYzBDR2F3cXdnWlR0SlFBTUZfNmtGR2JMWDExTE5xY3NjemQ0cG9vYWUwQ0JaZllpV1h1QkRMOXhTM3RNSzB6TzhWQWdXZ3hzd0o2LXVSdklaVmpFa3VBS3hmTmg0VW05elU0cTMzSElMZFNQaGJ4dWtEQlBCWTU5YXN6eXhkSHR5LTFLNzNCU0s2T1c4cFJHM0dJQ3ZVaWc3X1dOQ3pvdThVc0NhLWpIc3pTX0k?oc=5",
-   "source": "Semana Colombia",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Polonia expulsa a 15 colombianos en operación conjunta entre la Guardia Fronteriza y España - Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMExkdXYzSlRxRjZXY0lUSlFOY0Vla3A0bXozVkV1R1BTb245VjNmU0NLVnZWanVHWEZvYWtSbG1yaGNoRWNYTWYyRkFMT0luMEx0NDRUZzBlMUJXN2hzUlNKQzZlbXlDeGo1bTNoTjB1enNPU1JtUTNOcDc0T0gzVkhlS3duSjFLRm1BS3VBMmcxZzJBZC0tNWE0SFZzMDlGTzVMVFNYUHplX0M0ejc4eFJZRElVaUhjb2t5ZkFCQ0JMM09icWNsNHhuNWFFVDNCUGFZ0gHYAUFVX3lxTE9YR1RFblVYcmcxRVBvdEM4TG14b2JpclYyQWUwN01jWXB1R3IyUUxaU3lDajVGU1A4Z2FXMHBvcWdDTl9rVFVweV9XdExiVzZfZVFYUk40X0oyYTVrV2ZySnhEZDZpbDJHdE9Lb2FkRU13RVZkQ1o0d0xjNmNVTzQtaDI1M3JWNHJrcmdvS2ZoQ0hFMFFPRHZXR0pBeDFFV05wS05KM2l2MGNFTWdMWlM5WmJjUGdrek8wZDdlMjBPTkVhdHlnczVwdUlDaWNpSk1HNkIxSWhMSw?oc=5",
-   "source": "Semana Colombia",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Gilmar Mendes critica Dallagnol e diz que pessoas que distorceram a lei para punir desafetos agora dizem ser perseguidas",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-mendes-critica-dellagnol-e-diz-que-pessoas-que-distorceram-a-lei-para-punir-desafetos-agora-dizem-ser-perseguidas.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Lula aceita indicação do Republicanos para ministério após resistir a nomeação",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sinaliza-que-aceita-indicacao-do-republicanos-para-ministerio-apos-resistir-a-nomeacao.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "TSE aceita abrir investigação contra Lula e Alckmin após pedido de Flávio sobre medidas eleitoreiras",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aceita-abrir-investigacao-contra-lula-e-alckmin-apos-pedido-de-flavio-sobre-medidas-eleitoreiras.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "No quarto mandato, Lula assume personagem sem freios",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/no-quarto-mandato-lula-assume-personagem-sem-freios.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Moraes reduz pena de 49 condenados por atos golpistas que estão foragidos",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/moraes-reduz-pena-de-49-condenados-por-atos-golpistas-que-estao-foragidos.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "A liberdade e os riscos de morar sozinho",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/a-liberdade-e-os-riscos-de-morar-sozinho.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Nunes adota tom conciliador e diz que respeita acordo de Lula com MDB",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-adota-com-conciliador-e-diz-que-respeita-acordo-de-lula-com-mdb.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Entidade judaica agradece a D. Odilo e deseja sorte a sucessor na Arquidiocese de SP",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/entidade-judaica-agradece-a-d-odilo-e-deseja-sorte-a-sucessor-na-arquidiocese-de-sp.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Presidente do Republicanos diz recusar convite de Lula em respeito a eleitor de centro-direita",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Jaques Wagner vê 'momento de ciúme' em fala de Haddad sobre PT do Nordeste",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Procuradoria defende 'filtrar' mensagens de advogada para evitar obstrução de inquérito contra Guedes",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/procuradoria-defende-filtrar-mensagens-de-advogada-para-evitar-obstrucao-de-inquerito-contra-guedes.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Quaest: 19 governadores têm aprovação acima de 50%; Fonteles marca 77%, e Tarcísio, 65%",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quaest-19-governadores-tem-aprovacao-acima-de-50-fonteles-marca-77-e-tarcisio-65.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Valdemar aposta em saída de Tarcísio do Republicanos, mas não o convidará para o PL",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/valdemar-aposta-em-saida-de-tarcisio-do-republicanos-mas-nao-o-convidara-para-o-pl.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "'Quem for para o governo é para ser 100% governo', diz ministro após Lula tirar articulação política do PT",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quem-for-para-o-governo-e-para-ser-100-governo-diz-ministro-apos-lula-tirar-articulacao-politica-do-pt.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Fachin busca consenso para julgamento da guerra de liminares; placar está 2 a 1",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-tentara-construir-consenso-apos-mendonca-suspender-julgamento-da-guerra-de-liminares.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Em mensagem de Natal, Fachin cita 'ano intenso' e diz ser possível 'discordar sem deixar de nos respeitar'",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/em-mensagem-de-natal-fachin-cita-ano-intenso-e-diz-ser-possivel-discordar-sem-deixar-de-nos-respeitar.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Lula convida vice-presidente da Argentina para a posse em vez de Milei",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/lula-convida-vice-presidente-da-argentina-para-a-posse-em-vez-de-milei.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": "Argentina"
-  },
-  {
-   "title": "Presidente do Corinthians defende a Lula indicação de Carvalho para Ministério da Justiça",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/presidente-do-corinthians-defende-a-lula-indicacao-de-carvalho-para-ministerio-da-justica.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Alerta internacional sobre lavagem de dinheiro na advocacia completa 3 anos sem medidas da OAB",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alerta-internacional-sobre-lavagem-de-dinheiro-na-advocacia-completa-3-anos-sem-medidas-da-oab.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Quarto mandato de Lula não é exemplo de democracia, afirma Eduardo Leite",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quarto-mandato-de-lula-nao-e-exemplo-de-democracia-afirma-eduardo-leite.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Renan pede cassação de Lira por uso de cota para negros, e ex-presidente da Câmara diz que tentativa é ridícula",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Brazilian lawmaker trolled for posting saucy thong pic — drawing attention to her real cause",
-   "url": "https://nypost.com/2026/12/22/world-news/brazilian-lawmaker-trolled-for-posting-saucy-thong-pic-drawing-attention-to-her-real-cause/",
-   "source": "New York Post",
-   "date": "2026-12-22",
-   "country": null
-  },
-  {
-   "title": "Ecuador's military seizes a fishing boat with nearly 2 tons of cocaine off the Galapagos Islands",
-   "url": "https://abcnews.com/International/wireStory/ecuadors-military-seizes-fishing-boat-2-tons-cocaine-139131278",
-   "source": "Abcnews.com",
-   "date": "2026-12-22",
-   "country": "Ecuador"
-  },
-  {
-   "title": "Home of Brazil presidential candidate Flávio Bolsonaro raided as part of money laundering probe",
-   "url": "https://www.thejournal.ie/flavio-bolsonaro-money-laundering-7267590-Dec2026/",
-   "source": "TheJournal.ie",
-   "date": "2026-12-22",
-   "country": "Brazil"
-  },
-  {
-   "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
-   "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
-   "source": "Al Jazeera English",
-   "date": "2026-12-22",
-   "country": "Peru"
-  },
-  {
-   "title": "6 people arrested in fatal shooting of 2 American women at Panama farm: Police",
-   "url": "https://abcnews.com/International/6-people-arrested-fatal-shooting-2-american-women/story?id=139124527",
-   "source": "Abcnews.com",
-   "date": "2026-12-22",
-   "country": "Panama"
   }
  ]
 }
