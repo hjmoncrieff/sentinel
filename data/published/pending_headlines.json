@@ -1,8 +1,771 @@
 {
- "generated_at": "2026-12-30T15:00:20.921146+00:00",
- "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CiY7LdmxgULBq2nLd1PAs'}",
+ "generated_at": "2026-12-31T15:11:26.336948+00:00",
+ "reason": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Cia1zcEJkjE6zVmtWLDwz'}",
  "note": "Collected and keyword-filtered, but not yet coded or checked. Countries are guessed from the headline.",
  "headlines": [
+  {
+   "title": "Asia’s Military Modernisation: A Special Series",
+   "url": "https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series",
+   "source": "Crisis Group",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump signs US aviation safety bill after fatal air collision - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
+   "source": "Reuters LatAm",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Artificial intelligence - AP News",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5",
+   "source": "AP LatAm",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV0JvaE44UWlwVl8wLTNNVlphbXRMdVVlRDUwak01UmdHX2VFZHdlSDI1OERNNFBDbjRKYW9HRTZiWDhCdnNVdUFqdWF5QzFKazFGNk1uZDRFWG9mQmpYOWRIQy1DM0liUzZpaDVPdmFQc2FsNzliUjZpMV9TSTU0OVF2OXBWdFpXZ055S0V6LVRfcld5VWRZ?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump's Cuba strikes open new chapter with no clear endgame - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPT2YwT0RGRW5zc3l0QjF5c1JSazhYQlN0WTFpUXBoMzlId09lUnM0cndNaUZMay04YXJtZkdLa2JrZko0NjVtaHJGWUxockxjd25YcFZmd1phUkREU0tvZU9mYlNFVzM5eXBiM0JFU0J0UHBrOXRTelVKOEpFVElBTEdTNWo3NVpjMmZWY0d5X0pZaVV4WTlpMklRZHB4UkZTRTRMUU9B?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba' - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "US intelligence has not found that Cuba is developing missiles cited by Trump, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUktZmdQSmhkaWVwa2NCY3hCYzFGaGhlNnYwSW1TN0hISGduRjBIRzNkLTVyNGU0NWNkWlAydGRsVEFYTG9SbjdoMjJsOUg5QTRqdHVZS0lRYXFjUnl5VG1PYWJ3WW5Ga0dMaFlLanFPdXRzOUduWXl6cjhIS0JIck8wOWVSdEpRZEhvcUdadEFVdHVXOGt6Zms0c2VGcWtQS3dEWXdJY3FMTzRRR29GNTk1T0RGQVkybWtaRERFcmtnR1RiVDdkNUlFajh5RU82eEtxWXJzTQ?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "US embassy says Americans in Cuba should consider departing the island - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRXpEOU1CdW9XYUpYZkpSRE1JaHVyLXhHNjVCY1R3eFB2ME53elpqY3FTVUZSOFJmQUNOMWRRR21aLUVKTDRUZlUtVUJDX3ZHM0RuUW9Ya2s5d19nSlc2MGMtUnRnWjlZZnJwV2o3OTFZa3UwWVcydC1rTDZDSF92ZzNhMlg1NTlvbURZQy1rTlJBb1RRX09adUtIRjdrSG83eTFPYWVaRjRDRXM3?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "Trump bans money transfers from US to Somalia, threatening vital lifeline - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMjRoWGhuX1JyZ3ZpLTBPY2ttZGFMTUIwRmxCTko2OGYtMXU3cjc3MDVRUS12dlI3czNCWmsxRHZ3T2k2WERKZU1qYmRVZmFIQ0RZdE1iRGdVVlNBUzNiU2tzcHNEVjdHdTUwN0FDbFpnSEJWeVoyX2lKSVVxVGJGbjBzM2Q0bWlyM2JKM3BnTTZsUXRQbTEyb2VuNjUtOEZ6WjlveTIwU3FEMEJOS1dZ?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump vetoes amendment to infrastructure bill as Democrats ready to control Congress - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaTBmaUxLdVItaXd1YVpCRGRNTjlIWWlVREpIeTFkMk9LMXhMTlU0bTh4ZXpQcTlzN3ZLaWd4Z1lXMGFINmg1VjV4aUxodVpMTXNqN0ZrbXhsc1hOM0YzZldDQVhNaUFKcHY4OHpQNkpGdjA4V3VPdS1YTkpXQmg4c2R5R0E1YzhIRlhLRlpkVVhkZ0tla0dacWRUb1RTd1VPR3BKVjdmeWhET3gtZzY0NHJsSkdxMUhVb3FjbG95TlBReXhFenhn?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "New Mexico Epstein report exposes missed chances to investigate abuse - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMnVibmVBVmVBZnNXSGtHUGpKaEM1N24tWm5PejZFRm1mMzM2TUlMZ0hXaDZ4TV9OUjZFX0NsRDdlYnI4TVd1dmpydU8wb0V4eG5oWHVrdG9kQUpud2N5NlJOTEZKei1TaHpUT1d0WlFGUXVXMURfd1k4RXNuX0c4c3kxOFdnS3dRVTdPSWtVTFRkd0ozS3NoQWprVm9YanJkNzFqWXQydkpnUWxWRWNiNVVrZGR5OTY0R0tV?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": "Mexico"
+  },
+  {
+   "title": "Survivors of Swiss New Year bar fire struggle to heal one year on - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "23 dead, more than two dozen injured in Turkey bus accident - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTDhrd2JMY2NWeFFZRUstUkF1c0dLN0ZLVVdReE13c2gtV2J0d2FORTZqV3o3VVlkYVREdnE3MnRQRUVkTUx3V2xPUDcxMEdoeHJ0Vk5vMGtvSXRZVm9oclJPTlNkUXROSE9xbWhPNDJZWGdRam5MbVY3T0ppcERJNzVWR3lWeXFaNDM4WWhBMTE1dl9udVJyb0NxQVl4Zw?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Small boat migrant arrivals in UK fall to six-year low, government says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmQ2UzVrYXc2bU1iM1V3M0lKU0xsZnZ0NExLTjJIWnFIa284UVluNWp6X09zYkQxa1FGYTlVVWx0TkQ3Tm83UlhNZUVzZXdEQmd1N01IS3I5bHdPMjRDLXF5czlvMVBDaFJoUFQtQ0tFTEs5dVBwSE9iR1J1cjdsSkhrMWxGeHJuOWozR3ZEamZicV9yalBNZFh4SGRENjJYQ2plWG5aUVUwdw?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Francia - EFE - Agencia de noticias",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tRVVJYld2TWE3WkxWd0VDT0VoVjlxWXhQN1NMTFN2UjM2QjExcksxUDI5MjMxZ1BFeW9xem5LTVQ4WGhtTGJ6VjczOWhJRkdDVWl6elZHZnp5Ylh4LWFN?oc=5",
+   "source": "EFE",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Americas",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Qué aprendí sobre \"la emoción más incomprendida\" al analizar 26.000 cosas de las que se arrepienten las personas",
+   "url": "https://www.bbc.com/mundo/articles/cqglrrzlr839o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Por qué Corea del Sur pasó de ser un país \"exportador de bebés\" a cerrar el año sin autorizar ninguna adopción internacional",
+   "url": "https://www.bbc.com/mundo/articles/cx4gg2l635zvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Cómo funciona la química que da color a los fuegos artificiales",
+   "url": "https://www.bbc.com/mundo/articles/c6gmm8ve32r8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Escucha BBC Mundo | Los consejos de una neurocientífica para \"deshabituar\" el cerebro y evitar situaciones dañinas",
+   "url": "https://www.bbc.com/mundo/watch/cr5yyjyd31w3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
+   "url": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
+   "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
+   "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’",
+   "url": "https://www.theguardian.com/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "Cuban president vows never to surrender as US urges Americans to consider leaving island",
+   "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Cuba, un ejército con armas soviéticas y envejecidas frente al de Estados Unidos, el gran coloso militar",
+   "url": "https://elpais.com/america/2026-12-31/cuba-un-ejercito-con-armas-sovieticas-y-envejecidas-frente-al-de-estados-unidos-el-gran-coloso-militar.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+   "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Diez cubanos, diez miradas sobre el ataque: “¿Entran los Estados Unidos o continúan los dictadores en el poder?”",
+   "url": "https://elpais.com/us/2026-12-31/diez-cubanos-diez-miradas-sobre-el-ataque-entran-los-estados-unidos-o-continuan-los-dictadores-en-el-poder.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Estados Unidos impone aranceles del 15% al cobre y sacude el mercado mundial del metal",
+   "url": "https://elpais.com/economia/2026-12-31/trump-impone-aranceles-del-15-al-cobre-y-sacude-el-mercado-mundial-del-metal.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Jenniffer González Colón, gobernadora de Puerto Rico: “Trump acaba de darle una luz de esperanza grande al pueblo cubano”",
+   "url": "https://elpais.com/us/2026-12-31/jenniffer-gonzalez-colon-gobernadora-de-puerto-rico-trump-acaba-de-darle-una-luz-de-esperanza-grande-al-pueblo-cubano.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La guerra contra el ELN da una entrada a De la Espriella para apoyar una intervención de Washington en Cuba",
+   "url": "https://elpais.com/america-colombia/2026-12-31/la-guerra-contra-el-eln-da-una-entrada-a-de-la-espriella-para-apoyar-una-intervencion-de-washington-en-cuba.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "Cuba, un pueblo en lucha por sobrevivir",
+   "url": "https://elpais.com/internacional/2026-12-31/cuba-un-pueblo-en-lucha-por-sobrevivir.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "La agresión de Trump contra Cuba",
+   "url": "https://elpais.com/america-colombia/2026-12-31/la-agresion-de-trump-contra-cuba.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "América Latina y Estados Unidos: más allá de la indiferencia y la intervención",
+   "url": "https://elpais.com/america/2026-12-31/america-latina-y-estados-unidos-mas-alla-de-la-indiferencia-y-la-intervencion.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Seis lecciones de 2026 para afrontar un peligroso 2027",
+   "url": "https://elpais.com/internacional/2026-12-31/seis-lecciones-de-2026-para-afrontar-un-peligroso-2027.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Veronica Raimo, escritora: “Siempre he percibido cierta violencia en el hecho de tener que decir la verdad”",
+   "url": "https://elpais.com/babelia/2026-12-31/veronica-raimo-escritora-siempre-he-percibido-cierta-violencia-en-el-hecho-de-tener-que-decir-la-verdad.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La compleja desextinción de especies",
+   "url": "https://elpais.com/eps/2026-12-31/la-compleja-desextincion-de-especies.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Así se convirtió la perrita Maya en un meme global: “Vivimos algo único”",
+   "url": "https://elpais.com/tecnologia/2026-12-31/asi-se-convirtio-la-perrita-maya-en-un-meme-global-vivimos-algo-unico.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Aviones híbridos, microbios útiles y compañeros robots: lo que podría traer 2027",
+   "url": "https://elpais.com/ciencia/2026-12-31/aviones-hibridos-microbios-utiles-y-companeros-robots-lo-que-podria-traer-2027.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Irán advierte a Trump de que está “más preparado que nunca” para la guerra",
+   "url": "https://elpais.com/internacional/2026-12-31/iran-advierte-a-trump-de-que-esta-mas-preparado-que-nunca-para-la-guerra.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Anuario de la corrupción mexicana: Narcopolítica, contrabando de combustible y contratistas favoritos en el INE",
+   "url": "https://elpais.com/mexico/2026-12-31/anuario-de-la-corrupcion-mexicana-narcopolitica-contrabando-de-combustible-y-contratistas-favoritos-en-el-ine.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Medio millón de dólares para ser ciudadano argentino",
+   "url": "https://elpais.com/argentina/2026-12-31/medio-millon-de-dolares-para-ser-ciudadano-argentino.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "2026 cierra con un calentamiento récord mientras se diluye la lucha climática internacional",
+   "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-31/2026-cierra-con-un-calentamiento-record-mientras-se-diluye-la-lucha-climatica-internacional.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Perú obliga a jubilarse a la arqueóloga que sacó a la luz la civilización más antigua de América",
+   "url": "https://elpais.com/america/2026-12-31/peru-obliga-a-jubilarse-a-la-arqueologa-que-saco-a-la-luz-la-civilizacion-mas-antigua-de-america.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Peru"
+  },
+  {
+   "title": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+   "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+   "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Sanda Ojiambo: “Un empleo debería ser una vía para salir de la pobreza, no la garantía de seguir atrapado en ella”",
+   "url": "https://elpais.com/america-futura/2026-12-31/sanda-ojiambo-un-empleo-deberia-ser-una-via-para-salir-de-la-pobreza-no-la-garantia-de-seguir-atrapado-en-ella.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Al menos 65 muertos en una avalancha de nieve en Cachemira",
+   "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La primera ministra de Japón alerta de mensajes “fraudulentos” mandados en su nombre a gobiernos extranjeros",
+   "url": "https://elpais.com/internacional/2026-12-31/la-primera-ministra-de-japon-alerta-de-mensajes-fraudulentos-mandados-en-su-nombre-a-gobiernos-extranjeros.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Masako Wada, superviviente de Nagasaki: “El riesgo nuclear está aumentando y es algo que debemos detener”",
+   "url": "https://elpais.com/podcasts/hoy-en-el-pais/2026-12-30/masako-wada-superviviente-de-nagasaki-el-riesgo-nuclear-esta-aumentando-y-es-algo-que-debemos-detener.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Camboya detiene a un ciudadano norcoreano acusado de robar 1.100 millones en criptomonedas",
+   "url": "https://elpais.com/internacional/2026-12-31/camboya-detiene-a-un-ciudadano-norcoreano-acusado-de-robar-1100-millones-en-criptomonedas.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La investigación del incendio de Crans-Montana: un bar que se convirtió en una trampa mortal",
+   "url": "https://elpais.com/internacional/2026-12-31/la-investigacion-del-incendio-de-crans-montana-un-bar-que-se-convirtio-en-una-trampa-mortal.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Embarazadas en Nigeria, el país con la mortalidad materna más alta: “Hay días que no acudo al médico porque no tengo dinero”",
+   "url": "https://elpais.com/planeta-futuro/salud-materno-infantil/2026-12-31/embarazadas-en-nigeria-el-pais-con-la-mortalidad-materna-mas-alta-hay-dias-que-no-acudo-al-medico-porque-no-tengo-dinero.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Un cámara de Al Jazeera muere en un ataque con dron en el este de Sudán",
+   "url": "https://elpais.com/internacional/2026-12-31/un-camara-de-al-jazeera-muere-en-un-ataque-con-dron-en-el-este-de-sudan.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Si quiere sacar brillo a sus ahorros, mire lo que hacen los maoríes en Nueva Zelanda: “Hemos pasado de gestionar cada uno su dinero a una empresa multimillonaria”",
+   "url": "https://elpais.com/economia/negocios/2026-12-31/si-quiere-sacar-brillo-a-sus-ahorros-mire-lo-que-hacen-los-maories-en-nueva-zelanda-hemos-pasado-de-gestionar-cada-uno-su-dinero-a-una-empresa-multimillonaria.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "El Ibex cierra con una subida del 12,8% un año marcado por la crisis petrolera, la inflación y las dudas en la IA",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-31/petroleo-inflacion-y-dudas-en-la-ia-las-bolsas-sortean-un-campo-de-minas-para-cerrar-2026-en-positivo.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "El hecho más importante de 2026 es la crisis del sistema internacional",
+   "url": "https://elpais.com/america/2026-12-31/el-hecho-mas-importante-de-2026-es-la-crisis-del-sistema-internacional.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Hora de que América Latina deje de morderse la cola",
+   "url": "https://elpais.com/america/2026-12-31/hora-de-que-america-latina-deje-de-morderse-la-cola.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "El Roto: engaño nuevo",
+   "url": "https://elpais.com/opinion/2026-12-31/el-roto-engano-nuevo.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "“¡Recordad el ‘Maine’!”: la vieja tradición de empezar guerras con débiles excusas",
+   "url": "https://elpais.com/opinion/2026-12-31/recordad-el-maine-la-vieja-tradicion-de-empezar-guerras-con-debiles-excusas.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Mi primer vestido de Nochevieja",
+   "url": "https://elpais.com/opinion/2026-12-31/mi-primer-vestido-de-nochevieja.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Mira cómo mejoran mi vida las “gafas de pervertido”",
+   "url": "https://elpais.com/opinion/2026-12-31/mira-como-mejoran-mi-vida-las-gafas-de-pervertido.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "China permite el estreno de ‘Dune: Parte tres’ pese a las críticas",
+   "url": "https://elpais.com/cultura/2026-12-31/china-permite-el-estreno-de-dune-parte-tres-pese-a-las-criticas.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Las hermanas Raluy, el eslabón femenino de una saga circense de seis generaciones: “Las fronteras son enemigas del circo”",
+   "url": "https://elpais.com/cultura/2026-12-31/las-hermanas-raluy-el-eslabon-femenino-de-una-saga-circense-de-seis-generaciones-las-fronteras-son-enemigas-del-circo.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Aventura en la Guyana salvaje: siguiendo el espíritu de los grandes viajes de exploración",
+   "url": "https://elpais.com/elviajero/lonely-planet/2026-12-31/aventura-en-la-guyana-salvaje-siguiendo-el-espiritu-de-los-grandes-viajes-de-exploracion.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": "Guyana"
+  },
+  {
+   "title": "El negocio (millonario) del sueño: cómo nos han convencido para pagar por dispositivos que controlan el descanso, cuando las alternativas más efectivas son gratis",
+   "url": "https://elpais.com/estilo-de-vida/2026-12-31/el-negocio-del-sueno-por-que-es-mejor-cambiar-de-habitos-para-favorecerlo-antes-que-tratar-de-controlarlo-con-el-uso-de-tecnologia.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Propósitos para un 2027 en el que seamos capaces de ver la escala de grises",
+   "url": "https://elpais.com/videos/notas-de-voz-en-la-terraza/2026-12-31/propositos-para-un-2027-en-el-que-seamos-capaces-de-ver-la-escala-de-grises.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La erección nocturna femenina, esa gran desconocida que se mide con un dispositivo creado en 1975",
+   "url": "https://elpais.com/smoda/placeres/2026-12-31/la-ereccion-nocturna-femenina-esa-gran-desconocida-que-se-mide-con-un-dispositivo-creado-en-1975.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Tres cócteles fáciles con poco alcohol para celebrar Nochevieja sin derrapar",
+   "url": "https://elpais.com/gastronomia/el-comidista/2026-12-31/tres-cocteles-faciles-con-poco-alcohol-para-celebrar-nochevieja-sin-derrapar.html",
+   "source": "El País América",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "'La Universidad Nacional se respeta': Presidente De La Espriella habla sobre ingreso irregular de personas al campus y su desalojo por la UNDMO",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/la-universidad-nacional-se-respeta-presidente-de-la-espriella-habla-sobre-ingreso-irregular-de-personas-al-campus-y-su-desalojo-por-la-undmo-3612958",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Presidente De La Espriella ordenó no ejecutar convenio para adquirir sistema antidrones para su seguridad: 'Primero nuestros soldados y policías'",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-ordeno-no-ejecutar-el-convenio-de-antidrones-para-su-seguridad-primero-la-de-nuestros-soldados-y-policias-3612908",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "'La posición en Naciones Unidas ha sido coherente': Excanciller Julio Londoño destaca estrategia de Colombia frente a acción de EE. UU. en Cuba",
+   "url": "https://www.eltiempo.com/politica/gobierno/la-posicion-en-naciones-unidas-ha-sido-coherente-excanciller-julio-londono-destaca-estrategia-de-colombia-frente-a-accion-de-ee-uu-en-cuba-3612748",
+   "source": "El Tiempo Colombia",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Intervencionismo y violación de la soberanía en Cuba",
+   "url": "https://www.lasillavacia.com/red-de-expertos/intervencionismo-y-violacion-de-la-soberania-en-cuba/",
+   "source": "La Silla Vacía",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "La polla del poder en 2027: haga su pronóstico",
+   "url": "https://www.lasillavacia.com/silla-nacional/la-polla-del-poder-en-2027-haga-su-pronostico/",
+   "source": "La Silla Vacía",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Así va la cacería contra Silvana Guerrero, la mujer más buscada de Colombia - Revista Semana",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd2R3akJfLTQ4ejVSM09ZRERsamtTRm16UF9pLU1hZDhQX2E4TjYzampFSFA5RnB2d3J6Tm9yclk3QUY2UTh4Nk9EYXE2NGVwdTV0VzBDVXVRRW1JX0tqeUNaOXpVb05Ua2hfdENsOU90QS00VWhDNkNSVFJJbUpIMFhaRUJjRExZS2xuQ1BUbHoyZFN3V0RfUXNKdlQwUlRSQ05Jc0FhOG5MX0VacG81ZjNLSkNWV1RsbTB6NUp3?oc=5",
+   "source": "Semana Colombia",
+   "date": "2026-12-31",
+   "country": "Colombia"
+  },
+  {
+   "title": "Fuerzas federales detienen en Mazatlán, Sinaloa, a Pedro Arturo “N”, presunto jefe regional de “Los Chapos”",
+   "url": "https://zetatijuana.com/2026/12/fuerzas-federales-detienen-en-mazatlan-sinaloa-a-pedro-arturo-n-presunto-jefe-regional-de-los-chapos/?utm_source=rss&utm_medium=rss&utm_campaign=fuerzas-federales-detienen-en-mazatlan-sinaloa-a-pedro-arturo-n-presunto-jefe-regional-de-los-chapos",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "El fenómeno de la especulación y dolarización de las rentas en Tijuana",
+   "url": "https://zetatijuana.com/2026/12/el-fenomeno-de-la-especulacion-y-dolarizacion-de-las-rentas-en-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=el-fenomeno-de-la-especulacion-y-dolarizacion-de-las-rentas-en-tijuana",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "21 empresarios asesinados en el año: Podcast.",
+   "url": "https://zetatijuana.com/2026/12/21-empresarios-asesinados-en-el-ano-podcast/?utm_source=rss&utm_medium=rss&utm_campaign=21-empresarios-asesinados-en-el-ano-podcast",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Solicita licencia la diputada Michel Tejeda tras ser nombrada dirigente estatal de Morena",
+   "url": "https://zetatijuana.com/2026/12/solicita-licencia-la-diputada-michel-tejeda-tras-ser-nombrada-dirigente-estatal-de-morena/?utm_source=rss&utm_medium=rss&utm_campaign=solicita-licencia-la-diputada-michel-tejeda-tras-ser-nombrada-dirigente-estatal-de-morena",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Encapuchados irrumpen en vivienda y asesinan a un hombre en colonia Planicie",
+   "url": "https://zetatijuana.com/2026/12/encapuchados-irrumpen-en-vivienda-y-asesinan-a-un-hombre-en-colonia-planicie/?utm_source=rss&utm_medium=rss&utm_campaign=encapuchados-irrumpen-en-vivienda-y-asesinan-a-un-hombre-en-colonia-planicie",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Arrecia la violencia en Tecate; una semana de homicidios",
+   "url": "https://zetatijuana.com/2026/12/arrecia-la-violencia-en-tecate-una-semana-de-homicidios/?utm_source=rss&utm_medium=rss&utm_campaign=arrecia-la-violencia-en-tecate-una-semana-de-homicidios",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Elevarán barda del desarenador Aguaje de la Tuna 1 para prevenir desbordamientos en Tijuana",
+   "url": "https://zetatijuana.com/2026/12/elevaran-barda-del-desarenador-aguaje-de-la-tuna-1-para-prevenir-desbordamientos-en-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=elevaran-barda-del-desarenador-aguaje-de-la-tuna-1-para-prevenir-desbordamientos-en-tijuana",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Ante pronóstico climático, habilitarán rutas de transporte auxiliar en Rosarito",
+   "url": "https://zetatijuana.com/2026/12/ante-pronostico-climatico-habilitaran-rutas-de-transporte-auxiliar-en-rosarito/?utm_source=rss&utm_medium=rss&utm_campaign=ante-pronostico-climatico-habilitaran-rutas-de-transporte-auxiliar-en-rosarito",
+   "source": "Zeta Tijuana",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Policías Metropolitanos: confundidos y sin trabajo siete meses después de una libertad a medias",
+   "url": "https://runrun.es/noticias/628812/policias-metropolitanos-confundidos-y-sin-trabajo-siete-meses-despues-de-una-libertad-a-medias/",
+   "source": "Runrun.es",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Clippve | 2027 comenzará con presos políticos y sin un TSJ independiente",
+   "url": "https://runrun.es/noticias/628814/clippve-2027-comenzara-con-presos-politicos-y-sin-un-tsj-independiente/",
+   "source": "Runrun.es",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
+   "url": "https://efectococuyo.com/internacionales/por-que-a-trump-le-sera-dificil-replicar-en-cuba-el-modelo-de-venezuela/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Elena Rose hace historia al convertirse en la primera cantante venezolana en presentarse en vivo en Good Morning America",
+   "url": "https://www.elnacional.com/2026/12/elena-rose-hace-historia-al-convertirse-en-la-primera-cantante-venezolana-en-presentarse-en-vivo-en-good-morning-america/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "El hombre más rico de Asia apuesta por el desarrollar un yacimiento petrolífero en Venezuela de  7.500 millones de dólares",
+   "url": "https://www.elnacional.com/2026/12/el-hombre-mas-rico-de-asia-apuesta-por-el-desarrollar-un-yacimiento-petrolifero-en-venezuela-de-7-500-millones-de-dolares/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": "Venezuela"
+  },
+  {
+   "title": "António Guterres deja la ONU sin sucesor permanente tras una década marcada por crisis globales",
+   "url": "https://www.elnacional.com/2026/12/antonio-guterres-deja-la-onu-sin-sucesor-permanente-tras-una-decada-marcada-por-crisis-globales/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Tamara Sujú exigió respuestas por siete casos de desaparición forzosa que siguen sin esclarecerse por parte del Estado",
+   "url": "https://www.elnacional.com/2026/12/tamara-suju-denuncio-que-aun-quedan-desaparecidos-sin-respuesta-del-estado-antes-de-finalizar-el-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "EE UU recomendó a sus ciudadanos abandonar Cuba en una nueva alerta de seguridad",
+   "url": "https://www.elnacional.com/2026/12/estados-unidos-recomendo-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "Padre Alfredo Infante llama a reinstitucionalizar Venezuela tras los hitos políticos y sísmicos de 2026",
+   "url": "https://www.elnacional.com/2026/12/padre-alfredo-infante-llama-a-reinstitucionalizar-venezuela-tras-los-hitos-politicos-y-sismicos-de-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Cerveceros de Milwaukee: dominio total con bajo presupuesto",
+   "url": "https://www.elnacional.com/2026/12/cerveceros-de-milwaukee-dominio-total-con-bajo-presupuesto/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "La CIA concluye que drones cubanos no podían alcanzar territorio de EE UU, según medios",
+   "url": "https://www.elnacional.com/2026/12/la-cia-concluye-que-drones-cubanos-no-podian-alcanzar-territorio-de-ee-uu-segun-medios/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Israel creará un gabinete ministerial contra el crimen organizado en las ciudades árabes",
+   "url": "https://www.elnacional.com/2026/12/israel-creara-un-gabinete-ministerial-contra-el-crimen-organizado-en-las-ciudades-arabes/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Muere a los 25 años Diógenes, arquero del Santos de Brasil, en un accidente de lancha junto a su madre y su hijo de 11 meses",
+   "url": "https://www.elnacional.com/2026/12/muere-a-los-25-anos-diogenes-arquero-del-santos-de-brasil-en-un-accidente-de-lancha-junto-a-su-madre-y-su-hijo-de-11-meses/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": "Brazil"
+  },
+  {
+   "title": "La falsa equivalencia del ataque de EE UU en Cuba con el 3E",
+   "url": "https://www.elnacional.com/2026/12/la-falsa-equivalencia-del-ataque-de-ee-uu-en-cuba-con-el-3e/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": "Cuba"
+  },
+  {
+   "title": "Tormenta en California pospone el Desfile de las Rosas y fuerza evacuaciones en Los Ángeles",
+   "url": "https://www.elnacional.com/2026/12/tormenta-california-pospone-desfile-de-las-rosas-evacuaciones/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Trump evalúa en Mar-a-Lago opciones militares contra Irán para forzar un retorno a la mesa negociadora",
+   "url": "https://www.elnacional.com/2026/12/trump-evalua-opciones-militares-contra-iran-mar-a-lago/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Denuncian control del ELN y destrucción de antenas Starlink en comunidades ye'kwana del Alto Orinoco",
+   "url": "https://www.elnacional.com/2026/12/denuncian-eln-destruccion-starlink-comunidades-yekwana-alto-orinoco/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Lula prioriza indicados do Sudeste e terá ministro mais novo e ministra mais velha dos 4 governos",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-prioriza-indicados-do-sudeste-e-tera-ministro-mais-novo-e-ministra-mais-velha-dos-4-governos.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Esquerda comemora decisão de Moraes de manter pena de Bolsonaro; Nikolas diz que insistirá na anistia",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esquerda-comemora-decisao-de-moraes-de-manter-pena-de-bolsonaro-nikolas-diz-que-insistira-na-anistia.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Prefeito do Piauí diz que Fonteles dará 'um show' e que não há revolta com saída dele do governo",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeito-do-piaui-diz-que-fonteles-dara-um-show-e-que-nao-ha-revolta-com-saida-dele-do-governo.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Marina rebate Lula após ficar fora do governo e nega estar cansada",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/marina-rebate-lula-apos-ficar-fora-do-novo-governo-e-nega-estar-cansada.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Marina só teve certeza de que ficaria de fora do governo após anúncio e nega a aliados que esteja cansada",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-so-teve-certeza-de-que-ficaria-de-fora-do-governo-apos-anuncio-e-nega-a-aliados-que-esteja-cansada.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Especialistas veem coerência em decisão de Moraes sobre Bolsonaro, mas há críticas à interpretação da lei",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-de-moraes-sobre-pena-de-bolsonaro-e-coerente-com-posicoes-anteriores-dizem-especialistas.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "Lula amplia número de ministérios, mas reduz presença de mulheres no quarto mandato",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
+  {
+   "title": "De fora do Lula 4, dirigentes do PSOL e Rede dizem que relação com o governo pode ficar desgastada",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/de-fora-do-lula-4-dirigentes-do-psol-e-rede-dizem-que-relacao-com-o-governo-pode-ficar-desgastada.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-31",
+   "country": null
+  },
   {
    "title": "GameChangers 2026: Criminal Groups Stay a Step Ahead in Latin America’s Drone War",
    "url": "https://insightcrime.org/news/gamechangers-2026-criminal-groups-drone-war/",
@@ -11,51 +774,128 @@
    "country": null
   },
   {
-   "title": "Asia’s Military Modernisation: A Special Series",
-   "url": "https://www.crisisgroup.org/sco/asia-pacific/china-united-states/asias-military-modernisation-special-series",
-   "source": "Crisis Group",
+   "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
+   "source": "Reuters LatAm",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "EXCLUSIVE: Trump saw Israeli intelligence suggesting Cuba threat, sources say - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
+   "title": "Catch up on the AP’s coverage of the US airstrikes on Cuba - AP News",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbV9SdkxaZlBfeG5yZEdpRUgxVjNtMTBfa3BMZ0JsSDdLd2V3V2hYbzl3SkZpUUg4dkwtM1hYVmpmX0gwQUV4UFdkUkEwY2h4Y2hCSFNNRUV3V0tXOEIyd2lBSVVLZXRORC1BWGZsYkxOcXRSTmNKc2FfV0xUMVREVUlJRm1taE00RFBlNQ?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins - AP News",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "The top photos of the day by AP’s photojournalists - AP News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbGo2aHR6Wnl3TlZ0S0hvSjNaai02YjNGekdZeTVVa291OFZPZVA5c1JRSkh1TWJzV2t6bTM3VHRxOFRIVGtjYWJHcGRQOWNlVG1BRHBpV2YtYmk2aHlGVDNpTGdBMnQtTllkWkRidDFLN25PV3pQUW9HeDNGNGRqM0RZSFZuR19aNEFNVzlGNzhmc09MQ1pjTTMxNUlfa3doUzM5bQ?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Kim Jong Un calls the US attack on Cuba a ‘tyrannical and outrageous’ use of force - AP News",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWFlHNGQzM0txV1Y5UHdya1NpY1FxVUNnR1pWYVM3RS15dUFUOEVLVjZPVEFWTTJZSTNNRlN5QXdGbkpVSzBpQUxOb0V6M3A4aEhSSlFidEpuNW54M2w0YnpZUUZudVFRT3R4VGRUV0RvWHF1Vy0xVER0dHFBTDhpQUgteEZaVEJsei1vd1FfU3VjV0pWc3hzdTZkcW10TjhwdGprUFQ3cEdfWWdkNzlDbHRrTlFtZDJJVWpEejJuY1h2ajdFRFJfSnMxRWw0UVZSVGw3V2ZGWmFFOXNlLWFxbHI5V1U?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Brazil's Lula taps Jorge Viana as environment minister, snubbing calls to bring back Marina Silva - AP News",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb2dlMGwySUdGZnBrMVFXTDJ6djZwaDBoQXBYSnNFMlp3ZS1qZmRXYkJrLVZMZlZYakxGUGJfN0xEWDFtMWw2cWpoVjVUR1Q1V2RKa3VvaWVyWlJiZHRhOXRCcndlQzItWEVHbHgwUzJtX3B6Q2ZNM19JUHFQQl9mb1FoczJwWWZ5Rng2OHBvakFWT2h3RXNybUNmbmlKU1JIaGwyVnRCaFJQNXZpWEgwZ3ZtU0dZcEZwNXRSTllBaVZCUU1NcHc?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": "Brazil"
+  },
+  {
+   "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
    "date": "2026-12-30",
    "country": "Cuba"
   },
   {
-   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Over 100 international law experts say US attack on Cuba was 'manifestly unlawful' - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMHVNU3hrelRXS1RfWXFBOWF4UWtQaXZKVllYWkxWbkt5aGlnYXRZSVRsSkdXS0ZETHplMUlwaWRiWmlDbnlKZkExSUFHWE00QW54YWY2WngwOHY0U1lHV1FxU194UDdvUDhNUkdFLUtUMEZCd050SktxZG1hMTJybUtxUlUxUFlzVWVvbHJ1M3M1MmoweDd4bVFZUDh2UHdPbmFHbC0zcFo5U214TEU4c1BWUnpSRFUyYWUtWVAzVS1jRTJ5UjRZ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+   "title": "Most of Kyiv without electricity after Russian strikes, officials say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSWJ1T3pTRkt0V0N3YVIxZGthcVdTa2JSLThNY09JV2lHS0ZuUGZ0LVU4XzBmcEZvNUs1Vmdlb0hUeVBGMG9XQ1Jpd0pjRU1ud3B1YUdqdmRMXzZBT2hQWmVYVGFFRGtOdjA3SVpmSktLTy1CdzBLMW8zSmhRblBMbHJBSWNTS2FBV0Z1aWJoMWN0M1pJejRxQ2lNWUdXaEM2SEtUM2lvNXV0Vkk?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "Democratic lawmakers say Israel should release Palestinian US citizen Hatem Mohtaseb - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTG5UUDdXQ2hLUUowSzF3WjA4bXgwMEZqcVVZR21FSFYzS25kZ2pFYlhtV1ljYjVLYVJCN3JlSDRGS3JSM0pnYVNvY3R5ZENVZzdpQkVockE0dHVzVzRVSW1tancycjd5bV9fN0NQY0Rqd0xNUHM4cW5xVjFoWlNOV2lPM2dFWUlfay1WTTktSVBrUmJRVTdudnprM3JEcTE5eE9kOEw3aUVQNHBSTVk5RE5aRWdvcUdaX0tBOA?oc=5",
+   "title": "Russia launches around 55 missiles and 350 drones at Ukraine, Zelenskiy says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcVRUSWtRWlhMWC1YalBocmZmTll4UEY1NUlFTU02S1FXTThGLW96aWtubXphZkEtM3BZM19XYm9SbjhZd05hZkVYSWl2N1dfT3FWOVE5bGc5WXp6TkV0a1pZbGI2aDNMUmNuVHpZMFNfd1pFZnQ4UE5fNUlwSFhwUV9sSVFLNUlBTWk3MnpzbHpyd2kzcWw1dEt1VVN1d0wza2lGTnVEM3VqRF9DYjBF?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "PODCAST: Cuba, Israeli intelligence and a holy Chow - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdFlfMjV1MWFzS09CbUFtQnZWT2FxTm1LcW8zN3pBalg2NmpiOVpMOHExNDdYUHZFWHhjbXN2dWZXY2M5TXFjRXdnZlVUSnptdUQtUGZtZEo4NlprNklBUU1tdzdRMkZLU0M2N3FvSGlRSzM0N1I5MVptY2laWEZNVnU2QlVidUU?oc=5",
+   "title": "Turkey says its Russian S-400 defence systems have left the country - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM1VoRVRwMmNGX0U4ZVhSTy1YelUzcUN0ajN6WndZemNvWEdLQzdlU1g5anlMOEVmSjItRDRlTDVXTzZ0dHhnR1A0OFAxWDRjaVJqRGdmelQwWnI0RFJ3eUFNR0RFdm8zQWt5VzlOQm1fX3hTSVBIeU4zbGYxb3cyMzE3Qm5XNVFkWjRySFJoTU1iLTR3MmwtS1JDUHUzQWNVRk9RT2lLVUw3Yy16NV9kcmhYbENKZ1lD?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Iraq says progress made at prime minister's crisis talks with Iran-backed militia - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTTRQMkQ5ZTlfLWNEbDctMENxRXNZbFlaR0tydFVOTE1qNVNiMUxqVmxJYzdsZGp3OWw4UzN5c3Fxd0djOUhKdzI0dmlhOGVhTDhuaFhzZHdlOEdKNEJnbDJnejIxV3N2QnVRbEZuYXFSRFZzcGM3Q21tVEtqVzhwNkxqTlhXbEZ5YS1rME90dWhkU25WWk9OUTlBQVlkbFdOaHBQckZFYWQxeDVwNEsteGg0VlFtb1B1ZU8wSzl3THRjeHZ3RHp1N0R6OA?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Rescuers end search after suspected intentional blast kills 8 in German flats - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSGh4MExMVGpCZDJQdUY1QWJUek5JRzFEaHl5elJqbmotSm00V0lBejJTcHpXeXhfa1R3aXg0TWRUQmhoUmlWeC1saHdkelpCaEFvbGF0QWNqOXY1cWJFZ1RIdHlCM2FPMFJZMHQ1UDJyUzRwN19DcTdaYWFnVndtbW95ZzRfaVFmSjVESDdxVWg3TzdnYXVLS0Q3eGFhUQ?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Ukrainian prisoner of war proposes to girlfriend on camera after release - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjFndF9DcGZpNXBVNk9tRFF4cE1zaUM4VXVHVnJ2dmUzTDExOWdhcFBrbElxYnZmQ3ZjRG5jWnRWV1J2ci11NFlZQWl3aEp2SlRRXy1lT3gxQkM0RlZnUjE2a280ZF94dU9yVHhZMUt1THdIdG90Q0ZUS2RCQ0NOZmV6T1NNTkJQeV9NaDJwQjRidXRnanRJWkdZTzBJYjVvUFY0Qi1WV1I?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "German prosecutors intensify probe into suspected Russia-led arson plot - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeHdOMTJnQ204bEt5WTc0XzRGUXRoaV93NjBOckMtMGlwcFcxOTFJWmw1c3lpSjRkejRCamloa3FiRkZ1MzhJbDdwUkZRZWNGZEdTOUZjcldFNkY2WGNWX1dDblYxQTZORE9WVkJJRDFvTDBHSEpZSzJwSW5oRXgtWm9VVlRwblVFSVNFOEM0X2VQZF85cVpDWE5qWFcwaE1KQml1ZjUyYVJ5ejZsckxERGIyaXFEQmxyY05fMlNVSi1DLWxzZVo2WnU4MHBaOW8?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Pope accepts resignation of Spanish cardinal accused of sexual misconduct - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczh2NGhRaURuMThrQzkwWThaTU50Qjc4eGwxR1BZeEotSDFSTUVBLXBIMWZxUlF6ajJzdmRHV2JjY3F6NGVxOFBpZzdZRmJmZ1ZOVS1JRXpvVm9GUmhEc2ZaU3prQkxYVXM1UXlLd1hhSHpiUGthX0FxMjRFb1FKVjQ4OGo2bzkyOFRIdEFpUjJZRXk4cVNaWVh0Yng0UWxubFFfYXdiZHgzclYtWUE?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "More than 25 feared dead after Mediterranean migrant shipwreck, charity says - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHg5N3ZoYXVVOS10cm5zR2hxWnBXZzVtR3I1X0ZMSjlvcThoeFVhVHRNT3VEVGJCWUFuOWtCZzVKR2Z6eWdBRUxPMFpRMnA2czhBZ1RKTVpjYTcxckVCdGZYdm02LVd0TDk1NWR5NG96UWRGZkZDQ09mNUdFM1c3Ujh2QkFqWFZZUmRibzZEbU9KT1gxaFpDZ0VKYnc0V3NUWHpua1JWeFFjTDhIT2wwZ1BNVXdRcS16?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Kyiv's broken panes make 'Christmas tree of windows that never go dark' - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeWttZ0s2d1NQdDZaZ3lzQWszTHJsRkpFS1V0cnRuV1V0ekZ5d0tFaHdkeHNGUzNYdlQxa0dVTGZqakJrUnF1T3ZxZkhSSEV3anpmS1NqWmNhTXJfa0VZYkNBdHRWbzFXZ20wYXF1cVdKZXZVZGV5TmRVblVjUkpLZ2w0U1VoT2xuQ18tNE41X2NXZ3I0UHZhNGlBSGxWQ0U0TzR2cE8wMkgxZUE?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+   "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Americas",
    "date": "2026-12-30",
    "country": "Cuba"
   },
@@ -76,6 +916,13 @@
   {
    "title": "What reasons are US leaders giving for Cuba strikes?",
    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Americas",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Watch: On the ground in Cuba after US strikes",
+   "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Americas",
    "date": "2026-12-30",
    "country": "Cuba"
@@ -102,11 +949,11 @@
    "country": null
   },
   {
-   "title": "\"La muerte es para todos, pero no para morir de esa manera\": BBC Mundo en San Vicente, una de las localidades de Ecuador más afectadas por el fenómeno de El Niño",
-   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+   "title": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+   "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
    "date": "2026-12-30",
-   "country": "Ecuador"
+   "country": "Bolivia"
   },
   {
    "title": "Babuinos majestuosos y un elefante en duelo: las mejores fotos de naturaleza de 2026",
@@ -116,6 +963,13 @@
    "country": null
   },
   {
+   "title": "\"No estamos dispuestos a rendirnos y arrodillarnos ante el imperio\": el desafío del presidente Díaz-Canel a EE.UU. tras el ataque contra Cuba",
+   "url": "https://www.bbc.com/mundo/articles/c6d99lxgevw9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
    "title": "La ansiedad y los temores de los cubanos ante lo que podría suceder tras los ataques de EE.UU. en La Habana",
    "url": "https://www.bbc.com/mundo/articles/cmwyyd25ljdro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Mundo",
@@ -123,8 +977,64 @@
    "country": null
   },
   {
-   "title": "Cuba’s president vows defiance against Trump administration pressure and casts doubt on US reason for attack – live",
+   "title": "\"El agua llenaba las casas hasta el techo\": la destrucción que deja El Niño en la costa de Ecuador con decenas de muertos y miles de damnificados",
+   "url": "https://www.bbc.com/mundo/articles/cx1llp0peeepo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Mundo",
+   "date": "2026-12-30",
+   "country": "Ecuador"
+  },
+  {
+   "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
    "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+   "url": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+   "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Ordinary Cubans are caught in the ideological crossfire | Letters",
+   "url": "https://www.theguardian.com/world/2026/dec/30/ordinary-cubans-are-caught-in-the-ideological-crossfire",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Trump signals ‘extremely good talks’ between Rubio and unnamed Cuban officials",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/trump-cuba-rubio-talks",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Nicola Jennings on Donald Trump and the attack on Cuba – cartoon",
+   "url": "https://www.theguardian.com/commentisfree/picture/2026/dec/30/nicola-jennings-donald-trump-attack-cuba-cartoon",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "DSA praise of Cuba’s ‘alternative to US capitalism’ draws criticism from some Democrats",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/dsa-statement-cuba-democrats-criticism",
+   "source": "The Guardian LatAm",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
+   "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
    "source": "The Guardian LatAm",
    "date": "2026-12-30",
    "country": "Cuba"
@@ -142,13 +1052,6 @@
    "source": "The Guardian LatAm",
    "date": "2026-12-30",
    "country": null
-  },
-  {
-   "title": "Cuban Americans in Miami optimistic after US attack: ‘A free Cuba will start new businesses’",
-   "url": "https://www.theguardian.com/us-news/2026/dec/30/cuban-americans-miami-military-strike-economy",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-30",
-   "country": "Cuba"
   },
   {
    "title": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
@@ -172,134 +1075,15 @@
    "country": null
   },
   {
-   "title": "Cuba condemns US strikes as illegal aggression over ‘false pretext’ at UN security council – video",
-   "url": "https://www.theguardian.com/world/video/2026/dec/30/cuba-condemns-us-strikes-as-aggression-over-false-pretext-at-un-security-council-video",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "'Trump did his duty' by ordering strike on Cuba, says US ambassador to the UN – video",
-   "url": "https://www.theguardian.com/world/video/2026/dec/29/video-mike-waltz-un-cuba-attack-trump",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
-   "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "El ataque de EE UU a Cuba, en vivo | Díaz-Canel insiste en no rendirse tras el ataque: “No estamos dispuestos a que se nos tilde de cobardes”",
-   "url": "https://elpais.com/america/2026-12-30/el-ataque-de-ee-uu-a-cuba-en-vivo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "“Un ataque dirigido a Washington”: Trump reafirma su autoridad y usa Cuba como órdago a los demócratas",
-   "url": "https://elpais.com/america/2026-12-30/un-ataque-dirigido-a-washington-trump-reafirma-su-autoridad-y-usa-cuba-como-ordago-a-los-democratas.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Roberto Veiga, sobre una propuesta de transición tras el ataque a Cuba: “Hay potencial social suficiente para asumir la reconstrucción”",
-   "url": "https://elpais.com/us/2026-12-30/roberto-veiga-sobre-una-propuesta-de-transicion-tras-el-ataque-a-cuba-hay-potencial-social-suficiente-para-asumir-la-reconstruccion.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "El papa León XIV pide a Estados Unidos y Cuba que inicien un “diálogo constructivo” para evitar una escalada",
-   "url": "https://elpais.com/internacional/2026-12-30/el-papa-leon-xiv-pide-a-estados-unidos-y-cuba-que-inicien-un-dialogo-constructivo-para-evitar-una-escalada.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
-   "url": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
+   "title": "Kering, propietario de Gucci, paga en Bolsa los comentarios despectivos de Luca de Meo sobre los clientes más ricos",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/kering-propietario-de-gucci-cae-en-bolsa-tras-los-comentarios-despectivos-de-luca-de-meo-sobre-los-clientes-mas-ricos.html",
    "source": "El País América",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "Trump necesita una victoria; el régimen cubano, sobrevivir",
-   "url": "https://elpais.com/america/2026-12-30/trump-necesita-una-victoria-el-regimen-cubano-sobrevivir.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Una televisión cubana muestra cómo quedó el interior de uno de los edificios atacados por Estados Unidos",
-   "url": "https://elpais.com/internacional/2026-12-30/una-television-cubana-muestra-como-quedo-el-interior-de-uno-de-los-edificios-atacados-por-estados-unidos.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Las mejores imágenes de 2026 en América",
-   "url": "https://elpais.com/america/2026-12-30/las-mejores-imagenes-de-2026-en-america.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "El mundo no empeora, mejora: 42 buenas noticias para empezar 2027 con optimismo",
-   "url": "https://elpais.com/actualidad/newsletter-kiko-llaneras/2026-12-30/el-mundo-no-empeora-mejora-42-buenas-noticias-para-empezar-2027-con-optimismo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Muere el doctor Óscar Soto Guzmán, médico personal del presidente Salvador Allende",
-   "url": "https://elpais.com/chile/2026-12-30/muere-el-doctor-oscar-soto-guzman-medico-personal-del-presidente-salvador-allende.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Perú estudia cerrar el Museo de la Memoria con un informe que no recomienda cerrarlo",
-   "url": "https://elpais.com/america/2026-12-30/peru-estudia-cerrar-el-museo-de-la-memoria-con-un-informe-que-no-recomienda-cerrarlo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Peru"
-  },
-  {
-   "title": "La vice de Milei critica al Gobierno y abre la puerta a una candidatura en 2027",
-   "url": "https://elpais.com/argentina/2026-12-30/la-vice-de-milei-critica-al-gobierno-y-abre-la-puerta-a-una-candidatura-en-2027.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Una denuncia de la expareja de Cerimedo desde el exilio enfrenta a periodistas con el Gobierno de Paz",
-   "url": "https://elpais.com/america/2026-12-30/una-denuncia-de-la-expareja-de-cerimedo-desde-el-exilio-enfrenta-a-periodistas-con-el-gobierno-de-paz.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Tres periodistas asesinados y un atentado en el cierre del año: las difíciles condiciones para informar en Colombia",
-   "url": "https://elpais.com/america-colombia/2026-12-30/tres-periodistas-asesinados-y-un-atentado-en-el-cierre-del-ano-las-dificiles-condiciones-para-informar-en-colombia.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": "Colombia"
-  },
-  {
-   "title": "Al menos 16 muertos en un intercambio de ataques rusos y ucranios horas antes del inicio de la tregua",
-   "url": "https://elpais.com/internacional/2026-12-30/varios-muertos-en-un-intercambio-de-ataques-rusos-y-ucranios-horas-antes-del-inicio-de-la-tregua.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Karen Miga, madre del genoma humano: “Habrá personas con peor atención sanitaria porque no tendrán acceso a su propia información genética”",
-   "url": "https://elpais.com/ciencia/2026-12-30/karen-miga-madre-del-genoma-humano-habra-personas-con-peor-atencion-sanitaria-porque-no-tendran-acceso-a-su-propia-informacion-genetica.html",
+   "title": "Transmisora Sur llama a licitación pública internacional",
+   "url": "https://elpais.com/chile/branded/2026-12-30/transmisora-sur-llama-a-licitacion-publica-internacional.html",
    "source": "El País América",
    "date": "2026-12-30",
    "country": null
@@ -312,147 +1096,35 @@
    "country": null
   },
   {
-   "title": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
-   "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "La fiscalía de Alemania apunta a un feminicidio como posible causa del derrumbe de un edificio que dejó ocho muertos",
-   "url": "https://elpais.com/internacional/2026-12-30/la-fiscalia-de-alemania-apunta-a-un-feminicidio-como-posible-causa-del-derrumbe-de-un-edificio-que-dejo-ocho-muertos.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Netanyahu se niega a abandonar la residencia destinada al primer ministro Eisenkot",
-   "url": "https://elpais.com/internacional/2026-12-30/netanyahu-se-niega-a-abandonar-la-residencia-destinada-al-primer-ministro-eisenkot.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "El país de la UE que más refugiados ucranios acoge por habitante afronta las tensiones de la integración",
-   "url": "https://elpais.com/internacional/europa/informada/2026-12-30/el-pais-de-la-ue-que-mas-refugiados-ucranios-acoge-por-habitante-afronta-las-tensiones-de-la-integracion.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Los ataques aéreos y con drones ya suponen cuatro de cada diez episodios de violencia política en el mundo",
-   "url": "https://elpais.com/internacional/2026-12-30/los-ataques-aereos-y-con-drones-ya-suponen-cuatro-de-cada-diez-episodios-de-violencia-politica-en-el-mundo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Europa busca retomar la cooperación con las juntas militares del Sahel ante el avance de Rusia y China en África",
-   "url": "https://elpais.com/internacional/2026-12-30/europa-busca-retomar-la-cooperacion-con-las-juntas-militares-del-sahel-ante-el-avance-de-rusia-y-china-en-africa.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Esteban Beltrán, poeta y director de Amnistía Internacional: “El gobierno de PP y Vox puede significar un retroceso en derechos humanos”",
-   "url": "https://elpais.com/espana/2026-12-30/esteban-beltran-poeta-y-director-de-amnistia-internacional-el-gobierno-de-pp-y-vox-puede-significar-un-retroceso-en-derechos-humanos.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "De las briquetas a la energía solar, y ahora la IA: cómo un secador de alimentos combate el desperdicio en Uganda",
-   "url": "https://elpais.com/planeta-futuro/2026-12-30/de-las-briquetas-a-la-energia-solar-y-ahora-la-ia-como-un-secador-de-alimentos-combate-el-desperdicio-en-uganda.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "La crisis de Cuba reabre la incertidumbre sobre Taiwán, gran centro global de fabricación de chips para la IA",
-   "url": "https://elpais.com/economia/2026-12-30/la-crisis-de-cuba-reabre-la-incertidumbre-sobre-taiwan-gran-centro-global-de-fabricacion-de-chips-para-la-ia.html",
+   "title": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+   "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
    "source": "El País América",
    "date": "2026-12-30",
    "country": "Cuba"
   },
   {
-   "title": "El oro defrauda como refugio en un año convulso y se desploma más del 30% desde sus máximos",
-   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-30/el-oro-defrauda-como-refugio-en-un-ano-convulso-y-se-desploma-mas-del-30-desde-sus-maximos.html",
+   "title": "La próxima batalla de Trump es en el Congreso: busca bloquear la resolución de Poderes de Guerra",
+   "url": "https://elpais.com/us/2026-12-30/la-proxima-batalla-de-trump-es-en-el-congreso-busca-bloquear-la-resolucion-de-poderes-de-guerra.html",
    "source": "El País América",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "Goldman Sachs apuesta por vender en 2027 su plataforma logística Newdock por 1.000 millones",
-   "url": "https://cincodias.elpais.com/companias/2026-12-30/goldman-sachs-apuesta-por-vender-en-2027-su-plataforma-logistica-newdock-por-1000-millones.html",
-   "source": "El País América",
+   "title": "Comentarios de ministro Indalecio Dangond sobre presidente de la SAC despiertan fantasmas de choques con la Andi, Fedegán y otros líderes gremiales",
+   "url": "https://www.eltiempo.com/politica/gobierno/comentarios-de-ministro-indalecio-dangond-sobre-presidente-de-la-sac-despiertan-fantasmas-de-choques-con-la-andi-fedegan-y-otros-lideres-gremiales-3612811",
+   "source": "El Tiempo Colombia",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "La vida propia y la utopía ajena",
-   "url": "https://elpais.com/opinion/2026-12-30/la-vida-propia-y-la-utopia-ajena.html",
-   "source": "El País América",
+   "title": "Presidente De La Espriella destaca intervención del embajador Gaona en sesión del Consejo de Seguridad sobre Cuba: ‘mi reconocimiento por la firmeza’",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-de-la-espriella-destaca-intervencion-del-embajador-gaona-en-sesion-del-consejo-de-seguridad-sobre-cuba-mi-reconocimiento-por-la-firmeza-3612757",
+   "source": "El Tiempo Colombia",
    "date": "2026-12-30",
-   "country": null
+   "country": "Cuba"
   },
   {
-   "title": "El liderazgo refundido y mezquino",
-   "url": "https://elpais.com/america/2026-12-30/el-liderazgo-refundido-y-mezquino.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "¿Quién nos juzga y quién nos gobierna cuando decide el algoritmo?",
-   "url": "https://elpais.com/america/2026-12-30/quien-nos-juzga-y-quien-nos-gobierna-cuando-decide-el-algoritmo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "El Roto: hombre del año",
-   "url": "https://elpais.com/opinion/2026-12-30/el-roto-hombre-del-ano.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "La última Nochevieja en que fuimos jóvenes",
-   "url": "https://elpais.com/opinion/2026-12-30/la-ultima-nochevieja-en-que-fuimos-jovenes.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Una lengua muerta y 32 bombas",
-   "url": "https://elpais.com/opinion/2026-12-30/una-lengua-muerta-y-32-bombas.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "El enigma Cormac McCarthy: desentrañar al ser humano que narró el abismo",
-   "url": "https://elpais.com/cultura/2026-12-30/el-enigma-cormac-mccarthy-desentranar-al-ser-humano-que-narro-el-abismo.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Habla el exilio artístico cubano que se levantó contra el régimen: “Esta es una lucha a corazón, cada día sueño con volver”",
-   "url": "https://elpais.com/cultura/2026-12-30/habla-el-exilio-artistico-cubano-que-se-levanto-contra-el-regimen-esta-es-una-lucha-a-corazon-cada-dia-sueno-con-volver.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Queridos Regalos Reyes Magos: 18 ideas de regalo para amantes de la moda",
-   "url": "https://elpais.com/smoda/moda/2026-12-30/queridos-regalos-reyes-magos-18-ideas-de-regalo-para-amantes-de-la-moda.html",
-   "source": "El País América",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Colombia refirmó apoyo a acción de EE. UU. en Cuba ante Consejo de Seguridad y Escudo de las Américas: las claves de los mensajes de Gaona y Restrepo",
+   "title": "Colombia reafirmó apoyo a acción de EE. UU. en Cuba ante Consejo de Seguridad y Escudo de las Américas: las claves de los mensajes de Gaona y Restrepo",
    "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/colombia-refirmo-apoyo-a-accion-de-ee-uu-en-cuba-ante-consejo-de-seguridad-y-escudo-de-las-americas-las-claves-de-los-mensajes-de-gaona-y-restrepo-3612707",
    "source": "El Tiempo Colombia",
    "date": "2026-12-30",
@@ -466,8 +1138,8 @@
    "country": null
   },
   {
-   "title": "Presidente Abelardo De La Espriella firmó 23 extradiciones más y completa 233 en 143 días: alias Muñeca y otros señalados están en la lista",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-firmo-23-extradiciones-mas-y-completa-233-en-143-dias-alias-muneca-y-otros-senalados-estan-en-la-lista-3612681",
+   "title": "Presidente Abelardo De La Espriella firmó 23 extradiciones más: ¿quiénes están en la lista además de alias Muñeca? Reveló nombres y hay un exalcalde",
+   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-firmo-23-extradiciones-mas-quienes-estan-en-la-lista-ademas-de-alias-muneca-revelo-nombres-y-hay-un-exalcalde-3612681",
    "source": "El Tiempo Colombia",
    "date": "2026-12-30",
    "country": null
@@ -487,9 +1159,9 @@
    "country": "Cuba"
   },
   {
-   "title": "Presidente Abelardo De La Espriella firma extradición de alias ‘Muñeca’ y deshace beneficio de la ‘paz total’ del gobierno Petro",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-firma-extradicion-de-alias-muneca-y-deshace-beneficio-de-la-paz-total-del-gobierno-petro-3612545",
-   "source": "El Tiempo Colombia",
+   "title": "Curadurías: igualdad en el papel, desigualdad en los trámites",
+   "url": "https://www.lasillavacia.com/red-de-expertos/red-social/curadurias-igualdad-en-el-papel-desigualdad-en-los-tramites/",
+   "source": "La Silla Vacía",
    "date": "2026-12-30",
    "country": null
   },
@@ -529,39 +1201,18 @@
    "country": "Cuba"
   },
   {
-   "title": "Se esperan entre 50 y 75 mm de agua tras lluvias este fin de semana en Tijuana",
-   "url": "https://zetatijuana.com/2026/12/se-esperan-entre-50-y-75-mm-de-agua-tras-lluvias-este-fin-de-semana-en-tijuana/?utm_source=rss&utm_medium=rss&utm_campaign=se-esperan-entre-50-y-75-mm-de-agua-tras-lluvias-este-fin-de-semana-en-tijuana",
-   "source": "Zeta Tijuana",
+   "title": "ABC: Nueva causa contra Maduro lo vinculará con penetración del Tren de Aragua en Estados Unidos",
+   "url": "https://runrun.es/noticias/628809/abc-nueva-causa-contra-maduro-lo-vinculara-con-penetracion-del-tren-de-aragua-en-estados-unidos/",
+   "source": "Runrun.es",
    "date": "2026-12-30",
    "country": null
   },
   {
-   "title": "Apagón afecta a varias secciones de Playas de Tijuana tras falla en subestación Cárdenas",
-   "url": "https://zetatijuana.com/2026/12/apagon-afecta-a-varias-secciones-de-playas-de-tijuana-tras-falla-en-subestacion-cardenas/?utm_source=rss&utm_medium=rss&utm_campaign=apagon-afecta-a-varias-secciones-de-playas-de-tijuana-tras-falla-en-subestacion-cardenas",
-   "source": "Zeta Tijuana",
+   "title": "Venezuela anuncia que saldó compromisos con CAF y apunta a nuevos créditos en 2027",
+   "url": "https://runrun.es/noticias/628803/venezuela-anuncia-que-saldo-compromisos-con-caf-y-apunta-a-nuevos-creditos-en-2027/",
+   "source": "Runrun.es",
    "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Denuncian a Club Cumbres de Juárez por obras irregulares para instalar caseta de seguridad",
-   "url": "https://zetatijuana.com/2026/12/denuncian-a-club-cumbres-de-juarez-por-obras-irregulares-para-instalar-caseta-de-seguridad/?utm_source=rss&utm_medium=rss&utm_campaign=denuncian-a-club-cumbres-de-juarez-por-obras-irregulares-para-instalar-caseta-de-seguridad",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Gobierno de Tijuana ya podrá disponer de crédito de 200 mdp para contingencias de “El Niño”",
-   "url": "https://zetatijuana.com/2026/12/gobierno-de-tijuana-ya-podra-disponer-de-credito-de-200-mdp-para-contingencias-de-el-nino/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-de-tijuana-ya-podra-disponer-de-credito-de-200-mdp-para-contingencias-de-el-nino",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Gobierno de Tijuana invierte 18 mdp en 144 cámaras para monitorear desarenadores",
-   "url": "https://zetatijuana.com/2026/12/gobierno-de-tijuana-invierte-18-mdp-en-144-camaras-para-monitorear-desarenadores/?utm_source=rss&utm_medium=rss&utm_campaign=gobierno-de-tijuana-invierte-18-mdp-en-144-camaras-para-monitorear-desarenadores",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-30",
-   "country": null
+   "country": "Venezuela"
   },
   {
    "title": "Reimprimen decreto del indulto presidencial: quién salió de la lista y a quiénes agregaron",
@@ -581,6 +1232,321 @@
    "title": "Rodríguez promete 1.100 megavatios más para el sistema termoeléctrico para abril de 2027",
    "url": "https://runrun.es/noticias/628785/rodriguez-promete-1-100-megavatios-mas-para-el-sistema-termoelectrico-para-abril-de-2027/",
    "source": "Runrun.es",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Clippve advierte que 2027 arrancará con presos políticos y opacidad en la renovación del TSJ",
+   "url": "https://efectococuyo.com/la-humanidad/clippve-advierte-que-2027-arrancara-con-presos-politicos-y-opacidad-en-la-renovacion-del-tsj/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Venezuela salda su deuda con el Banco de Desarrollo de América Latina (CAF) con respaldo de Catar",
+   "url": "https://efectococuyo.com/destacado-1/venezuela-salda-su-deuda-con-el-banco-de-desarrollo-de-america-latina-caf-con-respaldo-de-catar/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "ONG cubanas rechazan ataque de EEUU y exigen democratización sin “reciclaje de élites”",
+   "url": "https://efectococuyo.com/internacionales/ong-cubanas-rechazan-ataque-de-eeuu-y-exigen-democratizacion-sin-reciclaje-de-elites/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Trump advierte a Cuba que se reserva todas las opciones con respaldo de aliados regionales",
+   "url": "https://efectococuyo.com/internacionales/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Acceso a la Justicia alerta sobre reimpresión de decreto de indulto en Venezuela que modifica lista de algunos beneficiarios",
+   "url": "https://efectococuyo.com/la-humanidad/acceso-a-la-justicia-alerta-sobre-reimpresion-de-decreto-de-indulto-en-venezuela-que-modifica-lista-de-algunos-beneficiarios/",
+   "source": "Efecto Cocuyo",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Plataforma Patria activa el complemento de diciembre del Ingreso Integral para jubilados públicos",
+   "url": "https://www.elnacional.com/2026/12/plataforma-patria-ingreso-integral-jubilados-diciembre-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Condenan a Ricardo Martinelli a 120 meses de prisión por el caso Odebrecht en Panamá",
+   "url": "https://www.elnacional.com/2026/12/ricardo-martinelli-culpable-caso-odebrecht-panama/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Panama"
+  },
+  {
+   "title": "Casa Blanca notificó al Congreso ataques contra drones en Cuba",
+   "url": "https://www.elnacional.com/2026/12/trump-notifico-congreso-ataques-drones-cuba-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Gira de Shakira supera 4,4 millones de entradas vendidas y suma nuevas fechas en Brasil",
+   "url": "https://www.elnacional.com/2026/12/gira-shakira-entradas-vendidas-nuevas-fechas-2027-caracas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Brazil"
+  },
+  {
+   "title": "Senador Bernie Moreno sobre elecciones en Venezuela en 2027: Espero que suceda en julio",
+   "url": "https://www.elnacional.com/2026/12/senador-bernie-moreno-sobre-elecciones-en-venezuela-en-2027-espero-que-suceda-en-julio/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Campeones de robótica de Barinas apuntan a 2027 sin homenaje oficial en su estado",
+   "url": "https://www.elnacional.com/2026/12/campeones-robotica-barinas-apuntan-2027-sin-homenaje-oficial/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Siete meses después de su libertad a medias, los policías metropolitanos siguen confundidos y sin trabajo",
+   "url": "https://www.elnacional.com/2026/12/policias-metropolitanos-libertad-a-medias-sin-trabajo-2026/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Escudo de las Américas reconoce preocupaciones de EE UU por presunto desarrollo de drones y misiles en Cuba",
+   "url": "https://www.elnacional.com/2026/12/escudo-de-las-americas-reconoce-preocupaciones-de-ee-uu-por-presunto-desarrollo-de-drones-y-misiles-en-cuba/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Aliados latinoamericanos de Trump reconocen las \"preocupaciones de seguridad\" que suscita Cuba",
+   "url": "https://www.elnacional.com/2026/12/aliados-latinoamericanos-de-trump-reconocen-las-preocupaciones-de-seguridad-que-suscita-cuba/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Entra en vigor alto el fuego por Año Nuevo entre Ucrania y Rusia",
+   "url": "https://www.elnacional.com/2026/12/entra-en-vigor-alto-el-fuego-por-ano-nuevo-entre-ucrania-y-rusia/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Supremo de Brasil rechaza reducir la condena de 27 años de cárcel a Jair Bolsonaro",
+   "url": "https://www.elnacional.com/2026/12/supremo-de-brasil-rechaza-reducir-la-condena-de-27-anos-de-carcel-a-jair-bolsonaro/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Brazil"
+  },
+  {
+   "title": "Clippve: \"Con presos políticos y sin un TSJ renovado, 2027 iniciará con la misma impunidad en Venezuela\"",
+   "url": "https://www.elnacional.com/2026/12/clippve-con-presos-politicos-y-sin-un-tsj-renovado-2027-iniciara-con-la-misma-impunidad-en-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "LVBP declara sin lugar la protesta de Magallanes y ratifica a Tiburones en el Round Robin",
+   "url": "https://www.elnacional.com/2026/12/lvbp-declara-sin-lugar-la-protesta-de-magallanes-y-ratifica-a-tiburones-en-el-round-robin/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Venezuela busca reinsertarse en los mercados internacionales tras un año sin Maduro",
+   "url": "https://www.elnacional.com/2026/12/venezuela-busca-reinsertarse-en-los-mercados-internacionales-tras-un-ano-sin-maduro/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "CAF aprueba un financiamiento de hasta 2.400 millones de dólares a Venezuela",
+   "url": "https://www.elnacional.com/2026/12/caf-aprueba-un-financiamiento-de-hasta-2-400-millones-de-dolares-a-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Yoani Sánchez sobre Cuba: “El límite de la crisis no ha llegado, puede profundizarse aún más”",
+   "url": "https://www.elnacional.com/2026/12/yoani-sanchez-sobre-cuba-el-limite-de-la-crisis-no-ha-llegado-puede-profundizarse-aun-mas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Acceso a la Justicia denuncia modificación en la lista de beneficiarios por indulto presidencial",
+   "url": "https://www.elnacional.com/2026/12/acceso-a-la-justicia-denuncia-modificacion-en-la-lista-de-beneficiarios-por-indulto-presidencial/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Snapchat pagará hasta 500 millones de dólares para resolver una demanda por daños a menores",
+   "url": "https://www.elnacional.com/2026/12/snapchat-pagara-hasta-500-millones-de-dolares-para-resolver-una-demanda-por-danos-a-menores/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Rubio habla con Canadá sobre la necesidad de reformas en Cuba tras el ataque estadounidense en La Habana",
+   "url": "https://www.elnacional.com/2026/12/rubio-habla-con-canada-sobre-la-necesidad-de-reformas-en-cuba-tras-el-ataque-estadounidense-en-la-habana/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Venezuela reescribe su narrativa política: Maduro desaparece de la propaganda y la transición sigue sin fecha electoral",
+   "url": "https://www.elnacional.com/2026/12/venezuela-reescribe-su-narrativa-politica-maduro-desaparece-de-la-propaganda-y-la-transicion-sigue-sin-fecha-electoral/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Plataforma Patria inicia el pago del Bono Cultores Populares de diciembre de 2026 por 46.750 bolívares",
+   "url": "https://www.elnacional.com/2026/12/bono-cultores-populares-diciembre-2026-plataforma-patria/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Sudeban recuerda que este 31 de diciembre no habrá servicio comercial en agencias bancarias",
+   "url": "https://www.elnacional.com/2026/12/sudeban-31-de-diciembre-sin-servicio-comercial-agencias-bancarias/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "MPPEE asigna incentivo navideño de hasta 100 dólares a trabajadores activos y jubilados",
+   "url": "https://www.elnacional.com/2026/12/mppee-incentivo-navideno-trabajadores-activos-jubilados/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Saime suspenderá atención presencial este 31 de diciembre y 1 de enero",
+   "url": "https://www.elnacional.com/2026/12/saime-suspendera-atencion-presencial-31-de-diciembre-y-1-de-enero/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "EE UU deportará a inmigrantes cubanos a otros países si La Habana se niega a recibirlos",
+   "url": "https://www.elnacional.com/2026/12/ee-uu-deportara-a-inmigrantes-cubanos-a-otros-paises-si-la-habana-se-niega-a-recibirlos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Soberanía en disputa: las intervenciones militares de Cuba desde 1959 y su alcance global",
+   "url": "https://www.elnacional.com/2026/12/soberania-intervenciones-militares-cuba-desde-1959/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Cristian Cásseres Jr. cierra 2026 como uno de los mejor valorados en la Ligue 1",
+   "url": "https://www.elnacional.com/2026/12/cristian-casseres-jr-cierra-el-2026-como-uno-de-los-mejores-valorados-en-la-ligue-1/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Ola de calor al norte de Argentina deja al menos 37 muertos durante la semana de Navidad",
+   "url": "https://www.elnacional.com/2026/12/ola-de-calor-al-norte-de-argentina-deja-al-menos-37-muertos-durante-la-semana-de-navidad/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Argentina"
+  },
+  {
+   "title": "Delcy Rodríguez anunció que Venezuela se puso al día con la CAF y podrá recibir financiamiento en 2027",
+   "url": "https://www.elnacional.com/2026/12/delcy-rodriguez-anuncio-que-venezuela-se-puso-al-dia-con-la-caf-y-podra-recibir-financiamiento-en-2027/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Ley de Amnistía Tributaria busca incentivar la formalización de contribuyentes y aumentar la recaudación fiscal",
+   "url": "https://www.elnacional.com/2026/12/ley-de-amnistia-tributaria-busca-incentivar-la-formalizacion-de-contribuyentes-y-aumentar-la-recaudacion-fiscal/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Colombia ofrece hasta 2,8 millones de dólares por información sobre Iván Márquez",
+   "url": "https://www.elnacional.com/2026/12/colombia-ofrece-hasta-28-millones-de-dolares-por-informacion-sobre-ivan-marquez/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Colombia"
+  },
+  {
+   "title": "Carlos Faya se viste de aurinegro al fichar por dos años con el Deportivo Táchira",
+   "url": "https://www.elnacional.com/2026/12/carlos-faya-se-viste-de-aurinegro-al-fichar-por-dos-anos-con-el-deportivo-tachira/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Director de IA de Meta se disculpó por llamar \"retrasados\" a los humanos",
+   "url": "https://www.elnacional.com/2026/12/director-de-ia-de-meta-se-disculpo-por-llamar-retrasados-a-los-humanos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Movilización en el terminal de Cumaná superó los 25.000 pasajeros en rutas urbanas y suburbanas",
+   "url": "https://www.elnacional.com/2026/12/movilizacion-en-el-terminal-de-cumana-supero-los-25-000-pasajeros-en-rutas-urbanas-y-suburbanas/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Rusia y Ucrania intercambian 350 prisioneros por bando con mediación de Estados Unidos",
+   "url": "https://www.elnacional.com/2026/12/rusia-y-ucrania-intercambian-350-prisioneros-por-bando-con-mediacion-de-estados-unidos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Recuperan la iglesia de La Pastora y mantienen obras en 21 templos afectados por los terremotos",
+   "url": "https://www.elnacional.com/2026/12/recuperan-la-iglesia-de-la-pastora-y-mantienen-obras-en-21-templos-afectados-por-los-terremotos/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Envíos marítimos y compras en China marcan la tendencia de los puerta a puerta en Zulia",
+   "url": "https://www.elnacional.com/2026/12/envios-maritimos-y-compras-en-china-marcan-la-tendencia-de-los-puerta-a-puerta-en-zulia/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Mulino frenó a Trump y defendió la soberanía de Panamá sobre el canal",
+   "url": "https://www.elnacional.com/2026/12/mulino-freno-a-trump-y-defendio-la-soberania-sobre-el-canal/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Panama"
+  },
+  {
+   "title": "Reuters: Aliados de Trump se reparten oportunidades petroleras en Venezuela",
+   "url": "https://www.elnacional.com/2026/12/reuters-aliados-de-trump-se-reparten-oportunidades-petroleras-en-venezuela/",
+   "source": "El Nacional Venezuela",
+   "date": "2026-12-30",
+   "country": "Venezuela"
+  },
+  {
+   "title": "Exportación de fauna venezolana a India, las dudas que siguen abiertas sobre Vantara",
+   "url": "https://www.elnacional.com/2026/12/la-red-de-exportacion-de-fauna-venezolana-a-la-india/",
+   "source": "El Nacional Venezuela",
    "date": "2026-12-30",
    "country": null
   },
@@ -641,81 +1607,102 @@
    "country": null
   },
   {
-   "title": "León XIV llama a un diálogo constructivo entre EE UU y Cuba",
-   "url": "https://www.elnacional.com/2026/12/leon-xiv-llama-a-un-dialogo-constructivo-entre-ee-uu-y-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-   "url": "https://www.elnacional.com/2026/12/por-que-a-trump-le-sera-dificil-replicar-en-cuba-el-modelo-de-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Bernardo Rotundo, presidente de Circuito Gran Cine: “No hemos hecho una agenda político-partidista”",
-   "url": "https://www.elnacional.com/2026/12/bernardo-rotundo-no-hemos-hecho-una-agenda-politica/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Exportación de fauna venezolana a India, las dudas que siguen abiertas sobre Vantara",
-   "url": "https://www.elnacional.com/2026/12/la-red-de-exportacion-de-fauna-venezolana-a-la-india/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "OVP denuncia muerte de un detenido bajo custodia en GNB en Puerto Ordaz",
-   "url": "https://www.elnacional.com/2026/12/ovp-denuncia-muerte-de-un-detenido-bajo-custodia-en-gnb-en-puerto-ordaz/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "María Corina Machado acusó a Cuba de infiltrarse en estructuras de seguridad venezolanas",
-   "url": "https://www.elnacional.com/2026/12/machado-acuso-a-cuba-de-infiltrarse-en-seguridad-venezolana/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Administración pública mantiene horario especial para regular el consumo eléctrico",
-   "url": "https://www.elnacional.com/2026/12/administracion-publica-mantiene-horario-especial/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Adelantan dos semanas la salida de prisión de Sean \"Diddy\" Combs",
-   "url": "https://www.elnacional.com/2026/12/adelantan-dos-semanas-la-salida-de-prision-de-diddy-combs/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Emilio Estefan y Gente de Zona entre los artistas que esperan un cambio en Cuba",
-   "url": "https://www.elnacional.com/2026/12/emilio-estefan-y-gente-de-zona-entre-los-artistas-que-esperan-un-cambio-en-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": "Cuba"
-  },
-  {
-   "title": "Tiburones resistió la seria amenaza de Magallanes en el noveno y clasificó al Round Robin por la vía del Comodín",
-   "url": "https://www.elnacional.com/2026/12/tiburones-resistio-la-seria-amenaza-de-magallanes-en-el-noveno-y-clasifico-al-round-robin-por-la-via-del-comodin/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-30",
-   "country": null
-  },
-  {
-   "title": "Trump aseguró que EE.UU. mantiene “buenas conversaciones” con Cuba, pero advirtió: “Nuestra paciencia no es ilimitada” - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU2ZCaU5EQ2l5N1FZNURfejdyS2o0ejN2ZzRvOG02Rm5ZeGRIbENQSmY4WVFIV2hJVlBaX0Jhc3VrNHJwUTdIclpkOXRLNUxSa05wSFlRSUVoMFhhcnUtdzV3TloyOHVWLU9wTmFyTWRoMS1QbW9FN19lTFM0T0JGWDgxQTFoWk14OW9XRXlXMDJwVGVRdHV0Q1ZuREJfVklWekRwbXZFekFEcUtRZjF4ZGJSbDJDal9IV053aVBPTkVuVjBSbGxDM1h6N0dYMC1sV1ItQ3o3YzJJeWFWMHdmT3hVdGQ?oc=5",
+   "title": "Díaz-Canel arremetió contra Milei y aseguró que Cuba no se arrodillará ante Estados Unidos - La Nación",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSnQzTGVMbFNxWkpsbVBJY05fRl9qMC13NmpYR2FNcmZsSk1TanRMU2JsV1paMlZhVHdsVVBVOU1PZFF2QVJWYThoSnFpVEpKTEF6Tnl2NGw0QmJHTmNfbVAzckF2NkJ4M1l3QnZJQXNUTm1CWHg2b1YyY2tWd2lCa3czZHJ3SFJKYngySFVqb2hvNWpPdTVaSUtXZlNNU1EzUHBEZUNxQmU1bEZzTlhqMmJfbjhXU0NXUlltNFkzdmRPU0ZIbEZFQ3ZzSXhNbUx6VWN5Si1tNUdCLUpQMlRv?oc=5",
    "source": "La Nación Argentina",
    "date": "2026-12-30",
    "country": "Cuba"
+  },
+  {
+   "title": "Lula 4 bate recorde de participação do centrão, com 25% dos ministérios para partidos que não o apoiaram",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-bate-recorde-de-participacao-do-centrao-com-25-dos-ministerios-para-partidos-que-nao-o-apoiaram.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "'Pessôa é anti-Lula e políticas defendidas por ele não vão prosperar em novo governo', diz Lindbergh",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pessoa-e-anti-lula-e-politicas-defendidas-por-ele-nao-vao-prosperar-em-novo-governo-diz-lindbergh.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Lula anuncia mais 21 ministros e conclui formação de governo sem Haddad, Marina e outros aliados",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-anuncia-mais-21-ministros-e-conclui-formacao-de-governo-sem-haddad-marina-e-outros-aliados.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Voto, voz e corpo na rua",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/voto-voz-e-corpo-na-rua.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Flávio e aliados pressionam por impeachment de Moraes após pena de Bolsonaro não ser reduzida",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "'Revoltante', diz irmão de Michelle sobre decisão de Moraes que mantém pena de Bolsonaro",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Moraes descarta redução de penas para Bolsonaro e aliados por trama golpista com base na Lei da Dosimetria",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Repórteres especiais da Folha dizem quais seriam as melhores notícias para 2027",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reporteres-especiais-da-folha-dizem-quais-seriam-as-melhores-noticias-para-2027.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Vorcaro passa por exame dos gânglios abdominais e segue internado em Brasília após quadro de dor",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/vorcaro-segue-internado-em-brasilia-apos-quadro-de-dor-abdominal.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "STF e Judiciário têm ano marcado por escândalos e perda de confiança; arrumação fica para 2027",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-e-judiciario-tem-ano-marcado-por-escandalos-e-perda-de-confianca-arrumacao-fica-para-2027.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Lula escolhe número 2 do Exército para comandar a Força",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-numero-2-do-exercito-para-comandar-a-forca.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Ex-diretor da PRF Silvinei Vasques tem aposentadoria de R$ 23 mil cassada por ordem de Moraes",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ex-diretor-da-prf-silvinei-vasques-tem-aposentadoria-de-r-23-mil-cassada-por-ordem-de-moraes.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Bolsonaristas mudam tom sobre escolhido de Lula para Justiça após crítica de Gilmar Mendes",
+   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-mudam-tom-sobre-escolhido-de-lula-para-justica-apos-critica-de-gilmar-mendes.shtml",
+   "source": "Folha de S.Paulo",
+   "date": "2026-12-30",
+   "country": null
   },
   {
    "title": "Aliados de Kassio veem mais chance de sucesso em revisão de pena de ex-ministro do que de Bolsonaro",
@@ -753,6 +1740,272 @@
    "country": null
   },
   {
+   "title": "A Rio de Janeiro school turns trauma into hope, winning a World’s Best School award",
+   "url": "https://abcnews.com/International/wireStory/rio-de-janeiro-school-turns-trauma-hope-winning-139261169",
+   "source": "Abcnews.com",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Which countries support US aggression towards Cuba, and why?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/which-countries-support-us-aggression-towards-cuba-and-why",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "‘Houthis of the Caribbean’: Could Cuba threaten shipping as the US claims?",
+   "url": "https://www.aljazeera.com/news/2026/12/30/houthis-of-the-caribbean-could-cuba-threaten-shipping-as-the-us-claims",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "The Donroe Doctrine: Trump's Attacks on Cuba & Beyond Undermine Sovereignty in Latin America",
+   "url": "https://www.democracynow.org/2026/12/30/unsc_condemns_us_strikes_on_cuba",
+   "source": "Democracy Now!",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Santos goalkeeper Diogenes missing after speedboat accident in Brazil",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/santos-goalkeeper-diogenes-missing-speedboat-accident-rio",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": "Brazil"
+  },
+  {
+   "title": "Police investigating after rival groups clash at Cuba demonstration in Glasgow",
+   "url": "https://www.bbc.co.uk/news/articles/cwz003011407o",
+   "source": "BBC News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "The AfD Aren’t Actually Nazis",
+   "url": "https://www.theatlantic.com/international/2026/12/german-far-right-not-nazis/689946/?utm_source=feed",
+   "source": "The Atlantic",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
+   "url": "https://www.foxnews.com/world/trumps-warning-shot-will-cubas-military-turn-against-communist-regime",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "The cop killer, bombers and left-wing terrorists protected by Cuba",
+   "url": "https://www.foxnews.com/politics/cop-killer-bombers-left-wing-terrorists-protected-cuba",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Free speech, gun rights and healthcare praised by refugees who slammed leftists for oppressing those freedoms",
+   "url": "https://www.foxnews.com/politics/free-speech-gun-rights-healthcare-praised-refugees-slammed-leftists-oppressing-freedoms",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "London's Cubans fear for families after US strikes",
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj0d99430o",
+   "source": "BBC News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Santos' Diogenes missing after fatal boat accident",
+   "url": "https://www.bbc.com/sport/football/articles/cvn004j7yxego",
+   "source": "BBC News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Cuban American slams socialists at NYC protest over Trump’s strikes on Havana: ‘They would kill you’ over there",
+   "url": "https://nypost.com/2026/12/30/us-news/cuban-american-slams-socialists-at-nyc-protest-over-havana-strikes-they-would-kill-you-over-there/",
+   "source": "New York Post",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Killer of 2026’s 11th subway homicide victim — local legend with ‘big heart’ — arrested",
+   "url": "https://nypost.com/2026/12/30/us-news/killer-of-2026s-11th-subway-homicide-victim-local-legend-with-big-heart-arrested/",
+   "source": "New York Post",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+   "url": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Goleiro do Santos morre em acidente de lancha em Búzios",
+   "url": "https://www.dw.com/pt-br/goleiro-do-santos-morre-em-acidente-de-lancha-em-b%C3%BAzios/a-80322052",
+   "source": "DW (English)",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+   "url": "https://www.foxnews.com/politics/chinas-closest-spy-foothold-us-soil-comes-focus-after-trumps-cuba-strikes",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Trump Saw Israeli Intelligence Suggesting Cuba Threat, Reuters Sources Say",
+   "url": "https://www.huffpost.com/entry/trump-saw-israeli-intelligence-suggesting-cuba-threatreuters-sources-say_n_6b35081fe4b0a1b65003b101",
+   "source": "HuffPost",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Brazilian soccer star Diógenes Vinicius dead at 25 after boating accident that killed his infant, mom",
+   "url": "https://nypost.com/2026/12/30/sports/brazilian-soccer-star-diogenes-vinicius-dead-at-25-after-boating-accident-that-killed-his-infant-mom/",
+   "source": "New York Post",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
+   "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
+   "source": "CBS News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Our Most Read Stories of 2026",
+   "url": "https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/",
+   "source": "Foreign Policy",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Inside communist Cuba’s ‘living death,’ where 20 eggs cost one retiree’s monthly pension",
+   "url": "https://nypost.com/2026/12/30/world-news/inside-communist-cubas-living-death-dictatorship/",
+   "source": "New York Post",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
+   "url": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+   "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
+   "source": "NBC News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "1985 was dubbed the Year of the Spy in the U.S. Has it just lived through another in 2026?",
+   "url": "https://www.cbc.ca/news/world/2026-spies-spying-us-1985-9.7458868",
+   "source": "CBC News",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Germany questions legality of US strikes on Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "'Communist Cuba threat to entire region': Milei accuses Havana of destabilisation in Latin America",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/communist-cuba-threat-to-entire-region-milei-accuses-havana-of-destabilisation-in-latin-america/videoshow/137174907.cms",
+   "source": "The Times of India",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
+   "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts",
+   "source": "Al Jazeera English",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
+   "url": "https://www.foxnews.com/politics/nikki-haley-speaks-out-against-cuba-strike-says-gop-must-focus-what-makes-party-strong",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Report: Trump Got Intel in 2025 Alleging Iranian Drones in Cuba",
+   "url": "https://www.newser.com/story/402480/report-trump-got-intel-in-2025-alleging-iranian-drones-in-cuba.html",
+   "source": "Newser",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "African states condemn US strikes on Cuba",
+   "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339",
+   "source": "DW (English)",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "US strikes on Cuba draw African criticism",
+   "url": "https://www.dw.com/en/us-strikes-on-cuba-draw-african-criticism/a-80319339",
+   "source": "DW (English)",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "UN Experts Condemn U.S. Military Strikes On Cuba",
+   "url": "https://www.huffpost.com/entry/united-nations-experts-condemn-us-military-strikes-on-cuba_n_6b35005ee4b0871b5abf2802",
+   "source": "HuffPost",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "'It's evident who is breaking int'l laws': Russia, China, France blast 'U.S embargo' on Cuban people",
+   "url": "https://economictimes.indiatimes.com/news/international/world-news/its-evident-who-is-breaking-intl-laws-russia-china-france-blast-u-s-embargo-on-cuban-people/videoshow/137171989.cms",
+   "source": "The Times of India",
+   "date": "2026-12-30",
+   "country": null
+  },
+  {
+   "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
+   "url": "https://www.foxnews.com/politics/democrats-attack-trump-cuba-strike-clinton-obama-biden-bypassed-congress",
+   "source": "Fox News",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "Pope Leo urges US and Cuba to end conflict through dialogue",
+   "url": "https://www.dw.com/en/pope-leo-urges-us-and-cuba-to-end-conflict-through-dialogue/a-80320657",
+   "source": "DW (English)",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
+   "title": "León XIV pide diálogo entre Cuba y EE. UU. tras el ataque de Trump",
+   "url": "https://www.dw.com/es/le%C3%B3n-xiv-pide-di%C3%A1logo-entre-cuba-y-ee-uu-tras-el-ataque-de-trump/a-80322067",
+   "source": "DW (English)",
+   "date": "2026-12-30",
+   "country": "Cuba"
+  },
+  {
    "title": "How Drones Changed Everything | The InSight Take",
    "url": "https://insightcrime.org/news/insight-take-how-drones-changed-everything/",
    "source": "InSight Crime",
@@ -760,23 +2013,30 @@
    "country": null
   },
   {
-   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFNvWEZYLU02b09POVhPOFgxLTgyeEd0U2ZIQXpVWkhIeVpLSDFIaDZtYmIwZVlFeU12UG4yZ19GcDZvU201ZUVVYWlEVGFKU05nU0phWC1rcWVhSlFQUHprUVZIWjgzUDdhVm1felVaTkNqYVhNaWRkWmVkNGNRYWg2MXNsbUdORjhUNW1rRm14cDFHR1MtRjViQWV6WEZ6MXN2eHI1MGY?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Stocks close lower on Wall Street as another pullback in big tech shares weighs on market - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
-   "source": "AP LatAm",
+   "title": "EXCLUSIVE: Iran boosts arms and cash to Iraqi militia ally facing government pressure - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUnNtbmRHalZ5RlpoUmNjNlp0VHBBTWVwelJmT2hQcklNTjBvSlhkMF9qdnhKQkRjTkhEVGVhZ2RCY0Y3SkN0VXNfUDNkU1habjZuZ2U3X1dWMngzTHoyVm9ZMzFENjlYdDVfMnlOMWNEQWxUR0xobVZRaXc1d0QzTXpvQUowUjNyMkN5RFpQLUZ1VlNONVFOTTRqVi1oUEhKdWNNd0l0SWZQMDBLeTRQdDhQUnktclBHWFU4dXlR?oc=5",
+   "source": "Reuters LatAm",
    "date": "2026-12-29",
    "country": null
   },
   {
-   "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSS1mMVhfWHVzTGJ3bGlvWFNQeWpPdXU2ZzVvUGV0YkFXMkh1VlRReGtUYlFNM1BmTVk1VVl2aTNQV2d3OTdwSnJEeDVWemJROVJZVDZJQXZ5ay16MTU4amdxTWN2ZGdXYmJ0VDR4Q0taamxUQjBONFNFaDVlT25kc0dfTTlKZUtqVHVlOU4yN3JBeUt0dWdMV1FjaHNHZjFoOENtZHRWZkM?oc=5",
+   "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti - AP News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORHFLQlhya1RESmNEdkxHNWV5SDBhcTFhdG1UcDZvTGRydlNXS1M4c2hCSWRZS1AzdGpBZFVzUm54RHljSEdvM2cwbWo0TEhUWXZORzYxdmZpV29ySnVLYWRFaGl1YlNtRDVTMG1vM1BuX055QVJKVlF2Rm1KS3FkS3h4NTl6d0tRTHkyVC1vcVp2b2di?oc=5",
    "source": "AP LatAm",
+   "date": "2026-12-29",
+   "country": "Haiti"
+  },
+  {
+   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
+   "date": "2026-12-29",
+   "country": "Cuba"
+  },
+  {
+   "title": "Trump and other officials give variety of reasons to justify Cuban airstrikes, from drones to Monroe Doctrine - AP News",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNkdNYUV3SUViWEt2SjgzLTNfY29ScW00VGhlbUF5M2xKc1lCeUs5eDJJNDRKMHI2c091YU9LblpiQ1drZEh4UG1UUktUakI0V2dxcWxDa1NRbUxlRnZCT3ZTQm9ncFhCcEJXX055aTlWd0FwTkw5N2thMlFhOWxPVEFkM0hRODQxN0IyRWhFTjE1TFdPbEhZdlVEaw?oc=5",
+   "source": "AP LatAm — Emergencies & Elections",
    "date": "2026-12-29",
    "country": null
   },
@@ -802,1306 +2062,46 @@
    "country": null
   },
   {
-   "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Ivory Coast sends 750 troops to Haiti for anti-gang force - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVExLZzcwTklycFpMaTlqLWFQT21fZzdEb3gtUUwyMGJwTzdvblF5ejlyRkU5dC15WE40ZGd4UDE4V0tHZWxZa0FROG1lVUxOSFpmY3lISzlEaHkxc2FaVnhCOVU1VHFSQmw5YVAxSV9DbU1ZYjVGeS03VUpfclhBOUVuanJrMjU0djkzcEdtbmw0TlB6bHctTlVuOVF6dk95Ql9v?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Haiti"
-  },
-  {
-   "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeDBIR3BzcDJpdlFiMHN0dHdPUlRXU2VhTE5fWjEtQUtlUjBycjNIRnVGdTBIMUxCQU9KLVU5ZmdmaXJnVDh4TmIzU2pWVENLN3l1Nm8wTjM3RHN5U0V1bExKc2E3dUc3TWFackZRQ0JUMzdOX1c3SGNfMlpSUk1pb3JldUpuUkxvZnE0VGdnNzJYX3J0QXdtX0NJOWF1clNoMmtDa1prZmVnMDJaUWF5LWhQTWRPS2I3WmVnV3I2aDVudjVxbVNtdQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cuba arrests dissident hours after US attack, activist group says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNVhuRkVvc0tXT0dtY0pPT1ZhX21fbkd4cnp0ZzhnWG1nd0ZNMEpEcXJ3T1NhSFExODlVWHdIYjBvbTdvb010c2NWa0ZpM2VxbzQ0NEF6b1BOWjVsNnVOdjhIWGVYYmFiODN5R2xhdUZ1bnJuTV8xeTNCN0RXYmh0VjhlYWsxdFNjV0ptamotbV91UTdSWmpNRWJ4VDdGV2JpZ0JoYWFmUG5HZVFVMTRvc0FVXy1jdw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "China condemns US strike on Cuba but hails steady ties with Washington - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Australia does not support US strikes on Cuba, PM Albanese says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObnFRUUVCMjI1RHJVV3hIMnZOOXg0UUhSWUVocjdDVzd0cGNQVy1HTVI5MGRKWFhaVnp3dWIzam1tVHREdVZRVjloV0lCT2llRkZINnpnUWNXU3p0VC1Nbmctd21oOUVtMkpGOHVoem44eFFzZ0JDQXo5dENXRE1yeDlIWGRJa2RvdWpkMFV6TmlHQVJyczR4b1dVWUZxRzAwRnZjMl92MWhPUmNUMENF?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Zelenskiy says it is absurd for Russia to proclaim solidarity with Cuba while preparing Ukraine strikes - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd1AwVTJNcmVIYm9TNm9ZX3ptX0MxdkdYZFMwVWl6UHA3Ny1wUUtUZk41dWNpS0Q5WlZ6T2dBUkVFNDFSVnZuRUczRnZlM3NkVEhoVG02MTNBbWg0X1BIemhRWjhHeW9FWUt5VUlXdHpGNXNwMUFlbXBpNW1nUTFTc1hfeV9NdXE3SkhwWEhWZU5mZHhkcWxuNFJIVUVZeUhycFNad25VM2RBdE5WNk5HZ29DbHdMenZNbFFMRjVNSnV0X1RGZ3c0THhKTQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Guinea-Bissau prosecutors summon seven suspects in rapper's killing - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjNmX2pQWHFJUXZKcFVpUUt0SUFUZ1VFZFVTLWtwZi02cTJNaWRabzBBU0k3NVdoSG1VMWxWcHZwaGtydk5lemdaMXF2ekNoN2ttQnQxNWxVQ0RIdFJJS3hUVlBzM2JVcmhtMnZKWWxNanFyd0tPNHROS05MZHNZSEVXRkIzMGJheXZObzlMZE1EaWdjWHNIcVVyYy15b21DOGhvQjhvNUItU0g0M3pxX1Nn?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Colombia en 2026: de las elecciones y el terremoto a los escándalos de Petro. Los 12 momentos que marcaron el año - Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMFlxLWRhQ0F2Y1c3aHlKXzg3M01xUXg3LXRBRDAwZmdPTWhKNHlFVGZtU1p2TGY3SVFwNzNYMDVQS2sxZWxiNWJISFVIeklTS2V0NmZEbnlmMnpHX2d2eVpocXNZRm5GWG9STzJoQmxHNWh6dks4YkRlUXRqRVVvSWpHeVlmY0pycW9WSVdGbHNqRHVfU2tkUFlnSFphbmJWYmZRejdkd2xnc3lzdFN0NEtfNkc5enpMY3Jadk5MMXhZTGNxZVdYY0hGNnNLQjJsQVY3Y2RFb181Y1BxRHJnOURXMV9KcHNZOGJPcEh1S3Bpd9IB9wFBVV95cUxPREM4OXYtbDFocmdqMVlsclpLVlhsbVExQ1BoS1NUR0hrOUNaRXhfZVZoc2NhUlNTeWVJRHNjdnk5UGdLNi1fWWQzX1Z2Si1XQ1lzNEhSZTJXbXFzN19KcnlhaURUd0wzaXNwTngtakpiN3hzYnNRdWpiQXRmY1h0MmtjbXdRNzEtTWJUeGhnQXlNLW9uZWZISS1hYWJVaEpHTTA5bFlxRHctRnZSWHRyRzZLSTU3cnZ6YngzRjRsQXk2OGcwN3dsX3M1VEsySXFhcjQtTHlxdmdTcmlmMjgxNE5yR2RFVEREWERKTHRabEdzS01tMkxv?oc=5",
-   "source": "Semana Colombia — Elections",
-   "date": "2026-12-29",
-   "country": "Colombia"
-  },
-  {
-   "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-   "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-   "url": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-   "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
-   "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "How the rivalry between the US and Cuba began",
-   "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes",
-   "url": "https://www.bbc.co.uk/news/articles/cwj33e3vxmglo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "US strike on Havana in maps and images",
-   "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "'Stop being a bully': Americans protest overnight against Cuba strikes",
-   "url": "https://www.bbc.co.uk/news/videos/c5y44vxzvd3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "How is China reacting to US strikes on Cuba?",
-   "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Watch: People elated and dancing in Miami's Little Havana",
-   "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Por qué los expertos concluyen que el ataque de EE.UU. a Cuba es ilegal bajo el derecho internacional",
-   "url": "https://www.bbc.com/mundo/articles/cmkgg1y2vxgeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "El niño de 11 años elegido como líder budista de Mongolia que provoca la ira de China",
-   "url": "https://www.bbc.com/mundo/articles/ckzddnqy22yeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Por qué a Trump le será difícil replicar en Cuba el modelo de Venezuela",
-   "url": "https://www.bbc.com/mundo/articles/cq0llz3k80rzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "3 posibles respuestas de Cuba al ataque de EE.UU.",
-   "url": "https://www.bbc.com/mundo/articles/cv2dd3drjkrwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Los momentos más tensos de la turbulenta relación entre EE.UU. y Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Las imágenes satelitales que muestran el antes y el después del ataque de EE.UU. contra Cuba",
-   "url": "https://www.bbc.com/mundo/articles/cmd99274dw1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Análisis BBC: Trump optó por un ataque limitado contra Cuba, pero lo que viene ahora es incierto",
-   "url": "https://www.bbc.com/mundo/articles/c51kkmkwz4xeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "\"Trump está haciendo lo que ningún presidente hizo\": el exilio cubano en Miami celebra el ataque de EE.UU. a Cuba pese a las dudas sobre lo que viene",
-   "url": "https://www.bbc.com/mundo/articles/cmj667eg620wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-   "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "As Democrats prepare to take Congress, can they rein in Trump over Cuba?",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
-   "url": "https://www.theguardian.com/world/2026/dec/29/images-alleged-cuban-drones-experts-sceptical-threat-us",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "‘Attacking doesn’t mean help’: Cubans fear bombs will make their lives even harder",
-   "url": "https://www.theguardian.com/world/2026/dec/29/cuba-market-traders-fear-bombs-lives-harder",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Divided and evasive: US allies’ response to Cuba attack fails credibility test again",
-   "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-   "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Eating 12 grapes for good luck in 2027? Inside New Year’s Eve rituals tied to Venezuelan culture",
-   "url": "https://www.theguardian.com/us-news/2026/dec/29/venezuelan-new-years-eve-rituals",
-   "source": "The Guardian LatAm",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
-   "url": "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "El dengue, un síntoma de la desigualdad en Ciudad de Panamá",
-   "url": "https://elpais.com/america-futura/2026-12-29/el-dengue-un-sintoma-de-la-desigualdad-en-ciudad-de-panama.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": "Panama"
-  },
-  {
-   "title": "Thousands march in Havana against US attack: ‘This confirms they do not wish the Cuban nation well’",
-   "url": "https://english.elpais.com/international/2026-12-29/thousands-march-in-havana-against-us-attack-this-confirms-they-do-not-wish-the-cuban-nation-well.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Frank O. Mora, former deputy assistant secretary of defense: ‘This is not about the drones; it is about making Cuba offer concessions’",
-   "url": "https://english.elpais.com/international/2026-12-29/frank-o-mora-former-deputy-assistant-secretary-of-defense-this-is-not-about-the-drones-it-is-about-making-cuba-offer-concessions.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cuba: The trophy Trump needs and Rubio cannot afford to lose",
-   "url": "https://english.elpais.com/international/2026-12-29/cuba-the-trophy-trump-needs-and-rubio-cannot-afford-to-lose.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Danny Boyle, filmmaker: ‘Young people will rise up against the tech giants and free us from this nightmare’",
-   "url": "https://english.elpais.com/culture/2026-12-29/danny-boyle-filmmaker-young-people-will-rise-up-against-the-tech-giants-and-free-us-from-this-nightmare.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "‘Madame Borges,’ the samurai who devoted her life to the Argentine literary genius and died without a will",
-   "url": "https://english.elpais.com/culture/2026-12-29/madame-borges-the-samurai-who-devoted-her-life-to-the-argentine-literary-genius-and-died-without-a-will.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "El nuevo Congreso se prepara para pararle los pies a Trump en Cuba e Irán",
-   "url": "https://elpais.com/us/2026-12-29/el-nuevo-congreso-se-prepara-para-pararle-los-pies-a-trump-en-cuba-e-iran.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "El ataque de Estados Unidos abre una etapa de incertidumbre en el régimen cubano",
-   "url": "https://elpais.com/america/2026-12-29/el-ataque-de-estados-unidos-abre-una-etapa-de-incertidumbre-en-el-regimen-cubano.html",
-   "source": "El País América",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Dapre firmó contrato con Indumil para adquirir sistema antidrones que refuerce seguridad del presidente De La Espriella y su familia: detalles",
-   "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/dapre-contrato-con-indumil-un-sistema-antidrones-para-reforzar-la-seguridad-del-presidente-abelardo-de-la-espriella-y-su-familia-sera-fijo-y-portatil-3612616",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "El proceso de liquidación del Ministerio de la Igualdad cierra 2026 con $389.000 millones salvados, según el Gobierno",
-   "url": "https://www.eltiempo.com/politica/gobierno/el-proceso-de-liquidacion-del-ministerio-de-la-igualdad-cierra-2026-con-389-000-millones-salvados-segun-el-gobierno-3612604",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "El impacto de la participación de Colombia en la reunión del Escudo de las Américas un día después del ataque de EE. UU. a base militar de Cuba",
-   "url": "https://www.eltiempo.com/politica/gobierno/el-impacto-de-la-participacion-de-colombia-en-la-reunion-del-escudo-de-las-americas-un-dia-despues-del-ataque-de-ee-uu-a-base-militar-de-cuba-3612569",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'Colombia ha sido una víctima directa del régimen de los Castro en Cuba': embajador Mauricio Gaona ante el Consejo de Seguridad de la ONU",
-   "url": "https://www.eltiempo.com/politica/gobierno/colombia-ha-sido-una-victima-directa-del-regimen-de-los-castro-en-cuba-embajador-mauricio-gaona-ante-el-consejo-de-seguridad-de-la-onu-3612557",
-   "source": "El Tiempo Colombia",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Ataque contra Cuba: lo legal, lo estratégico y lo trágico",
-   "url": "https://www.lasillavacia.com/red-de-expertos/ataque-contra-cuba-lo-legal-lo-estrategico-y-lo-tragico/",
-   "source": "La Silla Vacía",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Colombia no tiene suficientes datos para explicar la brecha laboral de género",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-las-mujeres/colombia-no-tiene-suficientes-datos-para-explicar-la-brecha-laboral-de-genero/",
-   "source": "La Silla Vacía",
-   "date": "2026-12-29",
-   "country": "Colombia"
-  },
-  {
-   "title": "Estados Unidos contra Cuba. El regreso de la ley del más fuerte",
-   "url": "https://www.lasillavacia.com/red-de-expertos/red-de-derecho-constitucional/estados-unidos-contra-cuba-el-regreso-de-la-ley-del-mas-fuerte/",
-   "source": "La Silla Vacía",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Las cifras extremas que marcaron el 2026",
-   "url": "https://www.lasillavacia.com/silla-nacional/las-cifras-extremas-que-marcaron-el-2026/",
-   "source": "La Silla Vacía",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Reconocida periodista cubana denuncia retiro parcial del cerco policial contra medio en la isla - Revista Semana",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZElPZnYwbTl5ZTEzby05dHM2WWJZVHF1ak5yZFJfOWhTVm5NX0FRMkw3OGxPSEplbEMxNkpiTkRXX3FFTExYTjJUU2tkUEdTYkxHVHZUazZMUVFxVV9CVVRzb29FRTJDWVFhMHNZRjJ6X21FdXNiRzdzQ0otVEZxczFMOWhZQ0dtWTdyVWtBV3FlWlUxS1VKWkQ4MG9UVzVSUU14NEJQRGhXd1RPNXpRaXFiWXJFN2dNR3lsMmo4V1hCVGNnQ0RzTUlDMFVIRzROR0FpczQwRTPSAd4BQVVfeXFMTU5kZkdlSUxuQUNKZ19iSE5OaXR2NTV3VndwdDFrU3JYOHJuUDV3WldSN0gzdEp2OFpPY1p1Sl9vNFhkQmNITWZ5THFiSUJCemtJR3hha0szTjh6RllxQW1YR2JmWWlLYXVtWUtGSllmQ2t0SE5SS2lyUVFvRERWRFhPX012MkJvMkRqVEFnWEJnY1ptMjRFeWN1bl9CSFAxSDgxdEZoTVFoaFdxYTJZOWp5cFZpZHBSWmtRQ3ZZdU9idnVaTU5uUXVpSVVHWHdnZzk5OUFpTDJkemUwRWhB?oc=5",
-   "source": "Semana Colombia",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Salineros protestan en visita de Sheinbaum; exigen destitución de Moisés Poblanno",
-   "url": "https://zetatijuana.com/2026/12/salineros-protestan-en-visita-de-sheinbaum-exigen-destitucion-de-moises-poblanno/?utm_source=rss&utm_medium=rss&utm_campaign=salineros-protestan-en-visita-de-sheinbaum-exigen-destitucion-de-moises-poblanno",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Cuatro calamareras ganan juicio laboral, pero siguen sin acceder a la justicia",
-   "url": "https://zetatijuana.com/2026/12/cuatro-calamareras-ganan-juicio-laboral-pero-siguen-sin-acceder-a-la-justicia/?utm_source=rss&utm_medium=rss&utm_campaign=cuatro-calamareras-ganan-juicio-laboral-pero-siguen-sin-acceder-a-la-justicia",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Castro expropia el antiguo Mercado de Pescadores; “van por más terrenos”, advierte",
-   "url": "https://zetatijuana.com/2026/12/castro-expropia-el-antiguo-mercado-de-pescadores-van-por-mas-terrenos-advierte/?utm_source=rss&utm_medium=rss&utm_campaign=castro-expropia-el-antiguo-mercado-de-pescadores-van-por-mas-terrenos-advierte",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Más de 13 mil personas en riesgo por derrames de aguas negras en La Paz",
-   "url": "https://zetatijuana.com/2026/12/mas-de-13-mil-personas-en-riesgo-por-derrames-de-aguas-negras-en-la-paz/?utm_source=rss&utm_medium=rss&utm_campaign=mas-de-13-mil-personas-en-riesgo-por-derrames-de-aguas-negras-en-la-paz",
-   "source": "Zeta Tijuana",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Prisioneros, torturados y despojados: los presos políticos que denunciaron saqueos en sus propiedades",
-   "url": "https://runrun.es/rr-es-plus/628775/prisioneros-torturados-y-despojados-los-presos-politicos-que-denunciaron-saqueos-en-sus-propiedades/",
-   "source": "Runrun.es",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Pactos internos y alianzas externas",
-   "url": "https://runrun.es/opinion/628709/pactos-internos-y-alianzas-externas/",
-   "source": "Runrun.es",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Reuters: círculo de Trump domina contratos petroleros en Venezuela tras caída de Maduro",
-   "url": "https://runrun.es/noticias/628774/reuters-circulo-de-trump-domina-contratos-petroleros-en-venezuela-tras-caida-de-maduro/",
-   "source": "Runrun.es",
-   "date": "2026-12-29",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Presos políticos en Yare II inician huelga de hambre tras quedar fuera de los indultos",
-   "url": "https://runrun.es/noticias/628764/presos-politicos-en-yare-ii-inician-huelga-de-hambre-tras-quedar-fuera-de-los-indultos/",
-   "source": "Runrun.es",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Suman 320 edificios demolidos en La Guaira tras implosión de Costa Bella en Caraballeda",
-   "url": "https://runrun.es/noticias/628757/suman-320-edificios-demolidos-en-la-guaira-tras-implosion-de-costa-bella-en-caraballeda/",
-   "source": "Runrun.es",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Familiares de presos en Zulia exigen liberar a más de 30 detenidos antes de Año Nuevo",
-   "url": "https://www.elnacional.com/2026/12/familiares-de-presos-en-zulia-exigen-liberar-a-mas-de-30-detenidos-antes-de-ano-nuevo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Detienen en Colombia a 14 presuntos miembros del Tren de Aragua acusados de extorsiones",
-   "url": "https://www.elnacional.com/2026/12/detienen-en-colombia-a-14-presuntos-miembros-del-tren-de-aragua-acusados-de-extorsiones/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Colombia"
-  },
-  {
-   "title": "Dinorah Figuera se reunió con Josnars y Andreína Baduel: \"Me demostraron que es una lucha sistemática donde hay que avanzar\"",
-   "url": "https://www.elnacional.com/2026/12/dinorah-figuera-se-reunio-con-josnars-y-andreina-baduel-me-demostraron-que-es-una-lucha-sistematica-donde-hay-que-avanzar/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Estados Unidos reduce el alcance de las restricciones aéreas sobre Cuba tras ataque militar",
-   "url": "https://www.elnacional.com/2026/12/estados-unidos-reduce-el-alcance-de-las-restricciones-aereas-sobre-cuba-tras-ataque-militar/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump busca respaldo regional tras ofensiva estadounidense contra Cuba con una cumbre en Mar-a-Lago",
-   "url": "https://www.elnacional.com/2026/12/trump-busca-respaldo-regional-tras-ofensiva-estadounidense-contra-cuba-con-una-cumbre-en-mar-a-lago/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cubanos desean un cambio político, pero temen una escalada de violencia tras los bombardeos de EE UU",
-   "url": "https://www.elnacional.com/2026/12/cubanos-desean-un-cambio-politico-pero-temen-una-escalada-de-violencia-tras-los-bombardeos-de-ee-uu/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Leones del Caracas oficializó las salidas de Moisés Ballesteros y Kenedy Corona",
-   "url": "https://www.elnacional.com/2026/12/leones-del-caracas-oficializo-las-salidas-de-moises-ballesteros-y-kenedy-corona/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Exalcalde de Carora recupera sede del diario El Caroreño y denuncia hurto de equipos",
-   "url": "https://www.elnacional.com/2026/12/exalcalde-de-carora-recupera-sede-del-diario-el-caroreno-y-denuncia-hurto-de-equipos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "LVBP 2026-2027: predicciones y favoritos para los playoffs",
-   "url": "https://www.elnacional.com/2026/12/lvbp-2026-2027-predicciones-y-favoritos-para-los-playoffs/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Rosa María Payá a los militares cubanos: No levanten sus armas contra su propio pueblo",
-   "url": "https://www.elnacional.com/2026/12/rosa-maria-paya-a-los-militares-cubanos-no-levanten-sus-armas-contra-su-propio-pueblo/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Opositores denuncian cercos y detenciones en Cuba tras el ataque de EE UU",
-   "url": "https://www.elnacional.com/2026/12/opositores-denuncian-cercos-y-detenciones-en-cuba-tras-el-ataque-de-ee-uu/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Reuters: La canadiense New Stratus Energy se asegura participaciones mayoritarias en dos contratos petroleros venezolanos",
-   "url": "https://www.elnacional.com/2026/12/reuters-la-canadiense-new-stratus-energy-se-asegura-participaciones-mayoritarias-en-dos-contratos-petroleros-venezolanos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "¿Qué le espera ahora a Cuba tras el ataque de EE UU?",
-   "url": "https://www.elnacional.com/2026/12/que-le-espera-ahora-a-cuba-tras-el-ataque-de-ee-uu/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Argentina manifiesta su disposición a cooperar con Estados Unidos ante la crisis cubana",
-   "url": "https://www.elnacional.com/2026/12/argentina-manifiesta-su-disposicion-a-cooperar-con-estados-unidos-ante-la-crisis-cubana/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Argentina"
-  },
-  {
-   "title": "Reclusos de Yare III se unen a la huelga de hambre iniciada por internos de Yare II",
-   "url": "https://www.elnacional.com/2026/12/reclusos-de-yare-iii-se-unen-a-la-huelga-de-hambre-iniciada-por-internos-de-yare-ii/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Embajador de EE UU exhibe imágenes ante la ONU y acusa a Cuba de desarrollar armas ofensivas",
-   "url": "https://www.elnacional.com/2026/12/embajador-de-ee-uu-exhibe-imagenes-ante-la-onu-y-acusa-a-cuba-de-desarrollar-armas-ofensivas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Vecinos de la zona atacada por Estados Unidos en el puerto de La Habana: \"Todavía no dormimos\"",
-   "url": "https://www.elnacional.com/2026/12/vecinos-de-la-zona-atacada-por-estados-unidos-en-el-puerto-de-la-habana-todavia-no-dormimos/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Los golpes más duros contra el Tren de Aragua y una diáspora bajo sospecha: ¿Qué viene en 2027?",
-   "url": "https://www.elnacional.com/2026/12/los-golpes-mas-duros-contra-el-tren-de-aragua-y-una-diaspora-bajo-sospecha-que-viene-en-2027/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Embajador de EE UU ante la ONU defiende ataque a Cuba: \"Trump cumplió con su deber\"",
-   "url": "https://www.elnacional.com/2026/12/embajador-de-ee-uu-ante-la-onu-defiende-ataque-a-cuba-trump-cumplio-con-su-deber/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "El mejor de diciembre: Aron Estrada fue elegido como Jugador del Mes de la LVBP",
-   "url": "https://www.elnacional.com/2026/12/el-mejor-de-diciembre-aron-estrada-fue-elegido-como-jugador-del-mes-de-la-lvbp/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Yván Gil: El Niño provoca una sequía severa o extrema en 40% de Venezuela",
-   "url": "https://www.elnacional.com/2026/12/yvan-gil-el-nino-provoca-una-sequia-severa-o-extrema-en-40-de-venezuela/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Venezuela"
-  },
-  {
-   "title": "Colonia Tovar ha recibido a más de 28.000 turistas durante la temporada navideña",
-   "url": "https://www.elnacional.com/2026/12/colonia-tovar-ha-recibido-a-mas-de-28-000-turistas-durante-la-temporada-navidena/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Díaz-Canel agradeció a Sheinbaum su \"solidaridad y apoyo\" tras el ataque de Estados Unidos a Cuba",
-   "url": "https://www.elnacional.com/2026/12/diaz-canel-agradecio-a-sheinbaum-su-solidaridad-y-apoyo-tras-el-ataque-de-estados-unidos-a-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Deforestación, drogas y oro: cómo el crimen organizado convirtió la Amazonía en un campo de batalla",
-   "url": "https://www.elnacional.com/2026/12/deforestacion-drogas-y-oro-como-el-crimen-organizado-convirtio-la-amazonia-en-un-campo-de-batalla/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Max Verstappen fue elegido Piloto del Año 2026 en la Fórmula 1",
-   "url": "https://www.elnacional.com/2026/12/max-verstappen-fue-elegido-piloto-del-ano-2026-en-la-formula-1/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Hija de Fidel Castro: Los cubanos necesitan un empujón externo para poner fin al régimen",
-   "url": "https://www.elnacional.com/2026/12/hija-de-fidel-castro-los-cubanos-necesitan-un-empujon-externo-para-poner-fin-al-regimen/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "56.000 siniestros en 11 meses: por qué las motos pasaron de ser un alivio económico a una alerta sanitaria",
-   "url": "https://www.elnacional.com/2026/12/56-000-siniestros-en-11-meses-por-que-las-motos-pasaron-de-ser-alivio-economico-a-alerta-sanitaria/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Murieron tres leones blancos recién nacidos en el Zoológico Las Delicias",
-   "url": "https://www.elnacional.com/2026/12/murieron-tres-leones-blancos-recien-nacidos-en-el-zoologico-las-delicias/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Qué dicen los expertos sobre la supuesta amenaza de los drones de Cuba a EE.UU. (y cuál es la capacidad militar de la isla)",
-   "url": "https://www.elnacional.com/2026/12/que-dicen-los-expertos-sobre-la-supuesta-amenaza-de-los-drones-de-cuba-a-ee-uu-y-cual-es-la-capacidad-militar-de-la-isla/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Ayuso arremete contra los indignados por la entrada de EE. UU. en Cuba: \"Han mirado para otro lado durante décadas\"",
-   "url": "https://www.elnacional.com/2026/12/ayuso-arremete-contra-los-indignados-por-la-entrada-de-ee-uu-en-cuba-han-mirado-para-otro-lado-durante-decadas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "El gobierno ha demolido 320 inmuebles en La Guaira",
-   "url": "https://www.elnacional.com/2026/12/el-gobierno-ha-demolido-320-inmuebles-en-la-guaira/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "American Airlines cancela vuelos entre Venezuela y EE UU tras ataque a Cuba",
-   "url": "https://www.elnacional.com/2026/12/american-airlines-cancela-vuelos-entre-venezuela-y-ee-uu-tras-ataque-a-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Rubén González denuncia grave descarrilamiento en Ferrominera",
-   "url": "https://www.elnacional.com/2026/12/ruben-gonzalez-denuncia-grave-descarrilamiento-en-ferrominera-puente-del-kilometro-105-quedo-destruido/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Enero será un mes clave para el proyecto NBA Europa",
-   "url": "https://www.elnacional.com/2026/12/enero-sera-un-mes-clave-para-el-proyecto-nba-europa/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "A David Beckham le fascina el pan de jamón para las fiestas",
-   "url": "https://www.elnacional.com/2026/12/a-david-beckham-le-fascina-el-pan-de-jamon-para-las-fiestas/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Hollywood avanza hacia la aceptación de la IA",
-   "url": "https://www.elnacional.com/2026/12/hollywood-avanza-hacia-la-aceptacion-de-la-ia/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "¿Cuáles son las novelas más esperadas de 2027?",
-   "url": "https://www.elnacional.com/2026/12/cuales-son-las-novelas-mas-esperadas-de-2027/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Delcy Rodríguez firma leyes de reforma al sistema tributario",
-   "url": "https://www.elnacional.com/2026/12/delcy-rodriguez-firma-leyes-de-reforma-al-sistema-tributario/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Cazas F-35A y bombas de pequeño diámetro: los detalles del ataque de EE UU a Cuba",
-   "url": "https://www.elnacional.com/2026/12/cazas-f-35a-y-bombas-de-pequeno-diametro-ataque-de-ee-uu-a-cuba/",
-   "source": "El Nacional Venezuela",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Milei inició otro viaje exprés a Estados Unidos para alinearse con Trump tras el ataque a Cuba - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOY1FhazNxOVgxemtBbXlzNEFLV1NVd1NYM1pXcDMyX1RwNWFTN0RZekZsc3BhenZmRUhiS3VuVmV1aWpXM1pyRUhXaG5lUnVuNUtfQnNfRktWWXV4M2t3Z3VGWWpDaUU0b2RESFhZSUtpcnFqLTVYd1pmVi1ISlhyVVRfZ2R6aG9VZUFsWkFwZnczRTJDOUs2MDdXM0VLRmE3WEs1SnNIRHdzVVUyN2JkU2RJUUlERnFtZzJETWUxTG4xam1faFA2WW0teWg5aVBIVE1vejZ3NndPZXA3LVJpNw?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "El ataque de un pato rengo - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXy1rbXF5cEZyUUFNdXEycFVyTzBCZDA4QXBKdkdkZWVIazgteU5OODluaGo0T05uQjFwbTNJWjc2UlNnS3N3aWsteGF4b3B3RzBGUnkxS1RRcXVfckRiYVpoamRoZUFWVHROTGJyRTRwUERBcWhBdjRaZlhFeGhBNHhB?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Trump calificó de exitosa la operación militar en Cuba y no descartó nuevos ataques - La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNY1lKVFo4LXpQdVp3ZkV2TmFpS0daMVl4cWlzYlBMa2VMbmNrTm1RSTJfeTFfQm1kdE1WUmhkeEgxREhFc1NkMmtLXzBMT0N4RGV5bVVCZXRCZDZpWFFnZW1hU1Iyc1dOR3VJdGpvcnRDYjg2OVFkOGlkVVF4YzlzYnI1T3pKRkRNSGNWc1ZGX1NWRGFaNEZfX2lLWW1iOGVnaDd2OVlyM0VYRy0xaV9uWF9Ia3NldXJQRzZVTDFLMjdSMGxlQ1I3SFNJSXhBRHk0SUNwVENZblRjOXRy?oc=5",
-   "source": "La Nación Argentina",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/que-levem-junto-o-presidente-diz-pedro-rousseff-sobre-processo-disciplinar-aberto-pelo-pt.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "João Paulo Cunha herdará gabinete de Aécio Neves em ala de ex-presidentes da Câmara",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/joao-paulo-cunha-herdara-gabinete-de-aecio-neves-em-ala-de-ex-presidentes-da-camara.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Governo oficializa ponto facultativo no serviço público do DF para data da posse presidencial e véspera",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/governo-oficializa-ponto-facultativo-no-servico-publico-do-df-para-data-da-posse-presidencial-e-vespera.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Gilmar dá 15 dias para Tribunal de Contas do Distrito Federal explicar pagamento de penduricalhos",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-da-15-dias-para-tribunal-de-contas-do-distrito-federal-explicar-pagamento-de-penduricalhos.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Deltan diz que proposta de Fachin faria prevalecer ilegalidade contra ele",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deltan-diz-que-proposta-de-fachin-faria-prevalecer-ilegalidade-contra-ele.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Lula amplia espaço do Nordeste, que ganha peso político e mira 2030",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-espaco-do-nordeste-que-ganha-peso-politico-e-mira-2030.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "A difícil tarefa de controlar a infidelidade parlamentar",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-dificil-tarefa-de-controlar-a-infidelidade-parlamentar.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Direita brasileira foca críticas a Cuba ao comentar ataque, e esquerda condena intervenção dos EUA",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/direita-brasileira-foca-criticas-a-cuba-ao-comentar-ataque-e-esquerda-condena-intervencao-dos-eua.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Apreço da esquerda por Cuba reúne amizade de Lula e Fidel e sentimento anti-EUA",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/apreco-da-esquerda-por-cuba-vai-de-amizade-de-lula-e-fidel-a-sentimento-anti-eua.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Embate geracional tensiona esquerda, direita e centrão e antecipa desafios para 2030",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/embate-geracional-tensiona-esquerda-direita-e-centrao-e-antecipa-desafios-para-2030.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Ex-presidente do BRB lê '1984' na Papudinha",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-presidente-do-brb-le-1984-na-papudinha.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
-   "url": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
-   "source": "Folha de S.Paulo",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Report from Havana: Cubans \"Terrified\" of Further U.S. Bombing as Economic Strangulation Continues",
-   "url": "https://www.democracynow.org/2026/12/29/report_from_havana_daniel_montero",
-   "source": "Democracy Now!",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Lame Duck Trump Could Be The Most Dangerous Trump Of All",
-   "url": "https://www.huffpost.com/entry/trump-lame-duck-danger_n_6b200811e4b06df78a81387a",
-   "source": "HuffPost",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "What ties does Cuba have to Russia and China, and could they act?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba and more top headlines",
-   "url": "https://www.foxnews.com/us/before-and-after-images-show-scale-us-bombing-raid-naval-shipyard-cuba-more-top-headlines",
-   "source": "Fox News",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump's Venezuela takeover: Who is pocketing the spoils of regime change?",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/trumps-venezuela-takeover-who-is-pocketing-the-spoils-of-regime-change/articleshow/137138021.cms",
-   "source": "The Times of India",
-   "date": "2026-12-29",
-   "country": "Venezuela"
-  },
-  {
-   "title": "A year of extreme heat and storms draws to a close, with more El Niño-fueled extremes ahead",
-   "url": "https://www.nbcnews.com/news/us-news/weather-year-in-review-el-nino-2026-rcna612926",
-   "source": "NBC News",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'Nobody here surrenders', Cuba's president tells crowd as Trump threatens more attacks",
-   "url": "https://www.thejournal.ie/us-strike-on-cuba-7270674-Dec2026/",
-   "source": "TheJournal.ie",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-   "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Demonstrators take to streets worldwide to protest US strikes on Cuba",
-   "url": "https://economictimes.indiatimes.com/news/short-videos/demonstrators-take-to-streets-worldwide-to-protest-us-strikes-on-cuba/videoshow/137128519.cms",
-   "source": "The Times of India",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump, bajo presión en EE. UU. por su ofensiva militar contra Cuba",
-   "url": "https://www.dw.com/es/trump-bajo-presi%C3%B3n-en-ee-uu-por-su-ofensiva-militar-contra-cuba/a-80312351",
-   "source": "DW (English)",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Ivory Coast starts sending 750 troops to fight gangs in Haiti",
-   "url": "https://abcnews.com/International/wireStory/ivory-coast-starts-sending-750-troops-fight-gangs-139233313",
-   "source": "Abcnews.com",
-   "date": "2026-12-29",
-   "country": "Haiti"
-  },
-  {
-   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "UN Security Council to hold emergency meeting today after Cuba strikes",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Read From This Year’s Buzziest Books",
-   "url": "https://foreignpolicy.com/2026/12/29/international-books-2026-top-excerpts/",
-   "source": "Foreign Policy",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Oil Prices Steady As Traders Weigh Attacks On Tankers In Strait of Hormuz",
-   "url": "https://www.huffpost.com/entry/oil-prices-steady-traders-weigh-attacks-tankers-in-strait-of-hormuz_n_6b33ab9ee4b08ac8409652d5",
-   "source": "HuffPost",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "China hails ‘historic’ year in U.S. ties despite Cuba tensions, as Trump signals possible shift on Taiwan",
-   "url": "https://www.nbcnews.com/world/asia/china-historic-year-us-ties-cuba-attack-trump-taiwan-xi-rcna616874",
-   "source": "NBC News",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump’s case for Cuba strike at odds with intel assessments and the sporting moments that defined 2026: Morning Rundown",
-   "url": "https://www.nbcnews.com/news/us-news/trumps-case-cuba-strike-odds-intel-assessments-sporting-moments-define-rcna616868",
-   "source": "NBC News",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "In Miami, US strikes on Cuba draw mixed emotions",
-   "url": "https://www.aljazeera.com/news/2026/12/29/in-miami-us-strikes-on-cuba-draw-mixed-emotions",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cuba poses no threat to the US, so why did Trump order this illegal, reckless strike?",
-   "url": "https://www.thejournal.ie/readme/larry-donnelly-column-us-strike-trump-cuba-7270864-Dec2026/",
-   "source": "TheJournal.ie",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
-   "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263",
-   "source": "NBC News",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Scores of lucrative Polymarket bets placed hours before US attacked Cuba raise concerns: report",
-   "url": "https://nypost.com/2026/12/29/world-news/lucrative-polymarket-bets-placed-before-us-strikes-on-cuba-report/",
-   "source": "New York Post",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Dem Rep. Haley Stevens backs Trump’s Cuba strikes, calls on Havana to ‘disarm and stand down’",
-   "url": "https://nypost.com/2026/12/29/us-news/haley-stevens-backs-trumps-cuba-strikes-calls-on-havana-to-disarm-and-stand-down/",
-   "source": "New York Post",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Haley Stevens to Cuba: 'Stand Down Immediately'",
-   "url": "https://www.newser.com/story/402405/haley-stevens-to-cuba-stand-down-immediately.html",
-   "source": "Newser",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-   "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it",
-   "source": "Al Jazeera English",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "'Congress never authorized this war': Trump faces bipartisan backlash over Cuba strikes; GOP split!",
-   "url": "https://economictimes.indiatimes.com/news/international/world-news/congress-never-authorized-this-war-trump-faces-bipartisan-backlash-over-cuba-strikes-gop-split/videoshow/137142677.cms",
-   "source": "The Times of India",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
-   "url": "https://www.foxnews.com/politics/fidel-castros-daughter-living-us-reacts-cuba-strike-message-family-members-power",
-   "source": "Fox News",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump’s Imperial Overstretch Could Be the Last Straw for NATO",
-   "url": "https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/",
-   "source": "Foreign Policy",
-   "date": "2026-12-29",
-   "country": null
-  },
-  {
-   "title": "Most Americans Oppose Cuba Airstrikes: Polls",
-   "url": "https://www.newser.com/story/402424/most-americans-oppose-cuba-airstrikes-polls.html",
-   "source": "Newser",
-   "date": "2026-12-29",
-   "country": "Cuba"
-  },
-  {
-   "title": "GameChangers 2026: 3 Takedowns, 3 Different Results in Mexico, Venezuela, and Ecuador",
-   "url": "https://insightcrime.org/news/gamechangers-2026-leadership-losses-next-generation/",
-   "source": "InSight Crime",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "Here’s what to know about the US military strikes on Cuba - AP News",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9hcWNBQXp5bTRBYTNEY3VQTlFKdVlYUkhWNGU5aElVR2k1TFZ3RWtRNzVkV3NBOXVYN0YwYW1WNlNiMXZUdlQ3RlNSYTJSaFlJWWl2aUNTZWtTd3pKLWkzTHY5MERSZ1YzSTBGLWllRzlvamhBeHV3WkVwZmRTOFBCakowXzR6X2pvNUhLUHctV2JWamtYdEw0N19CY2c?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Flight disruptions ripple across the Americas after US attack on Cuba - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "The US strike on Cuba was almost certainly a violation of international law, experts say - AP News",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Gunmen kill at least 8 in Christmas Day attack on Mozambique market, police say - AP News",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZHRleHljZGxyb3JPMjY1UlU4aU53R3paTEtBNjk4QVZXQ0pyQmdSSkdaUWRBaVN3RHZ1NlU1UkRpaFhjdW9ReUxsOC1xbFRvdVU3U2xucjNkSFhLMUZUaXFMNVpBY2tMVzVwQXFKRWtuWkZYd3lJM2pUNHpyTGViTFNkUVhLWktTalRodjVJUW50QjI2aFI5NHB5M284bVVzcWw2bE9OdVBCenVoS1Y3YlJEMWNfTWM?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "A violent eviction in a trendy Mexico City neighborhood leaves families homeless for the holidays - AP News",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcnNseGxaNFczUVRhV0hrVTVCcHlGUVF5MlZqdk1PWTUzT3JWZ2d0THE4WE1uLVN3WE9ITjNoU25NbHlwNGVmaG5KUjdHZ1MwX0MyaDJCOUttNTJCZUVuelhJRzhDeE1yTmxIcmg3OWE1aTJ5MGp5SklmZ0JSRXdHWnpZeEU5VFlTZFJDZVlpblBrSExLWjktbmRnS0U?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": "Mexico"
-  },
-  {
-   "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime - AP News",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "The moon and sun team up for another banner year of space spectaculars in 2027 - AP News",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcmNhaFh3X2ZIR2IzNl9VSWVmcGZrUEdfakdkYWNrUUxCREJtT09SYTBJX1JSbDNCQllfUzFlcHVzaDJKSmRhU25memJ0endFMjNrcXdNOUJHWWdHTlF0ZmNmelIwOVNVcjdxOGdtSmFJNmJSX0NmcW84M2kzNWhFaDllRGNiZmI1YkYzTFRYSXZ4V0hEb3Br?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen - AP News",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExDckxwSW1tNG5YVzZ3dmNqdGR0eThyWkdaUlhsM2Z5OTlsdTZWVXVnTWx3YWRMNXA4LXFEMmJnM2RXNTVkOEl0ZEdUZFMzdFdhTnNGZ195aVpUTzJuVnEtNEg0MDhhc2xtX2UxQnBRRW14NVlsRHRqdDdLY1U1Q2xfbXNtc1lYNFhCYjhteUI1VzhCNVJYRUs3UQ?oc=5",
-   "source": "AP LatAm",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture - AP News",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana - AP News",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzNkQXY1UjhZZE1KYURKOVVpMjA1VVV6UGlvRDRuYVBGaEJBcGpPdnZLODFJUzRFczFJTWpCV1BtZ2FTQkFLd1ZiSUdsOUVUdmxjbjNBeUNGOEhmTnlkTHplcVFMbWxLSWZfaWRxMXdWY1VYaHJ3WHhtaDlmLXlKYWdsOThEc3dqczlZdDJlU3o?oc=5",
-   "source": "AP LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "World reacts to US military strikes on Cuba - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSmN0ZVBEYU9RbDg4aU9CTmxUN1VQeGdIeUpZRll1eXFHc3o1Wk9fQlBlUzRSLVJRZ3pyOUdBTE1PM1E0S05kc0x5MlpZZWxWcjNBbXdZTTNSVzg2QjVVU3lGTWI3cVhmV0FzeklHOHAyTTRGcUhOSVZFZWRLazJaOWgwNmRkMTNGSlZjWlltbDduaEpJQk1pUzVxTXdoTFg0ZWVhYllidFAydm1RbFpvdE9B?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
    "title": "Is the US attack on Cuba legal? - Reuters",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04czV2eDNlSk9JRURDdGdtSVhFQ1YtQ1Zsd2tDVzRjQm01N3pYM3IyNTV5eTBRUTg4bzRZaHdoN0RRUmU4S3ozVUppbUg3Wk5DY0VlMTYyelN4bGliY2VuMTZwN19SSmJWQzZQRXlNN0lzenI4bUQ2aFpsckNUbE0?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "country": "Cuba"
+  },
+  {
+   "title": "Trump pressured to justify Cuba attack as US vows to drive out communism - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZHBqYWV3SklKbU53TC10N1R2RU5pYldDVTRHUHpiVl9MSllwRWRSa0Roa190WVA5ZTROQUYySHE0TmxoemVadVhsQ19kWnFteDhmclNtX05mQ3h1a0Z6NUo5N3Y5ZkhJM1VubDZOMWpLR2dXSFowU0paQ3JSMDVFVzNjYmlybVEyX1JiUDRRcVhzOGppRWdzVnV0Sm9Pb1k2M0JKV0h1TlhsLXhrSEtsNHNYek56cEk0NnBoRGF1Zw?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-29",
+   "country": "Cuba"
+  },
+  {
+   "title": "Italy to hold off on military aid to Ukraine until after 2027 elections - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
+   "source": "Reuters LatAm — Emergencies & Elections",
+   "date": "2026-12-29",
+   "country": null
   },
   {
    "title": "US lawmakers, experts question Trump's claim of \"deadly threat\" from Cuba - Reuters",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNmo1a2RXU2x3aUo3UHhTYzB4ZVZUeFMxYUVZTDZ6X1NkRnl3TlBId2tkaXZxSVVGWUVWUVk4VHdFRkd5Z1VkQTA2U1BEcGJIYWZJVl9SaGVFYTQ0Y0ZKZ21GWGhkZWFPcnFhSURTeFYxYlZnOHlTb05GQ29xTDRPdHNlWTlncWpxcG51WE1SaHowTlN5WnI1eHJ2cjNBekJja190VlpGUXAza3BZS0NLNWJkdWc?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "country": "Cuba"
   },
   {
-   "title": "Cuba strikes spur Democrats to seek limits on Trump's war powers - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+   "title": "EXCLUSIVE: Trump was briefed on Israeli intelligence suggesting Cuba threat, sources say - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQVhLNlBlZ2ZfYnlxZEFMVV8wUXpGTl9wQmlYZUVfZzM4NW9CN0MxU0Frc1EzOEFzNXJrSWMybWJ6N1pGc0t3X2IxNHFWT1NWaEpCQ0Z0aHN4SlY0czVTSnJkQzA0ZXF1SFRHN3VsU3BkUXlGR3RwSkNiRGlyWGx2amdjeEhvQkJmU1BoTEk1UVdTVkdodzBDMzlCYXRpa19KNGtYWGhRY0doTnFBd09fSFo2ZUZUUGU0ZDU1bQ?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "country": "Cuba"
   },
   {
-   "title": "South Africa condemns US military strikes against Cuba, foreign ministry says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
+   "title": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire - Reuters",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWWxBVkNDWXl3STU2UFpXUklxdUNhai1mc3loSlRGeXpNWlVxaGNlV1lDR05IR1Y2MHNJbWhpMS05Zmp5cERiNThXOTRpUTYyd296MjZqUE9nUGlOOEpHWGFzdDFzNHcwMnhPcDJqWXhTYkVzN2xmRDAwRHk0elJjWVZ3TF9HU1VJQWJ5WUx2UW00U0F1eVVaWEFJT2F1YVdNeTFtcTVWZWROZlg0ZWJnelU5Q21wQU16WmdBbHowOA?oc=5",
    "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Turkey stands against US attacks on Cuba, ruling party spokesman says - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOajA0WFRPbEEtaGM5Rnd3MTlNVU4xX3ZMdWhCdC1FVmQ4a2U1cEQ4TVU1M1hJQWx6Q0hSMkZmYlFQaE01M1drWVJNd2kwZ3MybHNpUlpZejFQMzZ3eHYzcWhROS1pOTV0MTJseTRQU2JMdUxVclNHNjI2WmJuWTNOV2tHZDVpUWxMNzJ5MnRpY1hOdVhKOWNJa3hmRVBFSmdfUkhDcV9tUXhBb0k?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Russia denounces US strike on Cuba as 'act of unprovoked aggression' - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZWpnUVB0d1lzdnVOdWdIXzYtekxmV2puTGs0emN4enZIQ3VmRnpvX3cwMFRocXlYcnRhQ1AwTlVCN1lBR0poUUNSX3kwdWh0ekx0azVzZ0I2SDQzUVV4MVpOUWUtQTJaODBUQVh6ejB3RTViZ0M1eE9lT2d2MjdIUE4xMW5yQ2VvSU5Ia1J1MFF5Z19MM1ptS1IyamdaR2RDQzNaMWx4ZmZzZVVnaWg5bEh6Q0REZzF0cUxmeTlYazJHVlk?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Cubans ran outside with their children as US strikes shook neighborhood - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQTJubWQ5OE12dWM3UXdEa3VOSkhNQkl6eE8tU3ljSVJrMDcyYnB6dGFraTZQMEh3ZlVZTElRRDN5b2FlZHlSMzV4eWVYZjYzc3FBU2pGREFaRkE5QW9rNDI3N213Wk04b0JqZTJyTENCX2pvOFpQaUdKUHRBTzFudW04UFdpakVmd294cG4tOVFTNGh2OWkyMUdOa3NNVjE3M1Q3Sjd3Szg1bFU?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "country": null
-  },
-  {
-   "title": "Investor risk aversion flares after US attacks on Cuba - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQU3ZzNUluV0ZBOTg0S1d3d1hDWTMyLWFyN3NLTS11Q1FZbEFaOHI0bV9CZVJ5RlByYWlwYWtZcUlrRm9hVUVBOW5GNEpUUXhfcWk4NS1WM1VVUXlKWEhwajd3VG0wSGM0YWxXWWlXWUR4emVnRDFtQ3YwLUI1TnotV2toTGlYNVJxdGFwT2M4MEdrUTFEUkRmOG03WEd3bkxnakp6Xw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Macron calls US strikes on Cuba a violation of international law - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURYUDd4Yk05YlZhSUphUE9tUEtmaDdZbGxwSno1cXZiRzVMQ011T1hDNG1Vbnd4NExRVU1jYy1fM2hNazAycUF0em5VclBHWVdqZzJncEVhWXJoTVdmWHFEeG5ORURiT05IUDluTlVGLW1HRXB5Z09oR3BjTG9fSTJHdmJBSVZoRmJjWVZNZ005akRNQ1V1RVl3SHBibEpSTVlJeEwtTHdtR0U?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Ukrainian drone strikes injure 9 in southern Russia, officials say - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "One dead, five wounded, after shooting at Sikh temple in California - Reuters",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
-   "source": "Reuters LatAm — Emergencies & Elections",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "EE.UU. ataca instalaciones militares cubanas en una ofensiva «limitada» en La Habana - EFE - Agencia de noticias",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbWlmZXFxZEhrTWdJZ0tNc2FmTWg1OUtpZTNwUEJVZkFvQWJJZmhoeEZ6ZHFoeC1TNnEzeW9yNXVHbEU1VWwxRFJYWXA0MkM5R0tLVEd0R21lSEp0NVlRbFVJTUpMMzIxaVdfVWVpaEk4UmlKbEJUUmVOZlpZeVYtRDd3?oc=5",
-   "source": "EFE",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "Al menos 2 muertos y 11 heridos en Bangladés en enfrentamientos ante el regreso de Hasina - EFE - Agencia de noticias",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RNWVkQTdlWTduTlQtUHJERUhRWlJaUV9IZ2hxYXlkWF94R01sRmE2ZmRiaDNhaVhOVkg5MTkyd08wNWM2VEt3NFVCQjVDSFhGV1BISEF5UGVOVWphZ0RXQ3hoUzVvZGs1?oc=5",
-   "source": "EFE",
-   "date": "2026-12-28",
-   "country": null
-  },
-  {
-   "title": "Cuba hopes international pressure will prevent further US attacks",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggm2gk4edo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "How we got here: 7 moments that explain US-Cuba relations",
-   "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Americas",
-   "date": "2026-12-28",
-   "country": "Cuba"
-  },
-  {
-   "title": "Por qué es tan significativo el ataque de EE.UU. a Cuba más allá de los objetivos militares",
-   "url": "https://www.bbc.com/mundo/articles/c8r446ynxgnxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Mundo",
-   "date": "2026-12-28",
-   "country": "Cuba"
   }
  ]
 }
